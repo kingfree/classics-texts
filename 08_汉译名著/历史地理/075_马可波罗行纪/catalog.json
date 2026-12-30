@@ -1,0 +1,64 @@
+{
+ "stream": "08_汉译名著",
+ "book": "75. 佚名 马可波罗行纪",
+ "dir": "08_汉译名著/历史地理/075_马可波罗行纪",
+ "texts": [
+  {
+   "id": "01",
+   "title": "马可波罗行纪 卷一（The Travels of Marco Polo, Volume 1）",
+   "status": "已获取",
+   "file": "text/01_马可波罗行纪_卷一（The_Travels_of_Marco_Polo,_Volume_1）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/10636",
+   "note": "英译，Yule 校注本卷 1",
+   "cjk": 7,
+   "words": 367350
+  },
+  {
+   "id": "02",
+   "title": "马可波罗行纪 卷二（The Travels of Marco Polo, Volume 2）",
+   "status": "已获取",
+   "file": "text/02_马可波罗行纪_卷二（The_Travels_of_Marco_Polo,_Volume_2）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/12410",
+   "note": "英译，Yule 校注本卷 2",
+   "cjk": 24,
+   "words": 370248
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "75. 佚名 马可波罗行纪",
+  "dir": "08_汉译名著/历史地理/075_马可波罗行纪",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 10636,
+    "fm": {
+     "title": "马可波罗行纪 卷一（The Travels of Marco Polo, Volume 1）",
+     "author": "马可·波罗",
+     "edition": "英译（Yule-Cordier 校注本），Project Gutenberg #10636",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg 电子本，开放获取；作者 1324 年卒，逝世满 70 年（英/欧/日）；译本/版本为 20 世纪 20 年代及以前出版，美国出版满 95 年）",
+     "note": "英译，Yule 校注本卷 1"
+    },
+    "note": "英译，Yule 校注本卷 1"
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 12410,
+    "fm": {
+     "title": "马可波罗行纪 卷二（The Travels of Marco Polo, Volume 2）",
+     "author": "马可·波罗",
+     "edition": "英译（Yule-Cordier 校注本），Project Gutenberg #12410",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg 电子本，开放获取；作者 1324 年卒，逝世满 70 年（英/欧/日）；译本/版本为 20 世纪 20 年代及以前出版，美国出版满 95 年）",
+     "note": "英译，Yule 校注本卷 2"
+    },
+    "note": "英译，Yule 校注本卷 2"
+   }
+  ]
+ }
+}

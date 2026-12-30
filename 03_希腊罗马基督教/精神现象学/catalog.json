@@ -1,0 +1,110 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "精神现象学",
+ "dir": "03_希腊罗马基督教/精神现象学",
+ "texts": [
+  {
+   "id": 6698,
+   "title": "精神现象学（Phänomenologie des Geistes，德文原文）",
+   "status": "已获取",
+   "file": "text/6698_精神现象学（Phänomenologie_des_Geistes，德文原文）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/6698",
+   "note": "德文原文全本",
+   "cjk": 0,
+   "words": 187186
+  },
+  {
+   "id": "02",
+   "title": "精神现象学 卷一（The Phenomenology of Mind，J. B. Baillie 英译）",
+   "status": "已获取",
+   "file": "text/02_精神现象学_卷一（The_Phenomenology_of_Mind，J._B._Baillie_英译）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/cu31924097557171/cu31924097557171_djvu.txt",
+   "note": "英译卷一（意识、自我意识、理性）；OCR 纯文本",
+   "cjk": 0,
+   "words": 137871
+  },
+  {
+   "id": "03",
+   "title": "精神现象学 卷二（The Phenomenology of Mind，J. B. Baillie 英译）",
+   "status": "已获取",
+   "file": "text/03_精神现象学_卷二（The_Phenomenology_of_Mind，J._B._Baillie_英译）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/phenomenologyofm02hege/phenomenologyofm02hege_djvu.txt",
+   "note": "英译卷二（精神、宗教、绝对知识）；OCR 纯文本",
+   "cjk": 0,
+   "words": 112473
+  },
+  {
+   "id": "04",
+   "title": "精神现象学现代译本（Miller 1977、Pinkard 2018、贺麟/王玖兴中译等）",
+   "status": "未下载（现代版权译本，版权保护）",
+   "file": "",
+   "source": "Oxford / Cambridge / 商务印书馆等",
+   "note": "现代版权译本，仅登记未下载",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "精神现象学",
+  "dir": "03_希腊罗马基督教/精神现象学",
+  "texts": [
+   {
+    "id": 6698,
+    "kind": "gutenberg",
+    "ebook": 6698,
+    "fm": {
+     "title": "精神现象学（Phänomenologie des Geistes，德文原文）",
+     "author": "黑格尔",
+     "edition": "Project Gutenberg #6698（1807 年德文原本）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #6698，德文原本，1807）",
+     "note": "德文原文全本"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "url",
+    "url": "https://archive.org/download/cu31924097557171/cu31924097557171_djvu.txt",
+    "fmt": "txt",
+    "name": "hegel_phenomenology_baillie_vol1_1910",
+    "fm": {
+     "title": "精神现象学 卷一（The Phenomenology of Mind，J. B. Baillie 英译）",
+     "author": "黑格尔",
+     "edition": "Swan Sonnenschein 1910（Baillie 译，卷一）",
+     "source": "archive.org",
+     "license": "公有领域（archive.org 扫描本，J. B. Baillie 译，1910）",
+     "note": "英译卷一（意识、自我意识、理性）；OCR 纯文本"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "url",
+    "url": "https://archive.org/download/phenomenologyofm02hege/phenomenologyofm02hege_djvu.txt",
+    "fmt": "txt",
+    "name": "hegel_phenomenology_baillie_vol2_1910",
+    "fm": {
+     "title": "精神现象学 卷二（The Phenomenology of Mind，J. B. Baillie 英译）",
+     "author": "黑格尔",
+     "edition": "Swan Sonnenschein 1910（Baillie 译，卷二）",
+     "source": "archive.org",
+     "license": "公有领域（archive.org 扫描本，J. B. Baillie 译，1910）",
+     "note": "英译卷二（精神、宗教、绝对知识）；OCR 纯文本"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "manual",
+    "status": "未下载（现代版权译本，版权保护）",
+    "fm": {
+     "title": "精神现象学现代译本（Miller 1977、Pinkard 2018、贺麟/王玖兴中译等）",
+     "source": "Oxford / Cambridge / 商务印书馆等"
+    },
+    "note": "现代版权译本，仅登记未下载"
+   }
+  ]
+ }
+}

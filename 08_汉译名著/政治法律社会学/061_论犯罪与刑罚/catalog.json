@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "061_论犯罪与刑罚",
+ "dir": "08_汉译名著/政治法律社会学/061_论犯罪与刑罚",
+ "texts": [
+  {
+   "id": "01",
+   "title": "贝卡里亚：论犯罪与刑罚（Dei delitti e delle pene，意大利文原文）",
+   "status": "已获取",
+   "file": "text/01_贝卡里亚：论犯罪与刑罚（Dei_delitti_e_delle_pene，意大利文原文）.md",
+   "source": "维基文库",
+   "url": "https://it.wikisource.org/wiki/Dei%20delitti%20e%20delle%20pene",
+   "note": "原文语种照录",
+   "cjk": 0,
+   "words": 28557
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "061_论犯罪与刑罚",
+  "dir": "08_汉译名著/政治法律社会学/061_论犯罪与刑罚",
+  "texts": [
+   {
+    "kind": "wikisource-batch",
+    "site": "it.wikisource.org",
+    "title": "Dei delitti e delle pene",
+    "index": "Dei delitti e delle pene",
+    "prefix": "Dei delitti e delle pene/",
+    "fm": {
+     "author": "[意] 贝卡里亚",
+     "source": "维基文库",
+     "license": "公有领域（作者逝世逾 70 年；维基文库开放校对文本）",
+     "edition": "1764 年意大利文原刊本（维基文库校本）",
+     "note": "原文语种照录",
+     "title": "贝卡里亚：论犯罪与刑罚（Dei delitti e delle pene，意大利文原文）"
+    },
+    "id": "01"
+   }
+  ]
+ }
+}

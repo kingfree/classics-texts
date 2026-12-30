@@ -1,0 +1,86 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "105. 狄更斯 著作（《匹克威克外传》《大卫·科波菲尔》《艰难时世》）",
+ "dir": "07_艾德勒书单/105_狄更斯_著作匹克威克外传·大卫·科波菲尔·艰难时世",
+ "texts": [
+  {
+   "id": "01",
+   "title": "狄更斯：匹克威克外传（The Pickwick Papers）",
+   "status": "已获取",
+   "file": "text/01_狄更斯：匹克威克外传（The_Pickwick_Papers）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/580",
+   "note": "英文",
+   "cjk": 0,
+   "words": 306027
+  },
+  {
+   "id": "02",
+   "title": "狄更斯：大卫·科波菲尔（David Copperfield）",
+   "status": "已获取",
+   "file": "text/02_狄更斯：大卫·科波菲尔（David_Copperfield）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/766",
+   "note": "英文",
+   "cjk": 0,
+   "words": 359911
+  },
+  {
+   "id": "03",
+   "title": "狄更斯：艰难时世（Hard Times）",
+   "status": "已获取",
+   "file": "text/03_狄更斯：艰难时世（Hard_Times）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/786",
+   "note": "英文",
+   "cjk": 0,
+   "words": 105297
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "105. 狄更斯 著作（《匹克威克外传》《大卫·科波菲尔》《艰难时世》）",
+  "dir": "07_艾德勒书单/105_狄更斯_著作匹克威克外传·大卫·科波菲尔·艰难时世",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 580,
+    "fm": {
+     "title": "狄更斯：匹克威克外传（The Pickwick Papers）",
+     "author": "狄更斯",
+     "edition": "Project Gutenberg #580",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #580；作者 1870 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 766,
+    "fm": {
+     "title": "狄更斯：大卫·科波菲尔（David Copperfield）",
+     "author": "狄更斯",
+     "edition": "Project Gutenberg #766",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #766；作者 1870 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "gutenberg",
+    "ebook": 786,
+    "fm": {
+     "title": "狄更斯：艰难时世（Hard Times）",
+     "author": "狄更斯",
+     "edition": "Project Gutenberg #786",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #786；作者 1870 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   }
+  ]
+ }
+}

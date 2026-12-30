@@ -1,0 +1,110 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "68. 斯威夫特 《木桶的故事》《斯特拉日记》《格列佛游记》《一个小小的建议》",
+ "dir": "07_艾德勒书单/068_斯威夫特_木桶的故事·斯特拉日记·格列佛游记·一个小小的建议",
+ "texts": [
+  {
+   "id": "01",
+   "title": "斯威夫特：格列佛游记（Gulliver's Travels）",
+   "status": "已获取",
+   "file": "text/01_斯威夫特：格列佛游记（Gulliver's_Travels）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/829",
+   "note": "英文",
+   "cjk": 0,
+   "words": 105316
+  },
+  {
+   "id": "02",
+   "title": "斯威夫特：木桶的故事（A Tale of a Tub）",
+   "status": "已获取",
+   "file": "text/02_斯威夫特：木桶的故事（A_Tale_of_a_Tub）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/4737",
+   "note": "英文",
+   "cjk": 0,
+   "words": 46312
+  },
+  {
+   "id": "03",
+   "title": "斯威夫特：斯特拉日记（The Journal to Stella）",
+   "status": "已获取",
+   "file": "text/03_斯威夫特：斯特拉日记（The_Journal_to_Stella）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/4208",
+   "note": "英文",
+   "cjk": 0,
+   "words": 239007
+  },
+  {
+   "id": "04",
+   "title": "斯威夫特：一个小小的建议（A Modest Proposal）",
+   "status": "已获取",
+   "file": "text/04_斯威夫特：一个小小的建议（A_Modest_Proposal）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/1080",
+   "note": "英文政论",
+   "cjk": 0,
+   "words": 3425
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "68. 斯威夫特 《木桶的故事》《斯特拉日记》《格列佛游记》《一个小小的建议》",
+  "dir": "07_艾德勒书单/068_斯威夫特_木桶的故事·斯特拉日记·格列佛游记·一个小小的建议",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 829,
+    "fm": {
+     "title": "斯威夫特：格列佛游记（Gulliver's Travels）",
+     "author": "斯威夫特",
+     "edition": "Project Gutenberg #829",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #829；作者 1745 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 4737,
+    "fm": {
+     "title": "斯威夫特：木桶的故事（A Tale of a Tub）",
+     "author": "斯威夫特",
+     "edition": "Project Gutenberg #4737",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #4737；作者 1745 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "gutenberg",
+    "ebook": 4208,
+    "fm": {
+     "title": "斯威夫特：斯特拉日记（The Journal to Stella）",
+     "author": "斯威夫特",
+     "edition": "Project Gutenberg #4208",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #4208；作者 1745 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "gutenberg",
+    "ebook": 1080,
+    "fm": {
+     "title": "斯威夫特：一个小小的建议（A Modest Proposal）",
+     "author": "斯威夫特",
+     "edition": "Project Gutenberg #1080",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #1080；作者 1745 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文政论"
+    }
+   }
+  ]
+ }
+}

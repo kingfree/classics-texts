@@ -1,0 +1,84 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "66. 莱布尼茨 《形而上学谈》《人类理智新论》《单子论》",
+ "dir": "07_艾德勒书单/066_莱布尼茨_形而上学谈·人类理智新论·单子论",
+ "texts": [
+  {
+   "id": "01",
+   "title": "莱布尼茨：神义论（Theodicy）",
+   "status": "已获取",
+   "file": "text/01_莱布尼茨：神义论（Theodicy）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/17147",
+   "note": "英译",
+   "cjk": 0,
+   "words": 186909
+  },
+  {
+   "id": "02",
+   "title": "莱布尼茨：单子论 法文（La monadologie）",
+   "status": "已获取",
+   "file": "text/02_莱布尼茨：单子论_法文（La_monadologie）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/17641",
+   "note": "法文（1909 版）",
+   "cjk": 0,
+   "words": 46738
+  },
+  {
+   "id": "03",
+   "title": "莱布尼茨 《形而上学谈》《人类理智新论》《单子论》（未获取部分）",
+   "status": "未获取（《形而上学谈》《人类理智新论》Gutenberg 未检出）",
+   "file": "",
+   "source": "Project Gutenberg",
+   "note": "Gutenberg（Leibniz / New Essays 检索仅得神义论、单子论等；New Essays 仅见 Dewey 述评）",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "66. 莱布尼茨 《形而上学谈》《人类理智新论》《单子论》",
+  "dir": "07_艾德勒书单/066_莱布尼茨_形而上学谈·人类理智新论·单子论",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 17147,
+    "fm": {
+     "title": "莱布尼茨：神义论（Theodicy）",
+     "author": "莱布尼茨",
+     "edition": "Project Gutenberg #17147",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #17147；作者 1716 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英译"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 17641,
+    "fm": {
+     "title": "莱布尼茨：单子论 法文（La monadologie）",
+     "author": "莱布尼茨",
+     "edition": "Project Gutenberg #17641",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #17641；作者 1716 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "法文（1909 版）"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "manual",
+    "status": "未获取（《形而上学谈》《人类理智新论》Gutenberg 未检出）",
+    "fm": {
+     "title": "莱布尼茨 《形而上学谈》《人类理智新论》《单子论》（未获取部分）",
+     "author": "莱布尼茨",
+     "source": "Project Gutenberg",
+     "note": "Gutenberg（Leibniz / New Essays 检索仅得神义论、单子论等；New Essays 仅见 Dewey 述评）"
+    },
+    "note": "Gutenberg（Leibniz / New Essays 检索仅得神义论、单子论等；New Essays 仅见 Dewey 述评）"
+   }
+  ]
+ }
+}

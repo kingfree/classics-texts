@@ -1,0 +1,110 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "卡拉马佐夫兄弟",
+ "dir": "03_希腊罗马基督教/卡拉马佐夫兄弟",
+ "texts": [
+  {
+   "id": 28054,
+   "title": "卡拉马佐夫兄弟（The Brothers Karamazov，Constance Garnett 英译）",
+   "status": "已获取",
+   "file": "text/28054_卡拉马佐夫兄弟（The_Brothers_Karamazov，Constance_Garnett_英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/28054",
+   "note": "十二卷及尾声全译",
+   "cjk": 0,
+   "words": 359018
+  },
+  {
+   "id": "02",
+   "title": "卡拉马佐夫兄弟（Братья Карамазовы，俄文原文，现代正字法）",
+   "status": "已获取",
+   "file": "text/02_卡拉马佐夫兄弟（Братья_Карамазовы，俄文原文，现代正字法）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/dostoevskyi-bratjya-karamazovi/Dostoevskyi_Bratjya_Karamazovi_djvu.txt",
+   "note": "俄文原文全本；纯文本",
+   "cjk": 0,
+   "words": 0
+  },
+  {
+   "id": "03",
+   "title": "卡拉马佐夫兄弟（Братья Карамазовы，1882 年俄文初版影印 OCR）",
+   "status": "已获取",
+   "file": "text/03_卡拉马佐夫兄弟（Братья_Карамазовы，1882_年俄文初版影印_OCR）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/bratiakaramazov00dost/bratiakaramazov00dost_djvu.txt",
+   "note": "俄文初版 OCR 纯文本（旧拼写）",
+   "cjk": 0,
+   "words": 377
+  },
+  {
+   "id": "04",
+   "title": "卡拉马佐夫兄弟现代译本与中译本（Pevear/Volokhonsky 1990、Avsey 1994、耿济之/荣如德中译等）",
+   "status": "未下载（现代版权译本，版权保护）",
+   "file": "",
+   "source": "Vintage / Oxford / 上海译文出版社等",
+   "note": "现代版权译本，仅登记未下载",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "卡拉马佐夫兄弟",
+  "dir": "03_希腊罗马基督教/卡拉马佐夫兄弟",
+  "texts": [
+   {
+    "id": 28054,
+    "kind": "gutenberg",
+    "ebook": 28054,
+    "fm": {
+     "title": "卡拉马佐夫兄弟（The Brothers Karamazov，Constance Garnett 英译）",
+     "author": "陀思妥耶夫斯基",
+     "edition": "Project Gutenberg #28054（Constance Garnett 译，1912）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #28054，Constance Garnett 译，1912）",
+     "note": "十二卷及尾声全译"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "url",
+    "url": "https://archive.org/download/dostoevskyi-bratjya-karamazovi/Dostoevskyi_Bratjya_Karamazovi_djvu.txt",
+    "fmt": "txt",
+    "name": "dostoevsky_karamazovy_ru_modern",
+    "fm": {
+     "title": "卡拉马佐夫兄弟（Братья Карамазовы，俄文原文，现代正字法）",
+     "author": "陀思妥耶夫斯基",
+     "edition": "俄文现代正字法文本",
+     "source": "archive.org",
+     "license": "公有领域（陀思妥耶夫斯基 1881 年去世；俄文原作）",
+     "note": "俄文原文全本；纯文本"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "url",
+    "url": "https://archive.org/download/bratiakaramazov00dost/bratiakaramazov00dost_djvu.txt",
+    "fmt": "txt",
+    "name": "dostoevsky_karamazovy_1882",
+    "fm": {
+     "title": "卡拉马佐夫兄弟（Братья Карамазовы，1882 年俄文初版影印 OCR）",
+     "author": "陀思妥耶夫斯基",
+     "edition": "1882 年俄文初版（旧拼写）",
+     "source": "archive.org",
+     "license": "公有领域（archive.org 扫描本，俄文初版，1882）",
+     "note": "俄文初版 OCR 纯文本（旧拼写）"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "manual",
+    "status": "未下载（现代版权译本，版权保护）",
+    "fm": {
+     "title": "卡拉马佐夫兄弟现代译本与中译本（Pevear/Volokhonsky 1990、Avsey 1994、耿济之/荣如德中译等）",
+     "source": "Vintage / Oxford / 上海译文出版社等"
+    },
+    "note": "现代版权译本，仅登记未下载"
+   }
+  ]
+ }
+}

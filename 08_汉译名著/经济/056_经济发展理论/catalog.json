@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "56. [美] 熊彼特 经济发展理论",
+ "dir": "08_汉译名著/经济/056_经济发展理论",
+ "texts": [
+  {
+   "id": "01",
+   "title": "熊彼特：经济发展理论（Theorie der wirtschaftlichen Entwicklung，德文原文）",
+   "status": "已获取",
+   "file": "text/01_熊彼特：经济发展理论（Theorie_der_wirtschaftlichen_Entwicklung，德文原文）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/1774842398416-schumpeter-1912-theorie-der-wirtschaftlichen-entwicklung/1774842398416_Schumpeter_1912_Theorie%20der%20wirtschaftlichen%20Entwicklung_djvu.txt",
+   "note": "德文原文",
+   "cjk": 0,
+   "words": 192280
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "56. [美] 熊彼特 经济发展理论",
+  "dir": "08_汉译名著/经济/056_经济发展理论",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/1774842398416-schumpeter-1912-theorie-der-wirtschaftlichen-entwicklung/1774842398416_Schumpeter_1912_Theorie%20der%20wirtschaftlichen%20Entwicklung_djvu.txt",
+    "fmt": "txt",
+    "name": "1774842398416-schumpeter-1912-theorie-der-wirtschaftlichen-e",
+    "fm": {
+     "title": "熊彼特：经济发展理论（Theorie der wirtschaftlichen Entwicklung，德文原文）",
+     "author": "约瑟夫·熊彼特",
+     "edition": "1912 年德文初版（archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（作者 1950 年卒，逝世满 70 年（英/欧，2021 年起）；1912 年德文初版，美国出版满 95 年）",
+     "note": "德文原文"
+    },
+    "path": "（本地源件，未随库发布）"
+   }
+  ]
+ }
+}

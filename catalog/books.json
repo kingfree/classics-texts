@@ -1,0 +1,8621 @@
+[
+ {
+  "id": "b92c8061fac",
+  "stream": "01_华夏",
+  "path": "01_华夏/楚辞",
+  "title": "楚辞",
+  "author": "",
+  "era": "战国—汉",
+  "streamTitle": "华夏脉络",
+  "texts": [
+   "t6578e147d9",
+   "tec7088fddf",
+   "t2ee66977b1"
+  ],
+  "chars": 364829,
+  "words": 312,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bc5ddc28e4b",
+  "stream": "01_华夏",
+  "path": "01_华夏/传习录",
+  "title": "传习录（王阳明）",
+  "author": "王阳明",
+  "era": "1518年",
+  "streamTitle": "华夏脉络",
+  "texts": [
+   "te320a854c5",
+   "tb4dc290d8f",
+   "td6928cab43"
+  ],
+  "chars": 205809,
+  "words": 1,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b03e917a21b",
+  "stream": "01_华夏",
+  "path": "01_华夏/春秋经",
+  "title": "春秋经",
+  "author": "",
+  "era": "春秋末编定",
+  "streamTitle": "华夏脉络",
+  "texts": [
+   "t4ddac64843",
+   "t777343fdd8"
+  ],
+  "chars": 76544,
+  "words": 9,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b6c04df694b",
+  "stream": "01_华夏",
+  "path": "01_华夏/尔雅",
+  "title": "尔雅",
+  "author": "",
+  "era": "战国—汉初层累",
+  "streamTitle": "华夏脉络",
+  "texts": [
+   "tc2c066a7ff",
+   "t676b3ec67a",
+   "tdfa6feec0e"
+  ],
+  "chars": 430618,
+  "words": 172,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b76af1eaa24",
+  "stream": "01_华夏",
+  "path": "01_华夏/附_Z盘经史文献",
+  "title": "附_Z盘经史文献",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "t2e7c5389a7",
+   "teb76c2a409",
+   "t7af3f77565"
+  ],
+  "chars": 140407,
+  "words": 44,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd",
+   "restricted"
+  ]
+ },
+ {
+  "id": "b977a832139",
+  "stream": "01_华夏",
+  "path": "01_华夏/公羊传",
+  "title": "公羊传",
+  "author": "",
+  "era": "战国口传，汉初著竹帛",
+  "streamTitle": "华夏脉络",
+  "texts": [
+   "t2d630371a1",
+   "ta249dd8ce4"
+  ],
+  "chars": 428736,
+  "words": 317,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b844bf2fe1a",
+  "stream": "01_华夏",
+  "path": "01_华夏/穀梁传",
+  "title": "穀梁传",
+  "author": "",
+  "era": "战国口传，汉初著竹帛",
+  "streamTitle": "华夏脉络",
+  "texts": [
+   "tdd99a52aca",
+   "tb60dff9e8b"
+  ],
+  "chars": 243485,
+  "words": 220,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b76762bd22d",
+  "stream": "01_华夏",
+  "path": "01_华夏/韩非子",
+  "title": "韩非子",
+  "author": "",
+  "era": "战国末",
+  "streamTitle": "华夏脉络",
+  "texts": [
+   "te060789a90",
+   "t235af134bb",
+   "teaef53fd5a"
+  ],
+  "chars": 350094,
+  "words": 4045,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "be52c6bc321",
+  "stream": "01_华夏",
+  "path": "01_华夏/汉书",
+  "title": "汉书（班固）",
+  "author": "班固",
+  "era": "东汉",
+  "streamTitle": "华夏脉络",
+  "texts": [
+   "t37160994e6",
+   "t69eb9a5d27",
+   "t7626e7492a",
+   "t47fc6241b1"
+  ],
+  "chars": 3032083,
+  "words": 4737,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd",
+   "sa"
+  ]
+ },
+ {
+  "id": "b25050e8671",
+  "stream": "01_华夏",
+  "path": "01_华夏/红楼梦",
+  "title": "红楼梦（曹雪芹）",
+  "author": "曹雪芹",
+  "era": "清",
+  "streamTitle": "华夏脉络",
+  "texts": [
+   "ta4f02ad89b",
+   "td57caa2a4d",
+   "tefdf4f2e38",
+   "t4458710bda",
+   "t1df1f17df4",
+   "t9c657a3935"
+  ],
+  "chars": 3588488,
+  "words": 412,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd",
+   "restricted"
+  ]
+ },
+ {
+  "id": "bb4fa87fe53",
+  "stream": "01_华夏",
+  "path": "01_华夏/黄帝内经",
+  "title": "黄帝内经",
+  "author": "",
+  "era": "战国—汉层累",
+  "streamTitle": "华夏脉络",
+  "texts": [
+   "t296f0917ed",
+   "tef6df819cc",
+   "tda8f790f9a",
+   "t323f69bd09",
+   "te736d5423a",
+   "t6c9063ced9"
+  ],
+  "chars": 1602941,
+  "words": 336,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "be1af34d78f",
+  "stream": "01_华夏",
+  "path": "01_华夏/老子",
+  "title": "老子",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "tbb5a4fe33c",
+   "ta4218ae96a",
+   "t7206c4d396",
+   "t30c5006ee7",
+   "tcc9fb82943",
+   "t8a02b02fd3",
+   "tb8ad0bad17",
+   "t562fb3b8bb",
+   "t42f703b961",
+   "tdaca01e876",
+   "t04e26ecf84",
+   "t5c7292a408",
+   "t9e0be5c9c5",
+   "te2b61db3b1",
+   "t2c82ebeed5",
+   "t0f3056836c",
+   "t2b86ea4565",
+   "taeb8307a5c",
+   "tf3ec0b075b",
+   "t1d8bea449f",
+   "t510722b43b",
+   "t253b594bf7",
+   "t5ed8f768d1",
+   "td55a0f9ae9",
+   "t9afe751a73",
+   "t765cab6a61",
+   "t6748d26160"
+  ],
+  "chars": 754662,
+  "words": 3503,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd",
+   "restricted"
+  ]
+ },
+ {
+  "id": "b0959d4ce2e",
+  "stream": "01_华夏",
+  "path": "01_华夏/礼记",
+  "title": "礼记（戴圣编）",
+  "author": "戴圣编",
+  "era": "西汉编纂",
+  "streamTitle": "华夏脉络",
+  "texts": [
+   "taaee855cb0",
+   "t5bfc1ae09c",
+   "t64376ca01a",
+   "t214338af6b"
+  ],
+  "chars": 2345244,
+  "words": 787,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bbbfb8fba32",
+  "stream": "01_华夏",
+  "path": "01_华夏/论衡",
+  "title": "论衡（王充）",
+  "author": "王充",
+  "era": "约80年",
+  "streamTitle": "华夏脉络",
+  "texts": [
+   "teeaa014678",
+   "t36c28c2303",
+   "t292a768b61"
+  ],
+  "chars": 637513,
+  "words": 35,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "ba3e5c9b3c4",
+  "stream": "01_华夏",
+  "path": "01_华夏/论语",
+  "title": "论语",
+  "author": "",
+  "era": "春秋末—战国初编定",
+  "streamTitle": "华夏脉络",
+  "texts": [
+   "t866f121a77",
+   "t833c20823d",
+   "t453db7562f",
+   "t03c0403594"
+  ],
+  "chars": 498016,
+  "words": 2891,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b46227f4c12",
+  "stream": "01_华夏",
+  "path": "01_华夏/骆驼祥子",
+  "title": "骆驼祥子（老舍）",
+  "author": "老舍",
+  "era": "1936年",
+  "streamTitle": "华夏脉络",
+  "texts": [
+   "t38c0d838ad"
+  ],
+  "chars": 117851,
+  "words": 10,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b8db333206d",
+  "stream": "01_华夏",
+  "path": "01_华夏/孟子",
+  "title": "孟子",
+  "author": "",
+  "era": "战国中后期",
+  "streamTitle": "华夏脉络",
+  "texts": [
+   "tcefdaa488e",
+   "t434fb16d97",
+   "t2d11828df0",
+   "t50e9c6432c"
+  ],
+  "chars": 636361,
+  "words": 24,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b1196776f01",
+  "stream": "01_华夏",
+  "path": "01_华夏/明夷待访录",
+  "title": "明夷待访录（黄宗羲）",
+  "author": "黄宗羲",
+  "era": "1663年",
+  "streamTitle": "华夏脉络",
+  "texts": [
+   "tc3e0e256b1"
+  ],
+  "chars": 19511,
+  "words": 0,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bf53f605def",
+  "stream": "01_华夏",
+  "path": "01_华夏/墨子",
+  "title": "墨子（现存53篇）",
+  "author": "现存53篇",
+  "era": "战国",
+  "streamTitle": "华夏脉络",
+  "texts": [
+   "taf64f4f0e1",
+   "t93d1bd45c6",
+   "t30a1b40a5d"
+  ],
+  "chars": 233600,
+  "words": 16,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b76fd1250b6",
+  "stream": "01_华夏",
+  "path": "01_华夏/呐喊",
+  "title": "呐喊（鲁迅）",
+  "author": "鲁迅",
+  "era": "1923年",
+  "streamTitle": "华夏脉络",
+  "texts": [
+   "t1a1a2a2abc",
+   "tfc1fb64f91"
+  ],
+  "chars": 64670,
+  "words": 1932,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b0cf42ef22a",
+  "stream": "01_华夏",
+  "path": "01_华夏/彷徨",
+  "title": "彷徨（鲁迅）",
+  "author": "鲁迅",
+  "era": "1926年",
+  "streamTitle": "华夏脉络",
+  "texts": [
+   "t6ccbcd251d"
+  ],
+  "chars": 60731,
+  "words": 39,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b38cb23063a",
+  "stream": "01_华夏",
+  "path": "01_华夏/清代学术概论",
+  "title": "清代学术概论（梁启超）",
+  "author": "梁启超",
+  "era": "1920年",
+  "streamTitle": "华夏脉络",
+  "texts": [
+   "tc9c796c845"
+  ],
+  "chars": 48479,
+  "words": 10,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b1d2b4bdc08",
+  "stream": "01_华夏",
+  "path": "01_华夏/日知录",
+  "title": "日知录（顾炎武）",
+  "author": "顾炎武",
+  "era": "1670年",
+  "streamTitle": "华夏脉络",
+  "texts": [
+   "ta6c2264a69",
+   "ta0f9ba3ead",
+   "t4c0e4c1667",
+   "t1b24e979f9"
+  ],
+  "chars": 1531060,
+  "words": 128,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bd3c82d130f",
+  "stream": "01_华夏",
+  "path": "01_华夏/三国演义",
+  "title": "三国演义（罗贯中）",
+  "author": "罗贯中",
+  "era": "元末明初",
+  "streamTitle": "华夏脉络",
+  "texts": [
+   "t62de3da83c",
+   "tf6a7880284",
+   "ted15e1de20"
+  ],
+  "chars": 1560870,
+  "words": 489,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b86f119e212",
+  "stream": "01_华夏",
+  "path": "01_华夏/尚书",
+  "title": "尚书（今文29篇）",
+  "author": "今文29篇",
+  "era": "西周—春秋层累，汉定型",
+  "streamTitle": "华夏脉络",
+  "texts": [
+   "tb23eaf4001",
+   "t380499ccf4",
+   "t8ebf6e53a3",
+   "t800a85ee98",
+   "t4d80fbff3d",
+   "t48849c4912"
+  ],
+  "chars": 779071,
+  "words": 22502,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bfcd6ee5b6c",
+  "stream": "01_华夏",
+  "path": "01_华夏/诗经",
+  "title": "诗经",
+  "author": "",
+  "era": "西周初—春秋中",
+  "streamTitle": "华夏脉络",
+  "texts": [
+   "tc8b24e0e12",
+   "t0eb91e4000",
+   "td2bc2f9f49",
+   "tad6dad0140"
+  ],
+  "chars": 1227631,
+  "words": 1789,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bbba739e627",
+  "stream": "01_华夏",
+  "path": "01_华夏/史记",
+  "title": "史记（司马迁）",
+  "author": "司马迁",
+  "era": "西汉",
+  "streamTitle": "华夏脉络",
+  "texts": [
+   "tea4baf3aa9",
+   "t93fe553496",
+   "t20488e0d20",
+   "t76c05c3093",
+   "tb58225e865",
+   "t5ebebba809",
+   "tee94f4b3b7",
+   "te550d82718"
+  ],
+  "chars": 4446699,
+  "words": 18118,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd",
+   "sa"
+  ]
+ },
+ {
+  "id": "b6d12f69f66",
+  "stream": "01_华夏",
+  "path": "01_华夏/水浒传",
+  "title": "水浒传（施耐庵）",
+  "author": "施耐庵",
+  "era": "元末明初",
+  "streamTitle": "华夏脉络",
+  "texts": [
+   "tbd22b8e11a",
+   "tf3653144c7",
+   "tc1f37a7805"
+  ],
+  "chars": 2091854,
+  "words": 39,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b341eeae89d",
+  "stream": "01_华夏",
+  "path": "01_华夏/四书章句集注",
+  "title": "四书章句集注（朱熹）",
+  "author": "朱熹",
+  "era": "1190年",
+  "streamTitle": "华夏脉络",
+  "texts": [
+   "t93a627360b",
+   "t38946823a8",
+   "tef9242c6d9",
+   "t5f41416f04"
+  ],
+  "chars": 697912,
+  "words": 1023,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b8db34ce5f7",
+  "stream": "01_华夏",
+  "path": "01_华夏/孙子兵法",
+  "title": "孙子兵法",
+  "author": "",
+  "era": "春秋末",
+  "streamTitle": "华夏脉络",
+  "texts": [
+   "t78b94112e7",
+   "ta0a93f554d",
+   "tae3b84ae82",
+   "t3eba761b13",
+   "tbfa766642b",
+   "t9fae62eaf3"
+  ],
+  "chars": 389021,
+  "words": 9,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bdd046442f8",
+  "stream": "01_华夏",
+  "path": "01_华夏/文史通义",
+  "title": "文史通义（章学诚）",
+  "author": "章学诚",
+  "era": "1772年",
+  "streamTitle": "华夏脉络",
+  "texts": [
+   "teaa2baaf12",
+   "t4f8abbf43d",
+   "t268981dc41"
+  ],
+  "chars": 242801,
+  "words": 1,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "be6ea55550e",
+  "stream": "01_华夏",
+  "path": "01_华夏/文心雕龙",
+  "title": "文心雕龙（刘勰）",
+  "author": "刘勰",
+  "era": "南朝梁",
+  "streamTitle": "华夏脉络",
+  "texts": [
+   "t957a9e14f2",
+   "t66055302d1",
+   "tc2712cbcfc",
+   "tf2d72d38aa"
+  ],
+  "chars": 209906,
+  "words": 32,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b43e43b0947",
+  "stream": "01_华夏",
+  "path": "01_华夏/西游记",
+  "title": "西游记（吴承恩）",
+  "author": "吴承恩",
+  "era": "明",
+  "streamTitle": "华夏脉络",
+  "texts": [
+   "ta79f95505b"
+  ],
+  "chars": 589660,
+  "words": 24,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b5cb756743c",
+  "stream": "01_华夏",
+  "path": "01_华夏/孝经",
+  "title": "孝经",
+  "author": "",
+  "era": "战国末—汉初",
+  "streamTitle": "华夏脉络",
+  "texts": [
+   "tb1cad3860e",
+   "td7d4b00c1d",
+   "t805e6b1082",
+   "t7c085923fb",
+   "ta9237dd3f0"
+  ],
+  "chars": 184083,
+  "words": 369,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b2c0ebc0317",
+  "stream": "01_华夏",
+  "path": "01_华夏/荀子",
+  "title": "荀子",
+  "author": "",
+  "era": "战国末",
+  "streamTitle": "华夏脉络",
+  "texts": [
+   "t1ed210aec8",
+   "t01d1bf136a",
+   "t1e9861554b"
+  ],
+  "chars": 602904,
+  "words": 70,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b455d5a4e6b",
+  "stream": "01_华夏",
+  "path": "01_华夏/仪礼",
+  "title": "仪礼",
+  "author": "",
+  "era": "战国编定",
+  "streamTitle": "华夏脉络",
+  "texts": [
+   "td08d34f861",
+   "tc8d88abb75"
+  ],
+  "chars": 662786,
+  "words": 198,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b9aab9a4559",
+  "stream": "01_华夏",
+  "path": "01_华夏/中国哲学史大纲",
+  "title": "中国哲学史大纲（胡适）",
+  "author": "胡适",
+  "era": "1919年",
+  "streamTitle": "华夏脉络",
+  "texts": [
+   "t32ad523c78"
+  ],
+  "chars": 144335,
+  "words": 123,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b9dcb46b118",
+  "stream": "01_华夏",
+  "path": "01_华夏/周礼",
+  "title": "周礼",
+  "author": "",
+  "era": "战国（托名周公）",
+  "streamTitle": "华夏脉络",
+  "texts": [
+   "t4ff8f74706",
+   "t248691ba04",
+   "t9a1144c17c"
+  ],
+  "chars": 3027626,
+  "words": 402,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bc52c5817b5",
+  "stream": "01_华夏",
+  "path": "01_华夏/周易·传",
+  "title": "周易·传（十翼）",
+  "author": "十翼",
+  "era": "战国—汉初",
+  "streamTitle": "华夏脉络",
+  "texts": [
+   "t0224573e75",
+   "t0186ed420f"
+  ],
+  "chars": 80636,
+  "words": 2665,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bd0b093c6b9",
+  "stream": "01_华夏",
+  "path": "01_华夏/周易·经",
+  "title": "周易·经（卦爻辞）",
+  "author": "卦爻辞",
+  "era": "西周",
+  "streamTitle": "华夏脉络",
+  "texts": [
+   "t5818bf7283",
+   "t365e57ab68",
+   "t63144da527",
+   "t6a2c41c934"
+  ],
+  "chars": 690092,
+  "words": 3982,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b0372b15aa0",
+  "stream": "01_华夏",
+  "path": "01_华夏/庄子",
+  "title": "庄子（33篇）",
+  "author": "33篇",
+  "era": "战国中后期—汉初层累",
+  "streamTitle": "华夏脉络",
+  "texts": [
+   "t1d3ffa6dda",
+   "tf33f34173b",
+   "ta14352796d",
+   "t76087ad04c"
+  ],
+  "chars": 585422,
+  "words": 27,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b1d5fcfc8d1",
+  "stream": "01_华夏",
+  "path": "01_华夏/资治通鉴",
+  "title": "资治通鉴（司马光）",
+  "author": "司马光",
+  "era": "北宋",
+  "streamTitle": "华夏脉络",
+  "texts": [
+   "taaf483b423",
+   "tcf857c71cd",
+   "te8ed638085",
+   "tc3e5fcd59e"
+  ],
+  "chars": 11921444,
+  "words": 30,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd",
+   "sa"
+  ]
+ },
+ {
+  "id": "bf2ab167b6b",
+  "stream": "01_华夏",
+  "path": "01_华夏/左传",
+  "title": "左传",
+  "author": "",
+  "era": "战国中期成书",
+  "streamTitle": "华夏脉络",
+  "texts": [
+   "t50ca896878",
+   "t169638f9a5"
+  ],
+  "chars": 1227189,
+  "words": 70,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b9f28dd5b0c",
+  "stream": "02_印度佛教",
+  "path": "02_印度佛教/奥义书",
+  "title": "奥义书",
+  "author": "",
+  "era": "约前800—前200年层累",
+  "streamTitle": "印度 — 佛教脉络",
+  "texts": [
+   "tbd7a24226b",
+   "t02278fbd30",
+   "t84550e8ebd",
+   "t34028c2e71",
+   "t04e7594d88",
+   "t00f2b51e48",
+   "t8925acdc8d",
+   "t30104cf5d6",
+   "t7de9233b46",
+   "tcaaa767f49",
+   "t2514c88921",
+   "tee7acc11de",
+   "tc142d7d64f",
+   "t6d37fe7c1d",
+   "t5b0e3d4170",
+   "t4f0932c241",
+   "t26dc7cf0fe",
+   "td3981ad6b3",
+   "t20125afccb",
+   "tcc49ba9b9a",
+   "te0bf9875b6",
+   "t260fafd304"
+  ],
+  "chars": 171,
+  "words": 827898,
+  "langs": [
+   "en",
+   "und"
+  ],
+  "licenseClasses": [
+   "nc",
+   "pd"
+  ]
+ },
+ {
+  "id": "bf85d3e3fce",
+  "stream": "02_印度佛教",
+  "path": "02_印度佛教/八章书",
+  "title": "八章书（巴尼尼）",
+  "author": "巴尼尼",
+  "era": "前4世纪",
+  "streamTitle": "印度 — 佛教脉络",
+  "texts": [
+   "t03a9e04913",
+   "tcbd0b905fe",
+   "ta976b0ecde",
+   "ta2686ecc9a",
+   "t23afe3948e",
+   "t6323d1d675"
+  ],
+  "chars": 15,
+  "words": 664372,
+  "langs": [
+   "en",
+   "und"
+  ],
+  "licenseClasses": [
+   "nc",
+   "pd"
+  ]
+ },
+ {
+  "id": "b5ac0c61050",
+  "stream": "02_印度佛教",
+  "path": "02_印度佛教/巴利三藏",
+  "title": "巴利三藏（南传总集）",
+  "author": "南传总集",
+  "era": "约前1世纪写定",
+  "streamTitle": "印度 — 佛教脉络",
+  "texts": [
+   "t59375f71e9",
+   "tafc50b122c",
+   "t9150c75f22",
+   "t7d4f63a184",
+   "t7419364fe2",
+   "t293dfa63fb",
+   "t164c02ef2e",
+   "t4893fc39b7",
+   "tf9adad4cda",
+   "t5608a370d2",
+   "t83e6d7bda9",
+   "t59b9479057",
+   "t9fa2a243a5",
+   "t3d2e46e026",
+   "te0735f7424",
+   "t60af7250a2",
+   "tf1d194b3bf",
+   "t2c5c18be91",
+   "t929a195f8c",
+   "t41dcabdd65",
+   "t3d04d83b99",
+   "t00a7f60116",
+   "t81f86fd7cf",
+   "t2e5ce65b10",
+   "td431d5e044",
+   "tafd67d7067",
+   "tf091320f7e",
+   "t05a337013b",
+   "t78488df1da",
+   "t53a723dcdc",
+   "t642656cc19",
+   "t0a2c11e374",
+   "tcd6d40e05f",
+   "t2dad48c458"
+  ],
+  "chars": 2047429,
+  "words": 3440105,
+  "langs": [
+   "en",
+   "und",
+   "zh"
+  ],
+  "licenseClasses": [
+   "nc",
+   "pd",
+   "restricted"
+  ]
+ },
+ {
+  "id": "b70b005c998",
+  "stream": "02_印度佛教",
+  "path": "02_印度佛教/薄伽梵歌",
+  "title": "薄伽梵歌",
+  "author": "",
+  "era": "摩诃婆罗多内嵌，700颂",
+  "streamTitle": "印度 — 佛教脉络",
+  "texts": [
+   "t0bf03c7c87",
+   "t80a50f689d",
+   "tbcaf97f01c",
+   "t41834b8c3a",
+   "t8eb4273923"
+  ],
+  "chars": 43,
+  "words": 533214,
+  "langs": [
+   "en",
+   "und"
+  ],
+  "licenseClasses": [
+   "nc",
+   "pd",
+   "restricted"
+  ]
+ },
+ {
+  "id": "bd5cca2c632",
+  "stream": "02_印度佛教",
+  "path": "02_印度佛教/成唯识论10卷",
+  "title": "成唯识论10卷（护法等·玄奘译编）",
+  "author": "护法等·玄奘译编",
+  "era": "唐译编",
+  "streamTitle": "印度 — 佛教脉络",
+  "texts": [
+   "t8b226734e4",
+   "t2cba2d063c",
+   "t1fd1a6a522",
+   "t5ac18c0799",
+   "tfaa23c4129"
+  ],
+  "chars": 1081739,
+  "words": 598,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "nc"
+  ]
+ },
+ {
+  "id": "b5f1e1fbfc7",
+  "stream": "02_印度佛教",
+  "path": "02_印度佛教/解深密经",
+  "title": "解深密经（玄奘译）",
+  "author": "玄奘译",
+  "era": "唐译",
+  "streamTitle": "印度 — 佛教脉络",
+  "texts": [
+   "te0a7feb02b",
+   "tb02b972081",
+   "ta6a21fc47c",
+   "tecb94e0896",
+   "t0c6ce47d65",
+   "t894ea894e8"
+  ],
+  "chars": 91426,
+  "words": 208,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "nc"
+  ]
+ },
+ {
+  "id": "bbf5e99020a",
+  "stream": "02_印度佛教",
+  "path": "02_印度佛教/金刚经",
+  "title": "金刚经（鸠摩罗什译）",
+  "author": "鸠摩罗什译",
+  "era": "姚秦，401年译",
+  "streamTitle": "印度 — 佛教脉络",
+  "texts": [
+   "tad2b24f919",
+   "t3ba8c12e61",
+   "t4676ba3517",
+   "t4bdfa3bfa0",
+   "tbcf6d4b051",
+   "t7721cb1647",
+   "t33f88f68d8",
+   "t0554c1583c",
+   "t9196e6de67",
+   "tbc4145d406",
+   "t90eed7f639",
+   "t96a2a76d04",
+   "t672b417309",
+   "t0cc511c149",
+   "tdba9ab70c5",
+   "t914dd205bd",
+   "t3239140419",
+   "te70fec5b8f",
+   "tc72eee35a6",
+   "t6a3a4b08c9"
+  ],
+  "chars": 474111,
+  "words": 44410,
+  "langs": [
+   "nl",
+   "und",
+   "zh"
+  ],
+  "licenseClasses": [
+   "nc"
+  ]
+ },
+ {
+  "id": "bb9b6f15d81",
+  "stream": "02_印度佛教",
+  "path": "02_印度佛教/梨俱吠陀",
+  "title": "梨俱吠陀",
+  "author": "",
+  "era": "约前1500—前1200年",
+  "streamTitle": "印度 — 佛教脉络",
+  "texts": [
+   "tff2f0e2382",
+   "t483c39524c",
+   "t7cc823bc45",
+   "t46bea4d633"
+  ],
+  "chars": 31,
+  "words": 1196179,
+  "langs": [
+   "en",
+   "und"
+  ],
+  "licenseClasses": [
+   "nc",
+   "pd"
+  ]
+ },
+ {
+  "id": "b68718a81b4",
+  "stream": "02_印度佛教",
+  "path": "02_印度佛教/六祖坛经",
+  "title": "六祖坛经",
+  "author": "",
+  "era": "唐—宋层累",
+  "streamTitle": "印度 — 佛教脉络",
+  "texts": [
+   "t342fd005e4",
+   "ta3b1fadd8f"
+  ],
+  "chars": 61377,
+  "words": 1055,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "nc"
+  ]
+ },
+ {
+  "id": "bbd0a71aac6",
+  "stream": "02_印度佛教",
+  "path": "02_印度佛教/罗摩衍那",
+  "title": "罗摩衍那",
+  "author": "",
+  "era": "约前5世纪起层累",
+  "streamTitle": "印度 — 佛教脉络",
+  "texts": [
+   "t03cd6ccf62",
+   "tedbd1a1c1b",
+   "tcd404cfeb1",
+   "tff934671f5",
+   "ta3dfd5887f"
+  ],
+  "chars": 49,
+  "words": 1089026,
+  "langs": [
+   "en",
+   "und"
+  ],
+  "licenseClasses": [
+   "nc",
+   "pd"
+  ]
+ },
+ {
+  "id": "b8adea06c13",
+  "stream": "02_印度佛教",
+  "path": "02_印度佛教/摩诃婆罗多",
+  "title": "摩诃婆罗多",
+  "author": "",
+  "era": "约前4世纪—公元4世纪层累",
+  "streamTitle": "印度 — 佛教脉络",
+  "texts": [
+   "t1c3686ba34",
+   "td606d7a56e",
+   "te0eb3a8361",
+   "tcb6e513831",
+   "tdf320e4870",
+   "t308de9331d",
+   "tf6ce616559",
+   "t0b410235b9",
+   "t9b30463b2c",
+   "tce8b7d8e89",
+   "td5b2529b35",
+   "tbb298f7f58",
+   "t77cc647775",
+   "tc578fb7ac3",
+   "ta3eff2e98b",
+   "t6c18d9e182",
+   "t663331fcb3",
+   "t1466a6471b",
+   "tba8edba9f7",
+   "t07ec987ff9",
+   "tef29a35a0c",
+   "ta7b55a3682"
+  ],
+  "chars": 200,
+  "words": 4885029,
+  "langs": [
+   "en",
+   "und"
+  ],
+  "licenseClasses": [
+   "pd",
+   "restricted"
+  ]
+ },
+ {
+  "id": "b9c51ef2f24",
+  "stream": "02_印度佛教",
+  "path": "02_印度佛教/摄大乘论",
+  "title": "摄大乘论（无著·玄奘译）",
+  "author": "无著·玄奘译",
+  "era": "唐译",
+  "streamTitle": "印度 — 佛教脉络",
+  "texts": [
+   "t9723faa45a",
+   "t95e26e8027",
+   "t2af67d3e4a",
+   "t945f1a0b85",
+   "t0d29c46044",
+   "te879564664",
+   "t19d09c6b11"
+  ],
+  "chars": 491039,
+  "words": 790,
+  "langs": [
+   "zh"
+  ],
+  "licenseClasses": [
+   "nc"
+  ]
+ },
+ {
+  "id": "b50bda3142b",
+  "stream": "02_印度佛教",
+  "path": "02_印度佛教/唯识三十颂",
+  "title": "唯识三十颂（世亲·玄奘译）",
+  "author": "世亲·玄奘译",
+  "era": "唐译",
+  "streamTitle": "印度 — 佛教脉络",
+  "texts": [
+   "ta818872701",
+   "t74529924a0",
+   "t80769da02b",
+   "t854d5b056e",
+   "tf58d579c01",
+   "t73fab72f0a",
+   "t70c94fc6d5",
+   "tdecc03c546",
+   "tb5e7422792",
+   "t8367250a62",
+   "t0edaabe409",
+   "t677d74484a",
+   "tececb5303d",
+   "teca5a5882b"
+  ],
+  "chars": 109128,
+  "words": 17124,
+  "langs": [
+   "en",
+   "und",
+   "zh"
+  ],
+  "licenseClasses": [
+   "nc"
+  ]
+ },
+ {
+  "id": "b813ea71fc6",
+  "stream": "02_印度佛教",
+  "path": "02_印度佛教/心经",
+  "title": "心经（玄奘译）",
+  "author": "玄奘译",
+  "era": "唐，649年译",
+  "streamTitle": "印度 — 佛教脉络",
+  "texts": [
+   "tebbd3ce19b",
+   "t3f199f989e",
+   "t1255bf7c06",
+   "t5cbda14489",
+   "t64730e6618",
+   "t75e9588ffa",
+   "t84849d5f51",
+   "ta9cc24aeb6",
+   "tfafb42380e",
+   "t5d4c2a6d05",
+   "tf14c0e0ab3",
+   "tf5b5f7424f",
+   "ta7dd738ec5",
+   "tf846ed5686",
+   "te2f5136f0d"
+  ],
+  "chars": 76844,
+  "words": 1293,
+  "langs": [
+   "en",
+   "zh"
+  ],
+  "licenseClasses": [
+   "nc"
+  ]
+ },
+ {
+  "id": "b0995369bea",
+  "stream": "02_印度佛教",
+  "path": "02_印度佛教/因明入正理论",
+  "title": "因明入正理论（商羯罗主·玄奘译）",
+  "author": "商羯罗主·玄奘译",
+  "era": "唐译",
+  "streamTitle": "印度 — 佛教脉络",
+  "texts": [
+   "teb1d675b31",
+   "t6e91e10a93",
+   "t70d751c6dd",
+   "tccb62e646e",
+   "t0087aed31f",
+   "t08fb7e09b2",
+   "tb3f66870fd",
+   "t9a9a17d6b7",
+   "tdce1a3f6f2"
+  ],
+  "chars": 167014,
+  "words": 13729,
+  "langs": [
+   "en",
+   "und",
+   "zh"
+  ],
+  "licenseClasses": [
+   "nc"
+  ]
+ },
+ {
+  "id": "b2d070c07f8",
+  "stream": "02_印度佛教",
+  "path": "02_印度佛教/瑜伽师地论100卷",
+  "title": "瑜伽师地论100卷（弥勒说·玄奘译）",
+  "author": "弥勒说·玄奘译",
+  "era": "唐译",
+  "streamTitle": "印度 — 佛教脉络",
+  "texts": [
+   "tf0f1c6e5c6",
+   "ta42ffc0ec8",
+   "te8a6681eed",
+   "t8d0f7c551f",
+   "te0b857c247",
+   "t8e7fdcc264",
+   "t4cba660109",
+   "t9216189813",
+   "t0cacf178b8",
+   "t1565c090d6",
+   "td32d7ae708",
+   "ta4c8581dad"
+  ],
+  "chars": 3115752,
+  "words": 246546,
+  "langs": [
+   "und",
+   "zh"
+  ],
+  "licenseClasses": [
+   "nc",
+   "pd"
+  ]
+ },
+ {
+  "id": "b2dc2a4e826",
+  "stream": "02_印度佛教",
+  "path": "02_印度佛教/政事论",
+  "title": "政事论（考底利耶）",
+  "author": "考底利耶",
+  "era": "前4—前2世纪",
+  "streamTitle": "印度 — 佛教脉络",
+  "texts": [
+   "td0e6a843c0",
+   "t91f0667b54"
+  ],
+  "chars": 7,
+  "words": 271077,
+  "langs": [
+   "en",
+   "und"
+  ],
+  "licenseClasses": [
+   "nc",
+   "pd"
+  ]
+ },
+ {
+  "id": "b9f5693f9df",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/阿基米德著作",
+  "title": "阿基米德著作（阿基米德）",
+  "author": "阿基米德",
+  "era": "前3世纪",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "tb5b6692c63",
+   "t21b910c900",
+   "t371c5456e1",
+   "tfa9279a4d9",
+   "tac4dd51ec1"
+  ],
+  "chars": 52,
+  "words": 240712,
+  "langs": [
+   "el",
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b2246271368",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/奥德赛",
+  "title": "奥德赛（荷马）",
+  "author": "荷马",
+  "era": "约前8世纪",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "t6ba5ebf27e",
+   "t39e7b3ef39",
+   "te443d0d9ba",
+   "t637d6dae34",
+   "t681d33e21f",
+   "tf910b1e928"
+  ],
+  "chars": 46,
+  "words": 699186,
+  "langs": [
+   "el",
+   "en"
+  ],
+  "licenseClasses": [
+   "pd",
+   "sa"
+  ]
+ },
+ {
+  "id": "b92f8d05dec",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/伯罗奔尼撒战争史",
+  "title": "伯罗奔尼撒战争史（修昔底德）",
+  "author": "修昔底德",
+  "era": "前5世纪末",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "tb751351c92",
+   "t8105a3dbc2",
+   "tfe6573d4cf"
+  ],
+  "chars": 34,
+  "words": 527907,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b22ede75584",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/查拉图斯特拉如是说",
+  "title": "查拉图斯特拉如是说（尼采）",
+  "author": "尼采",
+  "era": "1883—1885年",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "td5c6d5055d",
+   "t7f866b062a",
+   "tcb49333276"
+  ],
+  "chars": 37,
+  "words": 302535,
+  "langs": [
+   "de",
+   "en",
+   "fr"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b3413501301",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/忏悔录",
+  "title": "忏悔录（奥古斯丁）",
+  "author": "奥古斯丁",
+  "era": "397—400年",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "t7b2e230f5d",
+   "tf0b4e9d106"
+  ],
+  "chars": 10,
+  "words": 247791,
+  "langs": [
+   "en",
+   "nl"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bfc91d90f2a",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/沉思集",
+  "title": "沉思集（笛卡尔）",
+  "author": "笛卡尔",
+  "era": "1641年",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "tc47573cf6a",
+   "te124e508ac",
+   "t88dcc7b926",
+   "tfce67a6531",
+   "tab29c206d9",
+   "t6ee28b5399"
+  ],
+  "chars": 46,
+  "words": 479554,
+  "langs": [
+   "de",
+   "en",
+   "fr",
+   "nl"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b50e9264bca",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/沉思录",
+  "title": "沉思录（马可·奥勒留）",
+  "author": "马可·奥勒留",
+  "era": "2世纪",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "t6166eaf05d",
+   "tf410b772c9"
+  ],
+  "chars": 12,
+  "words": 113039,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b604529cb56",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/城堡",
+  "title": "城堡（卡夫卡）",
+  "author": "卡夫卡",
+  "era": "1926年出版",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "t571fac0e2d",
+   "ta1899e5496"
+  ],
+  "chars": 7,
+  "words": 189915,
+  "langs": [
+   "de",
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b4e714d3b5a",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/纯粹理性批判",
+  "title": "纯粹理性批判（康德）",
+  "author": "康德",
+  "era": "1781/1787年",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "t75d6e4e63a",
+   "td2f81ef145",
+   "tb86517fde2",
+   "te7d1b426d1"
+  ],
+  "chars": 36,
+  "words": 730712,
+  "langs": [
+   "de",
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b933159960c",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/动物农场",
+  "title": "动物农场（奥威尔）",
+  "author": "奥威尔",
+  "era": "1945年",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "t1785d0ed0f"
+  ],
+  "chars": 4,
+  "words": 30238,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b3a30f5ddee",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/法国革命反思录",
+  "title": "法国革命反思录（伯克）",
+  "author": "伯克",
+  "era": "1790年",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "t94672d8b81",
+   "t8f69399084"
+  ],
+  "chars": 30,
+  "words": 195224,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "be3f943a404",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/浮士德",
+  "title": "浮士德（歌德）",
+  "author": "歌德",
+  "era": "1808/1832年",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "ta59ec4ac41",
+   "t8955e852b2",
+   "t7e176d71d7",
+   "t2589b5d52b",
+   "t5aeadb2fa3",
+   "taae93c93aa"
+  ],
+  "chars": 61,
+  "words": 269588,
+  "langs": [
+   "de",
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b930ead45d8",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/国富论",
+  "title": "国富论（亚当·斯密）",
+  "author": "亚当·斯密",
+  "era": "1776年",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "t1124235edc",
+   "t0d14c9968b",
+   "t06af789aec",
+   "t204e986d1b"
+  ],
+  "chars": 29,
+  "words": 1166572,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b5a19307bf0",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/几何原本",
+  "title": "几何原本（欧几里得）",
+  "author": "欧几里得",
+  "era": "约前300年",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "td4a8ecbf3a",
+   "t7bda217e0b",
+   "tf62522a4ce",
+   "t48689e7be9"
+  ],
+  "chars": 55,
+  "words": 650578,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b36d5b48424",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/精神现象学",
+  "title": "精神现象学（黑格尔）",
+  "author": "黑格尔",
+  "era": "1807年",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "ta9c8a7ecb0",
+   "t0d34689646",
+   "tb25f813f01"
+  ],
+  "chars": 27,
+  "words": 425738,
+  "langs": [
+   "de",
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b756343fd9d",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/旧约",
+  "title": "旧约（希伯来圣经）",
+  "author": "希伯来圣经",
+  "era": "前10—前2世纪层累",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "t29be2c4273",
+   "tf43b98ce93",
+   "t8d2764bf05"
+  ],
+  "chars": 699265,
+  "words": 1822448,
+  "langs": [
+   "en",
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bcfb6195411",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/就业、利息和货币通论",
+  "title": "就业、利息和货币通论（凯恩斯）",
+  "author": "凯恩斯",
+  "era": "1936年",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "t4121d9f95a"
+  ],
+  "chars": 13,
+  "words": 128168,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b949a93b512",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/局外人",
+  "title": "局外人（加缪）",
+  "author": "加缪",
+  "era": "1942年",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "tc9c18c482b",
+   "t0f838311b9"
+  ],
+  "chars": 7,
+  "words": 70370,
+  "langs": [
+   "en",
+   "fr"
+  ],
+  "licenseClasses": [
+   "pd",
+   "restricted"
+  ]
+ },
+ {
+  "id": "bc4ea400c0c",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/君主论",
+  "title": "君主论（马基雅维利）",
+  "author": "马基雅维利",
+  "era": "1513年",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "tf4b01cb356",
+   "t2b2896a669",
+   "t1ab86003b4",
+   "te5044f44b4"
+  ],
+  "chars": 20,
+  "words": 383721,
+  "langs": [
+   "en",
+   "it"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b126a1e2a59",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/卡拉马佐夫兄弟",
+  "title": "卡拉马佐夫兄弟（陀思妥耶夫斯基）",
+  "author": "陀思妥耶夫斯基",
+  "era": "1879—1880年",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "t21e6e15165",
+   "tb5ac9f33dd",
+   "t1dd59c9df3"
+  ],
+  "chars": 39,
+  "words": 374641,
+  "langs": [
+   "en",
+   "ru"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "be59fbf48cf",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/理想国",
+  "title": "理想国（柏拉图）",
+  "author": "柏拉图",
+  "era": "约前375年",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "t63fa9efeec",
+   "t2c0e7cc2a3",
+   "t5db4fa1dbe",
+   "tacd35a2192"
+  ],
+  "chars": 36,
+  "words": 655121,
+  "langs": [
+   "el",
+   "en"
+  ],
+  "licenseClasses": [
+   "pd",
+   "sa"
+  ]
+ },
+ {
+  "id": "bc7635ee613",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/历史",
+  "title": "历史（希罗多德）",
+  "author": "希罗多德",
+  "era": "约前430年",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "t06f41a0663",
+   "tc58649bec5",
+   "t2d5b0d03c1"
+  ],
+  "chars": 17,
+  "words": 488722,
+  "langs": [
+   "en",
+   "nl"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b3c3e624309",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/利维坦",
+  "title": "利维坦（霍布斯）",
+  "author": "霍布斯",
+  "era": "1651年",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "tc15da129c7",
+   "tb8d1ca6bf4",
+   "t01a5f833b9",
+   "ta8c26fc81e"
+  ],
+  "chars": 27,
+  "words": 804876,
+  "langs": [
+   "en",
+   "nl"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b609b6c7383",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/伦理学",
+  "title": "伦理学（斯宾诺莎）",
+  "author": "斯宾诺莎",
+  "era": "1677年出版",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "t11a66e7326",
+   "t6180950e4e"
+  ],
+  "chars": 13,
+  "words": 157832,
+  "langs": [
+   "en",
+   "it"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bd55559c708",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/论法的精神",
+  "title": "论法的精神（孟德斯鸠）",
+  "author": "孟德斯鸠",
+  "era": "1748年",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "tf919214256",
+   "t2efa99f658",
+   "tda17d46389",
+   "t59627aa89d"
+  ],
+  "chars": 44,
+  "words": 607994,
+  "langs": [
+   "en",
+   "fr"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b2e37fca2d0",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/论美国的民主",
+  "title": "论美国的民主（托克维尔）",
+  "author": "托克维尔",
+  "era": "1835年",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "t7666405d68",
+   "t562a23cc9c",
+   "t1cb7fa9f57",
+   "t3e3d545c8b",
+   "t128655ec7f",
+   "tda5b628c34"
+  ],
+  "chars": 72,
+  "words": 660737,
+  "langs": [
+   "en",
+   "fr"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "baaaa4c8692",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/论自由",
+  "title": "论自由（密尔）",
+  "author": "密尔",
+  "era": "1859年",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "tfeb0649272",
+   "t4b5738fd04",
+   "t6084417a65"
+  ],
+  "chars": 35551,
+  "words": 106057,
+  "langs": [
+   "en",
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bcc16b14738",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/罗马帝国衰亡史",
+  "title": "罗马帝国衰亡史（吉本）",
+  "author": "吉本",
+  "era": "1776—1788年",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "t6fe690238d",
+   "t0549b714a3",
+   "taf0ef54457",
+   "td4f2a60372",
+   "t3873f2a287",
+   "t1699aa52dc",
+   "t6c9862f750",
+   "t52a7b977b5"
+  ],
+  "chars": 90,
+  "words": 3385104,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b3078777da1",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/逻辑哲学论",
+  "title": "逻辑哲学论（维特根斯坦）",
+  "author": "维特根斯坦",
+  "era": "1921年",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "t12cdfd337c",
+   "t40ca8b740b"
+  ],
+  "chars": 29,
+  "words": 98282,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b069c537423",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/梦的解析",
+  "title": "梦的解析（弗洛伊德）",
+  "author": "弗洛伊德",
+  "era": "1900年",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "t5e3db2798f",
+   "t9f08dbfe54",
+   "t63d2b882c0",
+   "t5265591ec6"
+  ],
+  "chars": 33,
+  "words": 806991,
+  "langs": [
+   "de",
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b16cc251ce7",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/尼各马可伦理学",
+  "title": "尼各马可伦理学（亚里士多德）",
+  "author": "亚里士多德",
+  "era": "前4世纪",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "t4219d57dae",
+   "td573ec3f5e",
+   "t5fdf30b47d"
+  ],
+  "chars": 32,
+  "words": 199409,
+  "langs": [
+   "el",
+   "en"
+  ],
+  "licenseClasses": [
+   "pd",
+   "sa"
+  ]
+ },
+ {
+  "id": "bfabf49cda1",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/莎士比亚全集",
+  "title": "莎士比亚全集",
+  "author": "",
+  "era": "16世纪末—17世纪初",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "td9479527da",
+   "tacbfa7094d",
+   "t5623413e73"
+  ],
+  "chars": 23,
+  "words": 1826522,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bb11104ec7d",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/上帝之城",
+  "title": "上帝之城（奥古斯丁）",
+  "author": "奥古斯丁",
+  "era": "413—426年",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "t14d517ea01",
+   "t7f578f53f2",
+   "t5ae602eae2"
+  ],
+  "chars": 21,
+  "words": 784832,
+  "langs": [
+   "en",
+   "nl"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bc71097c1e5",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/社会契约论",
+  "title": "社会契约论（卢梭）",
+  "author": "卢梭",
+  "era": "1762年",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "teeca724113",
+   "teca054ccd8",
+   "td0629246e8"
+  ],
+  "chars": 28,
+  "words": 384414,
+  "langs": [
+   "en",
+   "fr"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b20f9612873",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/神曲",
+  "title": "神曲（但丁）",
+  "author": "但丁",
+  "era": "1308—1321年",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "td5494d4668",
+   "teaae4f03dd",
+   "t1b808c2c95",
+   "tefbee4a847",
+   "t7bbb44154e"
+  ],
+  "chars": 30,
+  "words": 1554028,
+  "langs": [
+   "en",
+   "it"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bfd604277ea",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/神学大全",
+  "title": "神学大全（托马斯·阿奎那）",
+  "author": "托马斯·阿奎那",
+  "era": "1265—1274年",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "t8a461df332",
+   "teca2e4aae8",
+   "tfb689ffe6f",
+   "t6a103eb538",
+   "te12017061c"
+  ],
+  "chars": 38,
+  "words": 2533219,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bf5acd54458",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/审判",
+  "title": "审判（卡夫卡）",
+  "author": "卡夫卡",
+  "era": "1925年出版",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "tbf0ecfce66",
+   "ta361e77aa2",
+   "t6f9f2409d0"
+  ],
+  "chars": 13,
+  "words": 240864,
+  "langs": [
+   "de",
+   "en",
+   "es"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b773998e05c",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/随笔集",
+  "title": "随笔集（蒙田）",
+  "author": "蒙田",
+  "era": "1580—1595年",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "t9a40645dbe",
+   "t279552f501",
+   "t108452a03e",
+   "tabc42ba1b4",
+   "td468b2cd78"
+  ],
+  "chars": 30,
+  "words": 1949455,
+  "langs": [
+   "en",
+   "fr"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "be2c8734d6f",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/塔木德",
+  "title": "塔木德（巴比伦）",
+  "author": "巴比伦",
+  "era": "约6世纪定型",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "t327d5c51ff",
+   "tf5750d03f5"
+  ],
+  "chars": 28,
+  "words": 1970846,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bc92ed5de59",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/堂吉诃德",
+  "title": "堂吉诃德（塞万提斯）",
+  "author": "塞万提斯",
+  "era": "1605/1615年",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "tc631d0b745",
+   "t18a395b484",
+   "t7d6d706447",
+   "t76dbd43ca9",
+   "t589edb5d31",
+   "t31088e445e"
+  ],
+  "chars": 44,
+  "words": 1303933,
+  "langs": [
+   "en",
+   "es"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "ba56fdfcf68",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/乌托邦",
+  "title": "乌托邦（托马斯·莫尔）",
+  "author": "托马斯·莫尔",
+  "era": "1516年",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "te079145cbd",
+   "tc3f9f9057d"
+  ],
+  "chars": 16,
+  "words": 200934,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b10ebb20778",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/物性论",
+  "title": "物性论（卢克莱修）",
+  "author": "卢克莱修",
+  "era": "前1世纪",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "t9320f0b381",
+   "t34d43dea41",
+   "tfe5dcc497a",
+   "tf286a840ac",
+   "tbffc509e9f",
+   "t9e2af0e854"
+  ],
+  "chars": 51,
+  "words": 752939,
+  "langs": [
+   "en",
+   "nl"
+  ],
+  "licenseClasses": [
+   "pd",
+   "sa"
+  ]
+ },
+ {
+  "id": "be63275f501",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/希波克拉底文集",
+  "title": "希波克拉底文集（希波克拉底）",
+  "author": "希波克拉底",
+  "era": "前5—前4世纪",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "t334d14cb83",
+   "t8def151e77",
+   "td51804e324",
+   "td23fa20bb6",
+   "t7ff142943f",
+   "tf36895ccac"
+  ],
+  "chars": 86,
+  "words": 655015,
+  "langs": [
+   "el",
+   "en"
+  ],
+  "licenseClasses": [
+   "pd",
+   "sa"
+  ]
+ },
+ {
+  "id": "b727e2317cc",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/希腊悲剧",
+  "title": "希腊悲剧（埃斯库罗斯等存世32部）",
+  "author": "埃斯库罗斯等存世32部",
+  "era": "前5世纪",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "tce41a5a8c6",
+   "t46b8f200a8",
+   "tda69911fdc",
+   "t7fd20856d8",
+   "tcf28ae7028",
+   "t23af135970",
+   "t797c2c779d",
+   "t964b19f5f3",
+   "ta7828cd96c",
+   "t721b5c5f90",
+   "t8e0cf73948",
+   "t8ee3c2c653"
+  ],
+  "chars": 166,
+  "words": 714474,
+  "langs": [
+   "el",
+   "en"
+  ],
+  "licenseClasses": [
+   "pd",
+   "sa"
+  ]
+ },
+ {
+  "id": "b35b63fc8f9",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/希腊罗马名人传",
+  "title": "希腊罗马名人传（普鲁塔克）",
+  "author": "普鲁塔克",
+  "era": "约100年",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "t74291b3757",
+   "td8c09c9de9",
+   "tb2db1c230a",
+   "t511eebf47e",
+   "t85fa4dd530",
+   "tcd336512eb"
+  ],
+  "chars": 69,
+  "words": 1623737,
+  "langs": [
+   "el",
+   "en"
+  ],
+  "licenseClasses": [
+   "pd",
+   "sa"
+  ]
+ },
+ {
+  "id": "b18b4e61537",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/新工具",
+  "title": "新工具（培根）",
+  "author": "培根",
+  "era": "1620年",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "t4c4830b6a5",
+   "tb0275778e3"
+  ],
+  "chars": 21,
+  "words": 158290,
+  "langs": [
+   "en",
+   "nl"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bdc6edbb301",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/新教伦理与资本主义精神",
+  "title": "新教伦理与资本主义精神（韦伯）",
+  "author": "韦伯",
+  "era": "1905年",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "t2f93ed91f3"
+  ],
+  "chars": 13,
+  "words": 221159,
+  "langs": [
+   "de"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bc81f11d579",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/新约",
+  "title": "新约",
+  "author": "",
+  "era": "1世纪",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "t1949c59bfb",
+   "t6821aeb32e",
+   "t444f135894",
+   "t5c9ecf9b76"
+  ],
+  "chars": 226140,
+  "words": 1262928,
+  "langs": [
+   "en",
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b1037809033",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/一九八四",
+  "title": "一九八四（奥威尔）",
+  "author": "奥威尔",
+  "era": "1949年",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "t1f8c5412dc"
+  ],
+  "chars": 4,
+  "words": 104432,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b87df406afb",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/伊利亚特",
+  "title": "伊利亚特（荷马）",
+  "author": "荷马",
+  "era": "约前8世纪",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "t071baf3260",
+   "ta868399478",
+   "t17544a2bcf",
+   "tfa3a8f3904",
+   "t33ce37a967",
+   "t192d72a97d"
+  ],
+  "chars": 52,
+  "words": 866569,
+  "langs": [
+   "el",
+   "en"
+  ],
+  "licenseClasses": [
+   "pd",
+   "sa"
+  ]
+ },
+ {
+  "id": "bca91878b76",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/尤利西斯",
+  "title": "尤利西斯（乔伊斯）",
+  "author": "乔伊斯",
+  "era": "1922年",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "t7cb0ffe840",
+   "t94b48b78c1",
+   "t84db8306b7"
+  ],
+  "chars": 31,
+  "words": 806663,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b808587b9c5",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/战争与和平",
+  "title": "战争与和平（托尔斯泰）",
+  "author": "托尔斯泰",
+  "era": "1869年",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "t0d32b41d95",
+   "t1e49c0df6d",
+   "t4a4ad19421"
+  ],
+  "chars": 23,
+  "words": 1198433,
+  "langs": [
+   "en",
+   "ru"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b6080023250",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/哲学的慰藉",
+  "title": "哲学的慰藉（波爱修斯）",
+  "author": "波爱修斯",
+  "era": "524年",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "te195ea7269",
+   "t13ad8c576e",
+   "t654692da12"
+  ],
+  "chars": 39,
+  "words": 319617,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b0f507a0369",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/政府论下篇",
+  "title": "政府论下篇（洛克）",
+  "author": "洛克",
+  "era": "1689年",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "t96f4b943dd",
+   "te962b3c563",
+   "t7878b2f4a6"
+  ],
+  "chars": 22,
+  "words": 277446,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b3ccabfbc7a",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/政治学",
+  "title": "政治学（亚里士多德）",
+  "author": "亚里士多德",
+  "era": "前4世纪",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "td6d74886b5",
+   "t10223f7cda",
+   "t6b19b7f239"
+  ],
+  "chars": 20,
+  "words": 188005,
+  "langs": [
+   "el",
+   "en"
+  ],
+  "licenseClasses": [
+   "pd",
+   "sa"
+  ]
+ },
+ {
+  "id": "b86848081a4",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/追忆似水年华",
+  "title": "追忆似水年华（普鲁斯特）",
+  "author": "普鲁斯特",
+  "era": "1913—1927年",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "t4ab7afb0ff",
+   "tb382f4386d",
+   "t7be0a196ea",
+   "t89faf7692a",
+   "t194d543511",
+   "teeb06e4b75",
+   "t749a1a5d28",
+   "tad8a2ffd5f",
+   "tb3c05662b4",
+   "t2550ae3514",
+   "t6687e8b246",
+   "t3198ad0428",
+   "t791d6708d0",
+   "t02651a5b90",
+   "tc69376dbd7",
+   "tedf720e646",
+   "t33c1dca1d7",
+   "te6aaf28d4c",
+   "t7b8d4ba9a5",
+   "tb74294b7bb",
+   "t4ffeaeabfc"
+  ],
+  "chars": 299,
+  "words": 2634194,
+  "langs": [
+   "en",
+   "fr"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bf7ee57febb",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/资本论第一卷",
+  "title": "资本论第一卷（马克思）",
+  "author": "马克思",
+  "era": "1867年",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "t1201cd5b4c",
+   "t8f6cc3a532",
+   "te2be43b91c",
+   "ta467aecec0"
+  ],
+  "chars": 37,
+  "words": 1279028,
+  "langs": [
+   "de",
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bafcb822cc8",
+  "stream": "03_希腊罗马基督教",
+  "path": "03_希腊罗马基督教/罪与罚",
+  "title": "罪与罚（陀思妥耶夫斯基）",
+  "author": "陀思妥耶夫斯基",
+  "era": "1866年",
+  "streamTitle": "希腊 — 罗马 — 基督教脉络",
+  "texts": [
+   "t883480b7f8",
+   "t2392555dfb",
+   "tdc2c0d6326",
+   "t83bfc5f32f"
+  ],
+  "chars": 36,
+  "words": 399705,
+  "langs": [
+   "en",
+   "ru"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bb7e94fa1b3",
+  "stream": "04_伊斯兰",
+  "path": "04_伊斯兰/古兰经",
+  "title": "古兰经",
+  "author": "",
+  "era": "7世纪",
+  "streamTitle": "伊斯兰脉络",
+  "texts": [
+   "ta5c84630ed",
+   "t0d2691bbfb",
+   "t906440decc",
+   "t1f882ab743",
+   "td810c4782d"
+  ],
+  "chars": 35232,
+  "words": 620188,
+  "langs": [
+   "en",
+   "zh"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bea19915395",
+  "stream": "04_伊斯兰",
+  "path": "04_伊斯兰/历史绪论",
+  "title": "历史绪论（伊本·赫勒敦）",
+  "author": "伊本·赫勒敦",
+  "era": "1377年",
+  "streamTitle": "伊斯兰脉络",
+  "texts": [
+   "t700ee07f41",
+   "t9b1107609c",
+   "ta5c84c3ca1",
+   "tdab6832b42"
+  ],
+  "chars": 14,
+  "words": 633174,
+  "langs": [
+   "ar",
+   "fr"
+  ],
+  "licenseClasses": [
+   "pd",
+   "sa"
+  ]
+ },
+ {
+  "id": "bb7329709cb",
+  "stream": "04_伊斯兰",
+  "path": "04_伊斯兰/玛斯纳维",
+  "title": "玛斯纳维（鲁米）",
+  "author": "鲁米",
+  "era": "13世纪",
+  "streamTitle": "伊斯兰脉络",
+  "texts": [
+   "t1be9368e90",
+   "t37e841605a",
+   "t8217e8836f"
+  ],
+  "chars": 4,
+  "words": 257060,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b2c91b6379c",
+  "stream": "04_伊斯兰",
+  "path": "04_伊斯兰/圣学复苏",
+  "title": "圣学复苏（安萨里）",
+  "author": "安萨里",
+  "era": "约1100年",
+  "streamTitle": "伊斯兰脉络",
+  "texts": [
+   "t11bd883f3b",
+   "tf39280ccf7"
+  ],
+  "chars": 10,
+  "words": 28775,
+  "langs": [
+   "ar",
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b81f59a461b",
+  "stream": "04_伊斯兰",
+  "path": "04_伊斯兰/圣训集",
+  "title": "圣训集（布哈里、穆斯林确凿集）",
+  "author": "布哈里、穆斯林确凿集",
+  "era": "9世纪编定",
+  "streamTitle": "伊斯兰脉络",
+  "texts": [
+   "t596e253fed"
+  ],
+  "chars": 0,
+  "words": 95031,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b3ede2124e2",
+  "stream": "05_日本",
+  "path": "05_日本/古事记",
+  "title": "古事记",
+  "author": "",
+  "era": "712年",
+  "streamTitle": "日本脉络",
+  "texts": [
+   "tcd28afba82",
+   "t6faebec500",
+   "t8d4f7a00a0"
+  ],
+  "chars": 75999,
+  "words": 16,
+  "langs": [
+   "ja"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b2a8c9adee4",
+  "stream": "05_日本",
+  "path": "05_日本/金阁寺",
+  "title": "金阁寺（三岛由纪夫）",
+  "author": "三岛由纪夫",
+  "era": "1956年",
+  "streamTitle": "日本脉络",
+  "texts": [
+   "t688bcc2bf9"
+  ],
+  "chars": 49159,
+  "words": 131,
+  "langs": [
+   "ja"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bca5949eb2b",
+  "stream": "05_日本",
+  "path": "05_日本/平家物语",
+  "title": "平家物语",
+  "author": "",
+  "era": "13世纪",
+  "streamTitle": "日本脉络",
+  "texts": [
+   "t21110a95a7",
+   "tc14d0d8c37",
+   "t68f3a4d826",
+   "t90947fbfde",
+   "t2e91e54980"
+  ],
+  "chars": 124933,
+  "words": 237407,
+  "langs": [
+   "en",
+   "ja"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b66fe82be44",
+  "stream": "05_日本",
+  "path": "05_日本/人间失格",
+  "title": "人间失格（太宰治）",
+  "author": "太宰治",
+  "era": "1948年",
+  "streamTitle": "日本脉络",
+  "texts": [
+   "t3fa2cbd91d"
+  ],
+  "chars": 18633,
+  "words": 5,
+  "langs": [
+   "ja"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b66dbe6db6f",
+  "stream": "05_日本",
+  "path": "05_日本/日本书纪",
+  "title": "日本书纪",
+  "author": "",
+  "era": "720年",
+  "streamTitle": "日本脉络",
+  "texts": [
+   "t96bcaa835e",
+   "t61fedf9745",
+   "t6a873c543b"
+  ],
+  "chars": 3304,
+  "words": 322924,
+  "langs": [
+   "en",
+   "ja"
+  ],
+  "licenseClasses": [
+   "pd",
+   "sa"
+  ]
+ },
+ {
+  "id": "b4d1eac92f5",
+  "stream": "05_日本",
+  "path": "05_日本/万叶集",
+  "title": "万叶集",
+  "author": "",
+  "era": "8世纪",
+  "streamTitle": "日本脉络",
+  "texts": [
+   "t5eb9a17dcd",
+   "t3bf248eb50"
+  ],
+  "chars": 579594,
+  "words": 54,
+  "langs": [
+   "ja"
+  ],
+  "licenseClasses": [
+   "sa"
+  ]
+ },
+ {
+  "id": "b9c45229f5c",
+  "stream": "05_日本",
+  "path": "05_日本/心",
+  "title": "心（夏目漱石）",
+  "author": "夏目漱石",
+  "era": "1914年",
+  "streamTitle": "日本脉络",
+  "texts": [
+   "te075b01da8"
+  ],
+  "chars": 44745,
+  "words": 7,
+  "langs": [
+   "ja"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b8e19a51ef2",
+  "stream": "05_日本",
+  "path": "05_日本/源氏物语",
+  "title": "源氏物语（紫式部）",
+  "author": "紫式部",
+  "era": "11世纪初",
+  "streamTitle": "日本脉络",
+  "texts": [
+   "t0b607e43a6",
+   "t7d85520006",
+   "t7a31f338bd",
+   "t5598db287f",
+   "ta01ec338da",
+   "te060372898",
+   "t270bb9184e",
+   "t6869f75f3e",
+   "t91a2f4165f",
+   "t032b5b7aa5"
+  ],
+  "chars": 607435,
+  "words": 414189,
+  "langs": [
+   "en",
+   "ja"
+  ],
+  "licenseClasses": [
+   "pd",
+   "sa"
+  ]
+ },
+ {
+  "id": "b3eb239eedc",
+  "stream": "06_现代汇流",
+  "path": "06_现代汇流/论可计算数",
+  "title": "论可计算数（图灵）",
+  "author": "图灵",
+  "era": "1936年",
+  "streamTitle": "现代汇流",
+  "texts": [
+   "t901046f728",
+   "t49eba5479c"
+  ],
+  "chars": 7,
+  "words": 25131,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "ba74df3ebce",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/016_西塞罗_著作演说辞、论友谊·论老年",
+  "title": "著作（演说辞、《论友谊》《论老年》）",
+  "author": "西塞罗",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "t243429e069",
+   "t7095a05bf8",
+   "t0becede471",
+   "t1dd4fbfde7"
+  ],
+  "chars": 49,
+  "words": 651122,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b71f7a0ff5c",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/018_维吉尔_著作",
+  "title": "著作",
+  "author": "维吉尔",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "tf504c8131c",
+   "t78a51b6756"
+  ],
+  "chars": 21,
+  "words": 177765,
+  "langs": [
+   "en",
+   "nl"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b78b04f509e",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/019_贺拉斯_著作颂歌·书简·诗艺",
+  "title": "著作（《颂歌》《书简》《诗艺》）",
+  "author": "贺拉斯",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "t9ed70d06d1",
+   "t4223ddf698"
+  ],
+  "chars": 24,
+  "words": 45874,
+  "langs": [
+   "en",
+   "nl"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b7b6483f5ca",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/020_李维_罗马史",
+  "title": "《罗马史》",
+  "author": "李维",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "t17536d085b",
+   "te00f1100a4",
+   "t55982bbe29",
+   "tf7d0528d40"
+  ],
+  "chars": 44,
+  "words": 957641,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b3e8f74705f",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/021_奥维德_著作变形记",
+  "title": "著作（《变形记》）",
+  "author": "奥维德",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "t3a4e3f6d66",
+   "t60990fa945"
+  ],
+  "chars": 21,
+  "words": 264294,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b49eeeea935",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/023_塔西佗_历史·编年史·阿古利可拉传·日耳曼尼亚志",
+  "title": "《历史》《编年史》《阿古利可拉传》《日耳曼尼亚志》",
+  "author": "塔西佗",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "t07d2a2742b",
+   "tcb46e093f1",
+   "tc515d082bb"
+  ],
+  "chars": 37,
+  "words": 267342,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b6318f50096",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/025_爱比克泰德_论说集·手册",
+  "title": "《论说集》《手册》",
+  "author": "爱比克泰德",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "t5a1fb72f6e",
+   "t9aaba4352f"
+  ],
+  "chars": 19,
+  "words": 72864,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b91244beec1",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/027_琉善_著作论撰史·真实的故事·出售哲学",
+  "title": "著作（《论撰史》《真实的故事》《出售哲学》）",
+  "author": "琉善",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "tf974c34aae",
+   "tdd2ae4c8de"
+  ],
+  "chars": 13,
+  "words": 108647,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b366e524d29",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/029_盖伦_论自然功能",
+  "title": "《论自然功能》",
+  "author": "盖伦",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "t7e23e613a8"
+  ],
+  "chars": 7,
+  "words": 93116,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bf7253e5fdf",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/033_佚名_罗兰之歌",
+  "title": "《罗兰之歌》",
+  "author": "佚名",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "tc9fb50299b"
+  ],
+  "chars": 4,
+  "words": 32470,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b534e0fb1f2",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/034_佚名_尼伯龙根之歌",
+  "title": "《尼伯龙根之歌》",
+  "author": "佚名",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "tf046f09b44",
+   "t7bd0629cc8"
+  ],
+  "chars": 16,
+  "words": 204734,
+  "langs": [
+   "de",
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b410d590f2c",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/035_佚名_尼亚尔萨迦",
+  "title": "《尼亚尔萨迦》",
+  "author": "佚名",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "tb8a5253c71"
+  ],
+  "chars": 5,
+  "words": 141039,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bca4491d2a0",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/038_乔叟_著作特洛伊罗斯与克瑞西达·坎特伯雷故事集",
+  "title": "著作（《特洛伊罗斯与克瑞西达》《坎特伯雷故事集》）",
+  "author": "乔叟",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "t6ee4561e47",
+   "td23a696a7f"
+  ],
+  "chars": 26,
+  "words": 492678,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bade693b45f",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/039_列奥纳多·达·芬奇_笔记",
+  "title": "笔记",
+  "author": "列奥纳多·达·芬奇",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "tfb50ca849b"
+  ],
+  "chars": 5,
+  "words": 244511,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b4bc00c7a15",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/041_伊拉斯谟_愚人颂",
+  "title": "《愚人颂》",
+  "author": "伊拉斯谟",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "t84bde32ce7"
+  ],
+  "chars": 7,
+  "words": 44999,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bee5ef39d2a",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/044_马丁·路德_三篇论文·桌边谈",
+  "title": "《三篇论文》《桌边谈》",
+  "author": "马丁·路德",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "td457c07f6f"
+  ],
+  "chars": 6,
+  "words": 33663,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b78aaf5fbca",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/045_拉伯雷_巨人传",
+  "title": "《巨人传》",
+  "author": "拉伯雷",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "tce5211445c"
+  ],
+  "chars": 6,
+  "words": 324602,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b1cb1ba46a6",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/046_加尔文_基督教要义",
+  "title": "《基督教要义》",
+  "author": "加尔文",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "tcf9c087dd1",
+   "t2b15e59d3a"
+  ],
+  "chars": 20,
+  "words": 642794,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b3f4627b56c",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/048_威廉·吉尔伯特_论磁石",
+  "title": "《论磁石》",
+  "author": "威廉·吉尔伯特",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "t63bc462609"
+  ],
+  "chars": 7,
+  "words": 137889,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b27fb8b7887",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/050_斯宾塞_祝婚歌·仙后",
+  "title": "《祝婚歌》《仙后》",
+  "author": "斯宾塞",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "tf64a206645",
+   "tc278e2aaad"
+  ],
+  "chars": 18,
+  "words": 307924,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bfcd9dd8665",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/053_伽利略_星际信使·两门新科学的对话",
+  "title": "《星际信使》《两门新科学的对话》",
+  "author": "伽利略",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "tdf18e40930"
+  ],
+  "chars": 7,
+  "words": 26016,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b98a48e75c1",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/055_哈维_心血运动论·论血液循环·论动物的生殖",
+  "title": "《心血运动论》《论血液循环》《论动物的生殖》",
+  "author": "哈维",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "tf5c413f9a1"
+  ],
+  "chars": 7,
+  "words": 75625,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b17cb745206",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/058_弥尔顿_著作短诗、论出版自由·失乐园·力士参孙",
+  "title": "著作（短诗、《论出版自由》《失乐园》《力士参孙》）",
+  "author": "弥尔顿",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "tfd842b8e41",
+   "t3fdf978fe4",
+   "t8d3e2d8781"
+  ],
+  "chars": 19,
+  "words": 243862,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b8fe15e5087",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/059_莫里哀_喜剧吝啬鬼·太太学堂·厌世者·无病呻吟·伪君子",
+  "title": "喜剧（《吝啬鬼》《太太学堂》《厌世者》《无病呻吟》《伪君子》）",
+  "author": "莫里哀",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "tf3c0e12006",
+   "tecbf1f1aaa",
+   "tbfd92b3138"
+  ],
+  "chars": 19,
+  "words": 62889,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bc262fe80e0",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/060_帕斯卡尔_致外省人信札·思想录科学论文",
+  "title": "《致外省人信札》《思想录》科学论文",
+  "author": "帕斯卡尔",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "t11ac4503f4",
+   "t9a7fc69717"
+  ],
+  "chars": 17,
+  "words": 255735,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bfacaadb6e3",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/061_惠更斯_光论",
+  "title": "《光论》",
+  "author": "惠更斯",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "t872b3ac482"
+  ],
+  "chars": 5,
+  "words": 37856,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b53d0ea93b0",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/064_拉辛_悲剧昂朵马格·费德尔",
+  "title": "悲剧（《昂朵马格》《费德尔》）",
+  "author": "拉辛",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "t72318e861c"
+  ],
+  "chars": 5,
+  "words": 14039,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bf11285bdc2",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/065_牛顿_自然哲学的数学原理·光学",
+  "title": "《自然哲学的数学原理》《光学》",
+  "author": "牛顿",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "tc736b13364",
+   "t9344e68761",
+   "t1df7871463"
+  ],
+  "chars": 33,
+  "words": 482945,
+  "langs": [
+   "en",
+   "nl"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "baf8996de60",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/066_莱布尼茨_形而上学谈·人类理智新论·单子论",
+  "title": "《形而上学谈》《人类理智新论》《单子论》",
+  "author": "莱布尼茨",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "t24e1638f55",
+   "tfc73652eff"
+  ],
+  "chars": 16,
+  "words": 231004,
+  "langs": [
+   "en",
+   "fr"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b33b0367ce4",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/067_笛福_鲁滨逊漂流记",
+  "title": "《鲁滨逊漂流记》",
+  "author": "笛福",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "t3925d1b8ac"
+  ],
+  "chars": 8,
+  "words": 121780,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b2488421200",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/068_斯威夫特_木桶的故事·斯特拉日记·格列佛游记·一个小小的建议",
+  "title": "《木桶的故事》《斯特拉日记》《格列佛游记》《一个小小的建议》",
+  "author": "斯威夫特",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "t46d7848c15",
+   "t069b7cee90",
+   "t60936dc1e5",
+   "tbe46a32382"
+  ],
+  "chars": 38,
+  "words": 396609,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b2ac958fa64",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/069_康格里夫_如此世道",
+  "title": "《如此世道》",
+  "author": "康格里夫",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "tdcc84fcbab"
+  ],
+  "chars": 8,
+  "words": 29539,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "baa4b6f8cc8",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/070_贝克莱_人类知识原理",
+  "title": "《人类知识原理》",
+  "author": "贝克莱",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "ta73007483f"
+  ],
+  "chars": 9,
+  "words": 37193,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b2567ec586a",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/071_蒲柏_论批评·夺发记·人论",
+  "title": "《论批评》《夺发记》《人论》",
+  "author": "蒲柏",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "t44dc693b06",
+   "t31f96809a2",
+   "tba198d84ae"
+  ],
+  "chars": 19,
+  "words": 112079,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b562d60b680",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/073_伏尔泰_哲学通信·老实人·哲学辞典",
+  "title": "《哲学通信》《老实人》《哲学辞典》",
+  "author": "伏尔泰",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "tc0e2864486",
+   "t8b08234b42",
+   "t97fa53bba6"
+  ],
+  "chars": 22,
+  "words": 160667,
+  "langs": [
+   "en",
+   "fr"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b4878cd8330",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/074_菲尔丁_约瑟夫·安德鲁斯·汤姆·琼斯",
+  "title": "《约瑟夫·安德鲁斯》《汤姆·琼斯》",
+  "author": "菲尔丁",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "t710be3e3c4",
+   "t48f7f46b67",
+   "t24c03908ea"
+  ],
+  "chars": 31,
+  "words": 490182,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bf4eb357f36",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/075_塞缪尔·约翰逊_人类愿望的虚妄词典拉塞拉斯·诗人传",
+  "title": "《人类愿望的虚妄》词典《拉塞拉斯》《诗人传》",
+  "author": "塞缪尔·约翰逊",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "t5acc6f52e2",
+   "t62cc8a141d",
+   "t4dc3c7b6f0",
+   "ta8e520ce17"
+  ],
+  "chars": 32,
+  "words": 124102,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bd27ba247a0",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/076_休谟_人性论·道德与政治论文集·人类理智研究",
+  "title": "《人性论》《道德与政治论文集》《人类理智研究》",
+  "author": "休谟",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "t915d41909d",
+   "t1aaa80b173",
+   "t28f323d7ef"
+  ],
+  "chars": 23,
+  "words": 318738,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b1fd4aefac3",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/078_斯特恩_项狄传·感伤之旅",
+  "title": "《项狄传》《感伤之旅》",
+  "author": "斯特恩",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "tba417e7b09",
+   "t31ac6e808e"
+  ],
+  "chars": 14,
+  "words": 233006,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b481dafe0d5",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/082_鲍斯威尔_日记伦敦日记约翰逊传",
+  "title": "日记（《伦敦日记》）《约翰逊传》",
+  "author": "鲍斯威尔",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "td473d7a6dd"
+  ],
+  "chars": 8,
+  "words": 220950,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b7406e0af0b",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/083_拉瓦锡_化学基础论",
+  "title": "《化学基础论》",
+  "author": "拉瓦锡",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "tbd8a81fcfa"
+  ],
+  "chars": 8,
+  "words": 106046,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bc6eb2e9f19",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/084_杰伊、麦迪逊、汉密尔顿_联邦党人文集附邦联条例、美国宪法、独立宣言",
+  "title": "《联邦党人文集》（附邦联条例、美国宪法、独立宣言）",
+  "author": "杰伊、麦迪逊、汉密尔顿",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "tab31412a79"
+  ],
+  "chars": 6,
+  "words": 192304,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "be3bef7652d",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/089_华兹华斯_诗抒情歌谣集、露西组诗、十四行诗、序曲",
+  "title": "诗（《抒情歌谣集》、露西组诗、十四行诗、《序曲》）",
+  "author": "华兹华斯",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "tffb28cf50f",
+   "t5d04eccca4"
+  ],
+  "chars": 23,
+  "words": 123414,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "ba1dabbffaa",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/090_柯勒律治_诗忽必烈汗·古舟子咏文学传记",
+  "title": "诗（《忽必烈汗》《古舟子咏》）《文学传记》",
+  "author": "柯勒律治",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "t68f28ebc7a",
+   "tc659d7c8a0"
+  ],
+  "chars": 15,
+  "words": 526022,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "be8b670bd7d",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/091_简·奥斯汀_傲慢与偏见·爱玛",
+  "title": "《傲慢与偏见》《爱玛》",
+  "author": "简·奥斯汀",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "tdd033abd91",
+   "t043d31262a"
+  ],
+  "chars": 13,
+  "words": 290654,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bc0a6630381",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/092_克劳塞维茨_战争论",
+  "title": "《战争论》",
+  "author": "克劳塞维茨",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "t64378ad330"
+  ],
+  "chars": 8,
+  "words": 294283,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b242034f638",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/093_司汤达_红与黑·巴马修道院·论爱情",
+  "title": "《红与黑》《巴马修道院》《论爱情》",
+  "author": "司汤达",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "t20a193fe87",
+   "t8131e2fde7",
+   "tbccd203b93"
+  ],
+  "chars": 24,
+  "words": 478891,
+  "langs": [
+   "en",
+   "fr"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b4f2df70ccc",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/094_拜伦_唐璜",
+  "title": "《唐璜》",
+  "author": "拜伦",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "te95f7b87ab"
+  ],
+  "chars": 4,
+  "words": 130772,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b021ac29a14",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/095_叔本华_悲观论集",
+  "title": "《悲观论集》",
+  "author": "叔本华",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "tdad1edc778"
+  ],
+  "chars": 7,
+  "words": 30509,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b30c0685012",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/096_法拉第_蜡烛的故事·电学实验研究",
+  "title": "《蜡烛的故事》《电学实验研究》",
+  "author": "法拉第",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "td77739d0b1",
+   "t57da3db972"
+  ],
+  "chars": 19,
+  "words": 263353,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b825e34a608",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/097_莱尔_地质学原理",
+  "title": "《地质学原理》",
+  "author": "莱尔",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "te58d1647cf"
+  ],
+  "chars": 7,
+  "words": 422079,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b01dc53b6da",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/098_孔德_实证哲学",
+  "title": "《实证哲学》",
+  "author": "孔德",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "t788a239be8",
+   "tc394ba773a",
+   "t0d1a5d7191",
+   "t6f56ec9835",
+   "t3144d6cdc0",
+   "t3cff915fe2"
+  ],
+  "chars": 48,
+  "words": 922935,
+  "langs": [
+   "fr"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "be0392e74e1",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/099_巴尔扎克_高老头·欧也妮·葛朗台",
+  "title": "《高老头》《欧也妮·葛朗台》",
+  "author": "巴尔扎克",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "t5c5485241e",
+   "tcb3f1c67f7"
+  ],
+  "chars": 17,
+  "words": 173246,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b863c7e2d64",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/100_爱默生_代表人物·随笔集日记",
+  "title": "《代表人物》《随笔集》日记",
+  "author": "爱默生",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "t17ff948aba",
+   "t2d9bb4f249",
+   "tce90e180cf"
+  ],
+  "chars": 25,
+  "words": 192220,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b71bec0052c",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/101_霍桑_红字",
+  "title": "《红字》",
+  "author": "霍桑",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "tff198c6b6c"
+  ],
+  "chars": 4,
+  "words": 85776,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b70d7d2d097",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/104_达尔文_物种起源·人类的由来自传",
+  "title": "《物种起源》《人类的由来》自传",
+  "author": "达尔文",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "t02e4647919",
+   "tc5eba27081",
+   "t72f80482d6"
+  ],
+  "chars": 20,
+  "words": 485531,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b7bf31d69bc",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/105_狄更斯_著作匹克威克外传·大卫·科波菲尔·艰难时世",
+  "title": "著作（《匹克威克外传》《大卫·科波菲尔》《艰难时世》）",
+  "author": "狄更斯",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "ted09fa1407",
+   "t44b5b6a89f",
+   "ta1a4b4b4ba"
+  ],
+  "chars": 25,
+  "words": 780202,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b39634b7e7f",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/106_克洛德·贝尔纳_实验医学研究导论",
+  "title": "《实验医学研究导论》",
+  "author": "克洛德·贝尔纳",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "t5fbf4a747f"
+  ],
+  "chars": 13,
+  "words": 96824,
+  "langs": [
+   "fr"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "ba936ec1c87",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/107_梭罗_论公民的不服从·瓦尔登湖",
+  "title": "《论公民的不服从》《瓦尔登湖》",
+  "author": "梭罗",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "te524f52370"
+  ],
+  "chars": 14,
+  "words": 117238,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bc3a0cf18bd",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/109_乔治·艾略特_亚当·比德·米德尔马契",
+  "title": "《亚当·比德》《米德尔马契》",
+  "author": "乔治·艾略特",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "t3619d08afa",
+   "t2faa06e4ce"
+  ],
+  "chars": 19,
+  "words": 546950,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b93f87cfacd",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/110_梅尔维尔_白鲸·比利·巴德",
+  "title": "《白鲸》《比利·巴德》",
+  "author": "梅尔维尔",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "t307498cdff",
+   "t6780b5e52d"
+  ],
+  "chars": 21,
+  "words": 338479,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bd78d70d265",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/112_福楼拜_包法利夫人·三故事",
+  "title": "《包法利夫人》《三故事》",
+  "author": "福楼拜",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "taab89e8cdb",
+   "tb715eac18c"
+  ],
+  "chars": 20,
+  "words": 238102,
+  "langs": [
+   "en",
+   "fr"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bd5f0595920",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/113_易卜生_戏剧海达·高布乐·玩偶之家·野鸭",
+  "title": "戏剧（《海达·高布乐》《玩偶之家》《野鸭》）",
+  "author": "易卜生",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "t3a7b073311",
+   "t4311ea2d6c",
+   "ta5767cfbb4"
+  ],
+  "chars": 20,
+  "words": 91251,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b40705fb891",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/115_马克·吐温_哈克贝利·费恩历险记·神秘的陌生人",
+  "title": "《哈克贝利·费恩历险记》《神秘的陌生人》",
+  "author": "马克·吐温",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "tac4b6b6264",
+   "tc7c65a72df"
+  ],
+  "chars": 28,
+  "words": 159669,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bb8d805ec16",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/116_威廉·詹姆斯_心理学原理·宗教经验之种种·实用主义·彻底经验主义论文集",
+  "title": "《心理学原理》《宗教经验之种种》《实用主义》《彻底经验主义论文集》",
+  "author": "威廉·詹姆斯",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "t76d6351caf",
+   "t4850c8f5e7",
+   "t0fcd4d14bc",
+   "t7b475010af",
+   "t7c3e1317e9"
+  ],
+  "chars": 59,
+  "words": 853772,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bb20d158bef",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/117_亨利·詹姆斯_美国人·使节",
+  "title": "《美国人》《使节》",
+  "author": "亨利·詹姆斯",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "t29512f9d98"
+  ],
+  "chars": 7,
+  "words": 169230,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b0876be48db",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/119_庞加莱_科学与假设·科学与方法",
+  "title": "《科学与假设》《科学与方法》",
+  "author": "庞加莱",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "t0916413599"
+  ],
+  "chars": 23,
+  "words": 197234,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bac6134c38f",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/121_萧伯纳_戏剧与序言人与超人·巴巴拉少校·凯撒和克莉奥佩特拉·卖花女·圣女贞德",
+  "title": "戏剧与序言（《人与超人》《巴巴拉少校》《凯撒和克莉奥佩特拉》《卖花女》《圣女贞德》）",
+  "author": "萧伯纳",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "ted793be64d",
+   "tb5556710be",
+   "t30340a1c59",
+   "t07620e729c",
+   "t3aab9fa8c9"
+  ],
+  "chars": 40,
+  "words": 231160,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b9cd8655523",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/122_普朗克_量子理论的起源与发展·科学走向何方自传",
+  "title": "《量子理论的起源与发展》《科学走向何方》自传",
+  "author": "普朗克",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "t9e8f5716d7"
+  ],
+  "chars": 13,
+  "words": 5941,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b001f0677fc",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/123_柏格森_时间与自由意志·物质与记忆·创造进化论·道德与宗教的两个来源",
+  "title": "《时间与自由意志》《物质与记忆》《创造进化论》《道德与宗教的两个来源》",
+  "author": "柏格森",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "t303504de7f",
+   "tad5f118fbf"
+  ],
+  "chars": 18,
+  "words": 198674,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b6ec144c0dc",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/124_杜威_我们怎样思维·民主与教育·经验与自然·逻辑：探究的理论",
+  "title": "《我们怎样思维》《民主与教育》《经验与自然》《逻辑：探究的理论》",
+  "author": "杜威",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "t959345ca70",
+   "t0e2b8bd1d2"
+  ],
+  "chars": 15,
+  "words": 201485,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b5d833bb502",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/125_怀特海_数学导论·科学与近代世界·教育的目的·观念的冒险",
+  "title": "《数学导论》《科学与近代世界》《教育的目的》《观念的冒险》",
+  "author": "怀特海",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "t329911da41",
+   "tedf8a8e770"
+  ],
+  "chars": 20,
+  "words": 160496,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b8fcf76deda",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/126_桑塔亚那_理性的生活·怀疑主义与动物信仰·人与地",
+  "title": "《理性的生活》《怀疑主义与动物信仰》《人与地》",
+  "author": "桑塔亚那",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "tee0dac4ad6"
+  ],
+  "chars": 9,
+  "words": 320698,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b735f64c34f",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/129_罗素_哲学问题·心的分析·意义与真理的探究·人类的知识",
+  "title": "《哲学问题》《心的分析》《意义与真理的探究》《人类的知识》",
+  "author": "罗素",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "td4231c2c84",
+   "t32e4af473f",
+   "t1dc23182d8"
+  ],
+  "chars": 26,
+  "words": 204671,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b9a4348619f",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/130_托马斯·曼_魔山·约瑟和他的兄弟们",
+  "title": "《魔山》《约瑟和他的兄弟们》",
+  "author": "托马斯·曼",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "t5ce10b327a",
+   "tfdb611e376"
+  ],
+  "chars": 20,
+  "words": 306690,
+  "langs": [
+   "de"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b664a2e3063",
+  "stream": "07_艾德勒书单",
+  "path": "07_艾德勒书单/131_爱因斯坦_相对论的意义·理论物理学的方法·物理学的进化与英费尔德合著",
+  "title": "《相对论的意义》《理论物理学的方法》《物理学的进化》（与英费尔德合著）",
+  "author": "爱因斯坦",
+  "era": "",
+  "streamTitle": "艾德勒书单（137 部）",
+  "texts": [
+   "t2ad0692ca8",
+   "t307d132b17"
+  ],
+  "chars": 28,
+  "words": 62678,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b02438666ba",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/001_经济论 雅典的收入",
+  "title": "经济论 雅典的收入",
+  "author": "[古希腊] 色诺芬",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "t2a22c58af9",
+   "t4a1f30b93f"
+  ],
+  "chars": 18,
+  "words": 45818,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b53a9a3349a",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/002_英国得自对外贸易的财富",
+  "title": "英国得自对外贸易的财富",
+  "author": "[英] 托马斯·孟 的研究",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "t8768b2263a"
+  ],
+  "chars": 19,
+  "words": 30558,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b381027b04b",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/003_配第经济著作选集",
+  "title": "配第经济著作选集",
+  "author": "[英] 配第",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "t1f2cb0b4f4",
+   "tf00e179de7"
+  ],
+  "chars": 27,
+  "words": 60299,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b9ed9c98ded",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/006_魁奈经济著作选集",
+  "title": "魁奈经济著作选集",
+  "author": "[法] 魁奈",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "td353c10faf"
+  ],
+  "chars": 14,
+  "words": 199501,
+  "langs": [
+   "fr"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b57cbadb42f",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/007_关于财富的形成和分配的考察",
+  "title": "关于财富的形成和分配的考察",
+  "author": "[法] 杜阁",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "t1f84b9303c"
+  ],
+  "chars": 18,
+  "words": 25870,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "ba9d994be82",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/008_政治经济学新原理",
+  "title": "政治经济学新原理",
+  "author": "[瑞士] 西斯蒙第",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "te8414d2c44",
+   "t55955163c0"
+  ],
+  "chars": 36,
+  "words": 222938,
+  "langs": [
+   "fr"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bf4d475a9ad",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/009_政治经济学原理",
+  "title": "政治经济学原理",
+  "author": "[英] 麦克库洛赫",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "tbf1847f5bd"
+  ],
+  "chars": 16,
+  "words": 112034,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b054e90e6d0",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/010_政治经济学的国民体系",
+  "title": "政治经济学的国民体系",
+  "author": "[德] 李斯特",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "ta6ccd103e7"
+  ],
+  "chars": 15,
+  "words": 199806,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b95f71fe5d4",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/011_资本实证论",
+  "title": "资本实证论",
+  "author": "[奥] 庞巴维克",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "t75e52c07fe"
+  ],
+  "chars": 11,
+  "words": 176389,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "baa4304ee13",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/012_财富的分配",
+  "title": "财富的分配",
+  "author": "[美] 克拉克",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "ta6a5e8b611"
+  ],
+  "chars": 12,
+  "words": 155174,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b6734ad6667",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/013_有闲阶级论",
+  "title": "有闲阶级论",
+  "author": "[美] 凡勃伦",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "t08c6b7642a"
+  ],
+  "chars": 12,
+  "words": 106431,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b18e805296f",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/015_经济学原理（上下卷）",
+  "title": "经济学原理（上下卷）",
+  "author": "[英] 马歇尔",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "tba85785c99"
+  ],
+  "chars": 14,
+  "words": 391237,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b2ef7a66311",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/018_论农业",
+  "title": "论农业",
+  "author": "[古罗马] 瓦罗",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "ta3fb6d667e"
+  ],
+  "chars": 7,
+  "words": 109230,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bfe129526c4",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/019_贸易论（三种）",
+  "title": "贸易论（三种）",
+  "author": "[英] 托马斯·孟 [英] 巴尔本",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "t1efa66a68c"
+  ],
+  "chars": 10,
+  "words": 14045,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b5e04300024",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/020_论降低利息和提高货币价值",
+  "title": "论降低利息和提高货币价值",
+  "author": "[英] 约翰·洛克",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "t797c96a897"
+  ],
+  "chars": 18,
+  "words": 42705,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b9863e44670",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/021_亚当·斯密关于法律、警察",
+  "title": "亚当·斯密关于法律、警察、",
+  "author": "[英] 坎南 编",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "tdbb77519b2"
+  ],
+  "chars": 23,
+  "words": 112358,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b3013c69ee1",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/022_政治经济学概论",
+  "title": "政治经济学概论",
+  "author": "[法] 萨伊",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "tf9b28b7292"
+  ],
+  "chars": 13,
+  "words": 121370,
+  "langs": [
+   "fr"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b3a8a5e445b",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/024_自然价值",
+  "title": "自然价值",
+  "author": "[奥] 维塞尔",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "t12976774c5"
+  ],
+  "chars": 9,
+  "words": 106590,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bb8def132ad",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/030_布阿吉尔贝尔选集",
+  "title": "布阿吉尔贝尔选集",
+  "author": "[法] 布阿吉尔贝尔",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "t802159246d"
+  ],
+  "chars": 15,
+  "words": 38590,
+  "langs": [
+   "fr"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b68d71f0b68",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/032_论财富的分配",
+  "title": "论财富的分配",
+  "author": "[英] 拉姆塞",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "t758f689480"
+  ],
+  "chars": 13,
+  "words": 132420,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b79ed0cd682",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/035_中世纪经济社会史（上下册）",
+  "title": "中世纪经济社会史（上下册）",
+  "author": "[美] 汤普逊",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "t2ae2679156",
+   "t035a8ac6b8"
+  ],
+  "chars": 34,
+  "words": 450449,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "ba357aa24f5",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/037_论货币和贸易",
+  "title": "论货币和贸易",
+  "author": "[英] 约翰·罗",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "t5857bd13e4"
+  ],
+  "chars": 13,
+  "words": 29165,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b96e2dcb977",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/038_商业性质概论",
+  "title": "商业性质概论",
+  "author": "[爱尔兰] 坎蒂隆",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "t648696d4f2"
+  ],
+  "chars": 13,
+  "words": 55483,
+  "langs": [
+   "fr"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b0b2bcb5340",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/040_最能促进人类幸福的财富分配原理",
+  "title": "最能促进人类幸福的财富分配原理",
+  "author": "[英] 威廉·汤普逊",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "t919185232a"
+  ],
+  "chars": 24,
+  "words": 279929,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bcad6ea2a8c",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/041_孤立国同农业和国民经济的关系",
+  "title": "孤立国同农业和国民经济的关系",
+  "author": "[德] 杜能",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "t7d63a9537a"
+  ],
+  "chars": 20,
+  "words": 113617,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b2ee514f6c9",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/044_货币、信用与商业",
+  "title": "货币、信用与商业",
+  "author": "[英] 马歇尔",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "tb5aac9d8a2"
+  ],
+  "chars": 14,
+  "words": 160330,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b8c6f24dcb6",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/045_罗马帝国社会经济史（上下册）",
+  "title": "罗马帝国社会经济史（上下册）",
+  "author": "[美] 罗斯托夫采夫",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "t29a017f947"
+  ],
+  "chars": 19,
+  "words": 322554,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b5089ebeca3",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/047_货币论（上下卷）",
+  "title": "货币论（上下卷）",
+  "author": "[英] 凯恩斯",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "t6474eb6a08",
+   "ta12126de01"
+  ],
+  "chars": 24,
+  "words": 246296,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bf2eba0fb6a",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/049_纯粹经济学要义",
+  "title": "纯粹经济学要义",
+  "author": "[法] 瓦尔拉斯",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "td74607e3aa"
+  ],
+  "chars": 15,
+  "words": 120683,
+  "langs": [
+   "fr"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b56c3820605",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/052_论英国本土的公共福利",
+  "title": "论英国本土的公共福利",
+  "author": "[英] 伊丽莎白·拉蒙德",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "td729c9f50f"
+  ],
+  "chars": 14,
+  "words": 95817,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b6365a30b33",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/053_货币万能",
+  "title": "货币万能",
+  "author": "[美] 雅各布·范德林特",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "t0e87694a7c"
+  ],
+  "chars": 12,
+  "words": 50412,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b0320c6f031",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/054_论影响社会上劳动阶级状况的环境",
+  "title": "论影响社会上劳动阶级状况的环境",
+  "author": "[英] 约翰·巴顿",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "t00ee44486b"
+  ],
+  "chars": 21,
+  "words": 18489,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bef22ec0cc1",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/055_十八世纪产业革命",
+  "title": "十八世纪产业革命",
+  "author": "[法] 保尔·芒图",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "t68c18ea82c"
+  ],
+  "chars": 12,
+  "words": 237495,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "be692a4d841",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/056_经济发展理论",
+  "title": "经济发展理论",
+  "author": "[美] 熊彼特",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "td1803e7bf9"
+  ],
+  "chars": 13,
+  "words": 173314,
+  "langs": [
+   "de"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b411100aa1d",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/059_论决定自然利息率的原因",
+  "title": "论决定自然利息率的原因",
+  "author": "[英] 约瑟夫·马西",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "t1e00a5bee8"
+  ],
+  "chars": 17,
+  "words": 20173,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b7cca8777c8",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/060_通货原理研究",
+  "title": "通货原理研究",
+  "author": "[英] 托马斯·图克",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "t0da7c9c0e7"
+  ],
+  "chars": 12,
+  "words": 49632,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b1e288c17c5",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/061_人口原理",
+  "title": "人口原理",
+  "author": "[英] 马尔萨斯",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "t2c6f51f369"
+  ],
+  "chars": 12,
+  "words": 54325,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bab231faa01",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/064_财富理论的数学原理的研究",
+  "title": "财富理论的数学原理的研究",
+  "author": "[法] 奥古斯丹·古诺",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "t6f45d85a1d"
+  ],
+  "chars": 18,
+  "words": 45892,
+  "langs": [
+   "fr"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bbe6fbe8332",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/065_论财富的分配和赋税的来源",
+  "title": "论财富的分配和赋税的来源",
+  "author": "[英] 理查德·琼斯",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "t508a5bb1e0"
+  ],
+  "chars": 21,
+  "words": 115717,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bc30f486d2c",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/066_金融资本",
+  "title": "金融资本",
+  "author": "[德] 希法亭",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "td6a7b20ec3"
+  ],
+  "chars": 11,
+  "words": 191310,
+  "langs": [
+   "de"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b72515aa4f6",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/070_经济和谐论",
+  "title": "经济和谐论 .",
+  "author": "[法] 巴斯夏",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "t1b322678e1"
+  ],
+  "chars": 11,
+  "words": 232339,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b96f4206811",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/076_食利者政治经济学",
+  "title": "食利者政治经济学",
+  "author": "[俄] 布哈林",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "t7c6091bd3b"
+  ],
+  "chars": 13,
+  "words": 73803,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bb15d0baa72",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/077_福利经济学（上下卷）",
+  "title": "福利经济学（上下卷）",
+  "author": "[英] 庇古",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "tb6648d3417"
+  ],
+  "chars": 11,
+  "words": 372386,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b8e51f070ba",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/079_资本主义的法律基础",
+  "title": "资本主义的法律基础",
+  "author": "[美] 康芒斯",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "t968d07d1ad"
+  ],
+  "chars": 16,
+  "words": 163288,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b39907cb0b0",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/081_风险、不确定性与利润",
+  "title": "风险、不确定性与利润",
+  "author": "[美] 奈特",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "tdd33e27749"
+  ],
+  "chars": 15,
+  "words": 132052,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b961e2a984c",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/086_政治经济学要义",
+  "title": "政治经济学要义",
+  "author": "[英] 詹姆斯·穆勒",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "t59bf950990"
+  ],
+  "chars": 16,
+  "words": 51578,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b7569595e26",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/087_进步与贫困",
+  "title": "进步与贫困",
+  "author": "[美] 亨利·乔治",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "t5a73de66d6"
+  ],
+  "chars": 13,
+  "words": 177526,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b5db6ad25e3",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/088_资本与利息",
+  "title": "资本与利息",
+  "author": "[奥] 庞巴维克",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "t73e38e876d"
+  ],
+  "chars": 11,
+  "words": 178466,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b4bc5ddb16a",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/089_早期经济思想",
+  "title": "早期经济思想",
+  "author": "[美] 门罗 编",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "t1f2c3db5f7"
+  ],
+  "chars": 11,
+  "words": 131301,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bd256135af6",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/091_企业论",
+  "title": "企业论",
+  "author": "[美] 凡勃伦",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "t19c420fe97"
+  ],
+  "chars": 10,
+  "words": 103228,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b1ad37a693a",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/092_科学在现代文明中的地位",
+  "title": "科学在现代文明中的地位",
+  "author": "[美] 凡勃伦",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "t5bd08d5846"
+  ],
+  "chars": 18,
+  "words": 155085,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b24f686615a",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/093_商业循环问题及其调整",
+  "title": "商业循环问题及其调整",
+  "author": "[美] 韦斯利·米契尔",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "tb94f843a50"
+  ],
+  "chars": 17,
+  "words": 180615,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b8d4093b391",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/098_利息理论",
+  "title": "利息理论",
+  "author": "[美] 欧文·费雪",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "t91c8ee5a51"
+  ],
+  "chars": 10,
+  "words": 159960,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b5be0410d9f",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/108_论政治经济学的若干未定问题",
+  "title": "论政治经济学的若干未定问题",
+  "author": "[英] 约翰·穆勒",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "t1400ad6d73"
+  ],
+  "chars": 21,
+  "words": 49761,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b93fdc86b24",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/119_蜜蜂的寓言",
+  "title": "蜜蜂的寓言",
+  "author": "[荷] 伯纳德·曼德维尔",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "tb4a4786555"
+  ],
+  "chars": 13,
+  "words": 220934,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bdec20fc02b",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/121_财富的科学",
+  "title": "财富的科学",
+  "author": "[英] 霍布森",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "t0a1f4b7e20"
+  ],
+  "chars": 12,
+  "words": 56300,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bf2ff6c5959",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/经济/130_资本和收入的性质",
+  "title": "资本和收入的性质",
+  "author": "[美] 欧文·费雪",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
+  "texts": [
+   "t97d4e1a0d2"
+  ],
+  "chars": 14,
+  "words": 126162,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b4bd02c2adf",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/历史地理/002_盎格鲁-撒克逊编年史",
+  "title": "盎格鲁 - 撒克逊编年史",
+  "author": "佚名",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·历史·地理类（135 种）",
+  "texts": [
+   "t5cbadd9f84"
+  ],
+  "chars": 9,
+  "words": 95065,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b03fe02592c",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/历史地理/003_巴布尔回忆录",
+  "title": "巴布尔回忆录",
+  "author": "[印度] 巴布尔",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·历史·地理类（135 种）",
+  "texts": [
+   "t7092bd4886"
+  ],
+  "chars": 6,
+  "words": 468312,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b97c62375dc",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/历史地理/009_查理大帝传",
+  "title": "查理大帝传",
+  "author": "[法兰克] 艾因哈德",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·历史·地理类（135 种）",
+  "texts": [
+   "t94e9b17c5f"
+  ],
+  "chars": 5,
+  "words": 43993,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b2323e3070b",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/历史地理/010_长征记",
+  "title": "长征记",
+  "author": "[古希腊] 色诺芬",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·历史·地理类（135 种）",
+  "texts": [
+   "t37313fabdc"
+  ],
+  "chars": 3,
+  "words": 94809,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b7cbd7b91d3",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/历史地理/027_法国大革命讲稿",
+  "title": "法国大革命讲稿",
+  "author": "[英] 阿克顿",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·历史·地理类（135 种）",
+  "texts": [
+   "tac65bf01ce"
+  ],
+  "chars": 7,
+  "words": 131412,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b2da80d9f7e",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/历史地理/030_法国革命史",
+  "title": "法国革命史",
+  "author": "[法] 米涅",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·历史·地理类（135 种）",
+  "texts": [
+   "t140c597e78"
+  ],
+  "chars": 5,
+  "words": 159412,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b96c959af7c",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/历史地理/032_法兰克人史",
+  "title": "法兰克人史",
+  "author": "[法兰克] 格雷戈里",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·历史·地理类（135 种）",
+  "texts": [
+   "t82c4916d4f"
+  ],
+  "chars": 5,
+  "words": 119753,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b3848e450ae",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/历史地理/035_佛罗伦萨史",
+  "title": "佛罗伦萨史",
+  "author": "[意] 尼科洛·马基雅维里",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·历史·地理类（135 种）",
+  "texts": [
+   "t7ea1f165e2"
+  ],
+  "chars": 5,
+  "words": 159408,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bfe764246dc",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/历史地理/036_高卢战记",
+  "title": "高卢战记",
+  "author": "[古罗马] 凯撒",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·历史·地理类（135 种）",
+  "texts": [
+   "tbc80f0632f",
+   "t598559c5f0",
+   "ta475c95fc5"
+  ],
+  "chars": 30,
+  "words": 212542,
+  "langs": [
+   "en",
+   "nl"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b47e8b09d7a",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/历史地理/037_哥特史",
+  "title": "哥特史",
+  "author": "[拜占庭] 约达尼斯",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·历史·地理类（135 种）",
+  "texts": [
+   "t704ef0a2bc"
+  ],
+  "chars": 3,
+  "words": 32918,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b5dcb05f51a",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/历史地理/040_工作与时日神谱",
+  "title": "工作与时日 神谱",
+  "author": "[古希腊] 赫西俄德",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·历史·地理类（135 种）",
+  "texts": [
+   "t4ebc531f4e"
+  ],
+  "chars": 17,
+  "words": 90443,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bed5265bd2c",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/历史地理/045_劫余录",
+  "title": "劫余录",
+  "author": "[法] 阿伯拉尔",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·历史·地理类（135 种）",
+  "texts": [
+   "t4f04a8d690"
+  ],
+  "chars": 3,
+  "words": 28618,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b5e18d8e670",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/历史地理/047_旧制度与大革命",
+  "title": "旧制度与大革命",
+  "author": "[法] 托克维尔",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·历史·地理类（135 种）",
+  "texts": [
+   "tb119a9f0d0"
+  ],
+  "chars": 7,
+  "words": 104891,
+  "langs": [
+   "fr"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "ba40d34bcee",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/历史地理/049_喀提林阴谋朱古达战争",
+  "title": "喀提林阴谋 朱古达战争",
+  "author": "[古罗马] 撒路斯提乌斯",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·历史·地理类（135 种）",
+  "texts": [
+   "t01d1dbe2d3",
+   "tf18262b803"
+  ],
+  "chars": 25,
+  "words": 161479,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b5af4dba1ca",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/历史地理/063_路易十四时代",
+  "title": "路易十四时代",
+  "author": "[法] 伏尔泰",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·历史·地理类（135 种）",
+  "texts": [
+   "t3c3f30e1ef",
+   "t99ad7e6b14"
+  ],
+  "chars": 16,
+  "words": 318594,
+  "langs": [
+   "fr"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b8adbca9d0b",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/历史地理/065_论李维罗马史",
+  "title": "论李维罗马史",
+  "author": "[意] 马基雅维里",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·历史·地理类（135 种）",
+  "texts": [
+   "t654224ac15"
+  ],
+  "chars": 6,
+  "words": 141147,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b03fef19ec1",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/历史地理/070_罗马十二帝王传",
+  "title": "罗马十二帝王传",
+  "author": "[古罗马] 苏维托尼乌斯",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·历史·地理类（135 种）",
+  "texts": [
+   "t16bae57015",
+   "ta4ab38b1cb",
+   "t44c9773a69",
+   "t00febfd2c7",
+   "t7647f5b845",
+   "td314dc732a",
+   "t074a146344",
+   "t6b9ad35588",
+   "t412a022fb8",
+   "t00de97fac9",
+   "t650de3444b",
+   "t6bfe50d918",
+   "ta78994cdd7",
+   "t248e291f03"
+  ],
+  "chars": 168,
+  "words": 226610,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b5430704e62",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/历史地理/071_罗马史（全四册）",
+  "title": "罗马史（全四册）",
+  "author": "[德] 特奥多尔·蒙森",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·历史·地理类（135 种）",
+  "texts": [
+   "t11a5e68f29"
+  ],
+  "chars": 7,
+  "words": 880802,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bf846960485",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/历史地理/075_马可波罗行纪",
+  "title": "马可波罗行纪",
+  "author": "佚名",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·历史·地理类（135 种）",
+  "texts": [
+   "tb3130238b7",
+   "tfce8552848"
+  ],
+  "chars": 47,
+  "words": 740003,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b97f904144b",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/历史地理/081_秘鲁征服史",
+  "title": "秘鲁征服史",
+  "author": "[美] 普雷斯科特",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·历史·地理类（135 种）",
+  "texts": [
+   "tcfcc8a715e"
+  ],
+  "chars": 5,
+  "words": 216866,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b3fc23e9960",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/历史地理/083_明日的田园城市",
+  "title": "明日的田园城市",
+  "author": "[英] 埃比尼泽·霍华德",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·历史·地理类（135 种）",
+  "texts": [
+   "t4bda1d9a4c"
+  ],
+  "chars": 7,
+  "words": 43867,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b171aa107b1",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/历史地理/086_内战记",
+  "title": "内战记",
+  "author": "[古罗马] 恺撒 （上下册）",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·历史·地理类（135 种）",
+  "texts": [
+   "t111a8e75a9"
+  ],
+  "chars": 11,
+  "words": 161102,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b2f2aa2a18f",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/历史地理/087_欧洲文明史",
+  "title": "欧洲文明史",
+  "author": "[法] 基佐",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·历史·地理类（135 种）",
+  "texts": [
+   "td644be6f97"
+  ],
+  "chars": 5,
+  "words": 148712,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b3cf052aa0e",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/历史地理/092_三十年战争史",
+  "title": "三十年战争史",
+  "author": "[德] 席勒",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·历史·地理类（135 种）",
+  "texts": [
+   "tdb081a332e"
+  ],
+  "chars": 6,
+  "words": 137603,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b1260793006",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/历史地理/104_思想自由史",
+  "title": "思想自由史",
+  "author": "[英] 伯里",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·历史·地理类（135 种）",
+  "texts": [
+   "t238aaf5e65"
+  ],
+  "chars": 5,
+  "words": 53444,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b2fa3d8e4ce",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/历史地理/105_塔西佗编年史(全两册)",
+  "title": "塔西佗《编年史》( 全两册 )",
+  "author": "[古罗马] 塔西佗",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·历史·地理类（135 种）",
+  "texts": [
+   "t73a5cadf47"
+  ],
+  "chars": 11,
+  "words": 120587,
+  "langs": [
+   "nl"
+  ],
+  "licenseClasses": [
+   "sa"
+  ]
+ },
+ {
+  "id": "b82a08da90a",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/历史地理/108_往年纪事",
+  "title": "往年纪事",
+  "author": "[俄] 拉夫连季编",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·历史·地理类（135 种）",
+  "texts": [
+   "t2346941b88"
+  ],
+  "chars": 4,
+  "words": 2,
+  "langs": [
+   "ru"
+  ],
+  "licenseClasses": [
+   "sa"
+  ]
+ },
+ {
+  "id": "b352c7169b0",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/历史地理/111_西印度毁灭述略",
+  "title": "西印度毁灭述略",
+  "author": "[西] 巴托洛海·德拉斯·卡萨斯",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·历史·地理类（135 种）",
+  "texts": [
+   "tf04527250b"
+  ],
+  "chars": 7,
+  "words": 31098,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b0d82a36e6a",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/历史地理/118_亚历山大远征记",
+  "title": "亚历山大远征记",
+  "author": "[古希腊] 阿里安",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·历史·地理类（135 种）",
+  "texts": [
+   "t723608a39c"
+  ],
+  "chars": 7,
+  "words": 142845,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b60525d8462",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/历史地理/120_意大利文艺复兴时期的文化",
+  "title": "意大利文艺复兴时期的文化",
+  "author": "[瑞士] 布克哈特",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·历史·地理类（135 种）",
+  "texts": [
+   "t679aa7a865"
+  ],
+  "chars": 12,
+  "words": 211778,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b52aba4b4c1",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/历史地理/122_印卡王室述评",
+  "title": "印卡王室述评",
+  "author": "[秘鲁] 印卡·加西拉索·德拉维加",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·历史·地理类（135 种）",
+  "texts": [
+   "t28ded2a6e1"
+  ],
+  "chars": 9,
+  "words": 30777,
+  "langs": [
+   "es"
+  ],
+  "licenseClasses": [
+   "sa"
+  ]
+ },
+ {
+  "id": "b3860d49330",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/历史地理/124_英吉利教会史",
+  "title": "英吉利教会史",
+  "author": "[英] 比德",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·历史·地理类（135 种）",
+  "texts": [
+   "tead1fb0156"
+  ],
+  "chars": 6,
+  "words": 172915,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b51c32c85c6",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/历史地理/125_战争史(全两册)",
+  "title": "战争史 ( 全两册 )",
+  "author": "[拜占庭] 普洛柯皮乌斯",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·历史·地理类（135 种）",
+  "texts": [
+   "tb37a12c665",
+   "te92d366b29",
+   "t5dc2972242"
+  ],
+  "chars": 34,
+  "words": 245564,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b2d56d03cf4",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/历史地理/127_征服新西班牙信史(上下册)",
+  "title": "征服新西班牙信史 ( 上下册 )",
+  "author": "[西班牙] 贝尔纳尔·迪亚斯·德尔·",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·历史·地理类（135 种）",
+  "texts": [
+   "t552cd84b75",
+   "tf35dff7def",
+   "tc76548032e"
+  ],
+  "chars": 30,
+  "words": 374474,
+  "langs": [
+   "es"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bc679b2dd08",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/历史地理/131_中世纪的城市",
+  "title": "中世纪的城市",
+  "author": "[比利时] 亨利·皮雷纳",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·历史·地理类（135 种）",
+  "texts": [
+   "t5db6207d3d"
+  ],
+  "chars": 6,
+  "words": 53921,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b389565c659",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/语言/001_汉语的本质和历史",
+  "title": "汉语的本质和历史",
+  "author": "[瑞典] 高本汉",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·语言类（15 种）",
+  "texts": [
+   "t4e4c79cf6b"
+  ],
+  "chars": 15,
+  "words": 36282,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b2bb098137e",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/语言/002_普遍唯理语法",
+  "title": "普遍唯理语法",
+  "author": "[法] 安托尼·阿尔诺",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·语言类（15 种）",
+  "texts": [
+   "t04432e665b"
+  ],
+  "chars": 24,
+  "words": 97159,
+  "langs": [
+   "fr"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b087f74dcb7",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/语言/003_论语言的起源",
+  "title": "论语言的起源",
+  "author": "[德]J.G. 赫尔德",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·语言类（15 种）",
+  "texts": [
+   "teabd8972ee"
+  ],
+  "chars": 13,
+  "words": 58315,
+  "langs": [
+   "de"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b34783b6061",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/语言/004_论人类语言结构的差异及其对人",
+  "title": "论人类语言结构的差异及其对人",
+  "author": "[德] 威廉·冯·洪堡特",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·语言类（15 种）",
+  "texts": [
+   "tee713a9a28"
+  ],
+  "chars": 29,
+  "words": 160326,
+  "langs": [
+   "de"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b9358b277cc",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/语言/005_语法哲学",
+  "title": "语法哲学",
+  "author": "[丹麦] 奥托·叶斯柏森",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·语言类（15 种）",
+  "texts": [
+   "t9af63bfa86"
+  ],
+  "chars": 12,
+  "words": 156059,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b7656246e39",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/语言/007_语言论",
+  "title": "语言论",
+  "author": "[美] 布龙菲尔德",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·语言类（15 种）",
+  "texts": [
+   "t6304871664"
+  ],
+  "chars": 12,
+  "words": 209282,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bb114408498",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/语言/008_普通语言学教程",
+  "title": "普通语言学教程",
+  "author": "[瑞士] 费尔迪南·德·索绪尔",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·语言类（15 种）",
+  "texts": [
+   "t3dfed3a550"
+  ],
+  "chars": 14,
+  "words": 88936,
+  "langs": [
+   "fr"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b6d6fff5a09",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/语言/009_语言论—言语研究导论",
+  "title": "语言论—言语研究导论",
+  "author": "[美] 爱德华·萨丕尔",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·语言类（15 种）",
+  "texts": [
+   "t45ebff9cf8"
+  ],
+  "chars": 16,
+  "words": 78154,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b431d996547",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/语言/010_语言",
+  "title": "语言",
+  "author": "[法] 约瑟夫·房德里耶斯",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·语言类（15 种）",
+  "texts": [
+   "te2165ddc5f"
+  ],
+  "chars": 18,
+  "words": 142887,
+  "langs": [
+   "fr"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b93a8b7bee8",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/语言/012_比较语音学概要",
+  "title": "比较语音学概要",
+  "author": "[法] 保尔·巴西",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·语言类（15 种）",
+  "texts": [
+   "t2cb004b8cb"
+  ],
+  "chars": 15,
+  "words": 37929,
+  "langs": [
+   "fr"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b66e08b5d7f",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/哲学/005_巴曼尼得斯篇",
+  "title": "巴曼尼得斯篇",
+  "author": "[古希腊] 柏拉图",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·哲学类（255 种）",
+  "texts": [
+   "td806a860e0"
+  ],
+  "chars": 11,
+  "words": 36315,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b566518f629",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/哲学/009_悲剧的诞生",
+  "title": "悲剧的诞生",
+  "author": "[德] 尼采",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·哲学类（255 种）",
+  "texts": [
+   "te7097715a1",
+   "t00502cd13c"
+  ],
+  "chars": 20,
+  "words": 96606,
+  "langs": [
+   "de",
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b733737083b",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/哲学/015_单纯理性限度内的宗教",
+  "title": "单纯理性限度内的宗教",
+  "author": "[德] 康德",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·哲学类（255 种）",
+  "texts": [
+   "t3159f68a16"
+  ],
+  "chars": 16,
+  "words": 80053,
+  "langs": [
+   "de"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "be0f5120c53",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/哲学/017_道德形上学探本",
+  "title": "道德形上学探本",
+  "author": "[德] 康德",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·哲学类（255 种）",
+  "texts": [
+   "t80ed5a97fd"
+  ],
+  "chars": 11,
+  "words": 30853,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b6396913fdd",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/哲学/018_道德原则研究",
+  "title": "道德原则研究",
+  "author": "[英] 休谟",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·哲学类（255 种）",
+  "texts": [
+   "t7b6738e31d"
+  ],
+  "chars": 10,
+  "words": 48373,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b1ecbdd7f0a",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/哲学/021_敌基督者",
+  "title": "敌基督者",
+  "author": "[德] 尼采",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·哲学类（255 种）",
+  "texts": [
+   "tad1aff1d7f"
+  ],
+  "chars": 8,
+  "words": 34281,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b6df3ba79e0",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/哲学/026_动物志",
+  "title": "动物志",
+  "author": "[古希腊] 亚里士多德",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·哲学类（255 种）",
+  "texts": [
+   "tbace356c50"
+  ],
+  "chars": 10,
+  "words": 130041,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b206f076554",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/哲学/030_多元的宇宙",
+  "title": "多元的宇宙",
+  "author": "[美] 威廉·詹姆士",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·哲学类（255 种）",
+  "texts": [
+   "tabf12ccb55"
+  ],
+  "chars": 12,
+  "words": 75118,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b6bcdf8071a",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/哲学/043_海拉斯与斐洛诺斯对话三篇",
+  "title": "海拉斯与斐洛诺斯对话三篇",
+  "author": "[英] 贝克莱",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·哲学类（255 种）",
+  "texts": [
+   "t685693d04e"
+  ],
+  "chars": 17,
+  "words": 36568,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b4313ea0dc1",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/哲学/047_回忆苏格拉底",
+  "title": "回忆苏格拉底",
+  "author": "[古希腊] 色诺芬",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·哲学类（255 种）",
+  "texts": [
+   "t5ca3446f0d"
+  ],
+  "chars": 11,
+  "words": 68879,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bad217b6379",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/哲学/051_基督教的本质",
+  "title": "基督教的本质",
+  "author": "[德] 费尔巴哈",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·哲学类（255 种）",
+  "texts": [
+   "t6272337402"
+  ],
+  "chars": 12,
+  "words": 148463,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b6915985d36",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/哲学/053_健全的思想",
+  "title": "健全的思想",
+  "author": "[法] 霍尔巴赫",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·哲学类（255 种）",
+  "texts": [
+   "tb412408797"
+  ],
+  "chars": 11,
+  "words": 58711,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bfccda06797",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/哲学/065_科学-神学论战史(全两册)",
+  "title": "科学 - 神学论战史 ( 全两册 )",
+  "author": "[美] 安德鲁·迪克森·怀特",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·哲学类（255 种）",
+  "texts": [
+   "tb37721cae1"
+  ],
+  "chars": 11,
+  "words": 322800,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b306381c701",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/哲学/072_拉奥孔",
+  "title": "拉奥孔",
+  "author": "[德] 莱辛",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·哲学类（255 种）",
+  "texts": [
+   "t6f62fc9865"
+  ],
+  "chars": 7,
+  "words": 63021,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b909a19f9e4",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/哲学/084_伦理学的两个基本问题",
+  "title": "伦理学的两个基本问题",
+  "author": "[德] 叔本华",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·哲学类（255 种）",
+  "texts": [
+   "t6a63348f45"
+  ],
+  "chars": 11,
+  "words": 75120,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b808229a73f",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/哲学/087_伦理学原理",
+  "title": "伦理学原理",
+  "author": "[英]G. E. 摩尔",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·哲学类（255 种）",
+  "texts": [
+   "t94eb7d55c0"
+  ],
+  "chars": 11,
+  "words": 98678,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "beb679eea44",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/哲学/095_论灵魂",
+  "title": "论灵魂",
+  "author": "[阿拉伯] 伊本·西那",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·哲学类（255 种）",
+  "texts": [
+   "t3c55df4df7"
+  ],
+  "chars": 9,
+  "words": 18204,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b86784b34ef",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/哲学/114_美学（全四册）",
+  "title": "美学（全四册）",
+  "author": "[德] 黑格尔",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·哲学类（255 种）",
+  "texts": [
+   "t4e4d0979df",
+   "tb8eb6408aa",
+   "ta106ef295b",
+   "t2a5a03d39f"
+  ],
+  "chars": 30,
+  "words": 635540,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bf55d03688b",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/哲学/117_美学原理",
+  "title": "美学原理",
+  "author": "[意] 克罗齐",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·哲学类（255 种）",
+  "texts": [
+   "t48b22c1827"
+  ],
+  "chars": 9,
+  "words": 168665,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b98598bb9d0",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/哲学/125_偶像的黄昏",
+  "title": "偶像的黄昏",
+  "author": "[德] 尼采",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·哲学类（255 种）",
+  "texts": [
+   "t2204f853db"
+  ],
+  "chars": 16,
+  "words": 71740,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "be69bcf8b70",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/哲学/126_判断力批判(上下册)",
+  "title": "判断力批判 ( 上下册 )",
+  "author": "[德] 康德",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·哲学类（255 种）",
+  "texts": [
+   "t5850a2fc66"
+  ],
+  "chars": 9,
+  "words": 135158,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "be6c0281819",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/哲学/142_人生的亲证",
+  "title": "人生的亲证",
+  "author": "[印度] 罗宾德拉纳特·泰戈尔",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·哲学类（255 种）",
+  "texts": [
+   "ta977ec8fbb"
+  ],
+  "chars": 12,
+  "words": 37785,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b0e9e55a7da",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/哲学/143_人是机器",
+  "title": "人是机器",
+  "author": "[法] 拉·梅特里",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·哲学类（255 种）",
+  "texts": [
+   "ta1c9679e95"
+  ],
+  "chars": 10,
+  "words": 55850,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bca68e385ac",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/哲学/148_任何一种能够作为科学出现的",
+  "title": "任何一种能够作为科学出现的",
+  "author": "[德] 康德",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·哲学类（255 种）",
+  "texts": [
+   "t5d96d5a35d"
+  ],
+  "chars": 25,
+  "words": 47664,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bc2bd813c48",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/哲学/156_神正论",
+  "title": "神正论",
+  "author": "[德] 莱布尼茨",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·哲学类（255 种）",
+  "texts": [
+   "td31cd70353"
+  ],
+  "chars": 9,
+  "words": 187568,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "beb9795b5f1",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/哲学/165_实践理性批判",
+  "title": "实践理性批判",
+  "author": "[德] 康德",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·哲学类（255 种）",
+  "texts": [
+   "t9770f4aad5"
+  ],
+  "chars": 10,
+  "words": 62965,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bc25cfa7bbf",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/哲学/172_视觉新论",
+  "title": "视觉新论",
+  "author": "[英] 贝克莱",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·哲学类（255 种）",
+  "texts": [
+   "tc03c390a1f"
+  ],
+  "chars": 11,
+  "words": 27811,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bbf66bf8da8",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/哲学/174_数理哲学导论",
+  "title": "数理哲学导论",
+  "author": "[英] 罗素",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·哲学类（255 种）",
+  "texts": [
+   "teef2cb24e0"
+  ],
+  "chars": 12,
+  "words": 78532,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bd56e93572f",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/哲学/213_亚当·斯密哲学文集",
+  "title": "亚当·斯密哲学文集",
+  "author": "[英] 亚当·斯密",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·哲学类（255 种）",
+  "texts": [
+   "t434b146f09"
+  ],
+  "chars": 10,
+  "words": 242582,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "baacc798616",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/哲学/227_哲学的改造",
+  "title": "哲学的改造",
+  "author": "[美] 杜威",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·哲学类（255 种）",
+  "texts": [
+   "t265c11b154"
+  ],
+  "chars": 11,
+  "words": 50384,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b99220965fa",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/哲学/231_哲学史讲演录(全四卷)",
+  "title": "哲学史讲演录 ( 全四卷 )",
+  "author": "[德] 黑格尔",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·哲学类（255 种）",
+  "texts": [
+   "t2414496521",
+   "te602a97196",
+   "tc612a72d4d"
+  ],
+  "chars": 35,
+  "words": 509164,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b7cb9595d50",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/哲学/238_知性改进论",
+  "title": "知性改进论",
+  "author": "[荷兰] 斯宾诺莎",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·哲学类（255 种）",
+  "texts": [
+   "t7facac7bdb"
+  ],
+  "chars": 11,
+  "words": 15902,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b9386a0a5de",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/哲学/241_自然的体系(上下卷)",
+  "title": "自然的体系 ( 上下卷 )",
+  "author": "[法] 霍尔巴赫",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·哲学类（255 种）",
+  "texts": [
+   "t209ed41395",
+   "ta25aeaa666"
+  ],
+  "chars": 24,
+  "words": 259488,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b27101fca76",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/哲学/245_自然哲学概论",
+  "title": "自然哲学概论",
+  "author": "[德] 奥斯特瓦尔德",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·哲学类（255 种）",
+  "texts": [
+   "t747a7e1a94"
+  ],
+  "chars": 14,
+  "words": 48300,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b71f5469992",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/哲学/246_自然宗教对话录",
+  "title": "自然宗教对话录",
+  "author": "[英] 休谟",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·哲学类（255 种）",
+  "texts": [
+   "taaaaaad0f5"
+  ],
+  "chars": 13,
+  "words": 35955,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b366c663277",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/哲学/253_作为意志和表象的世界",
+  "title": "作为意志和表象的世界",
+  "author": "[德] 叔本华",
+  "era": "",
+  "streamTitle": "汉译世界学术名著丛书·哲学类（255 种）",
+  "texts": [
+   "te4def40cd0",
+   "t985dc9ff09",
+   "t59fdf274b7"
+  ],
+  "chars": 47,
+  "words": 529027,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b615356fcf3",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/004_爱弥儿（全两册）",
+  "title": "004_爱弥儿（全两册）",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "tc903c8d0e3"
+  ],
+  "chars": 7,
+  "words": 252862,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b346f19d9e1",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/007_兵法",
+  "title": "007_兵法",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "t3c55c68bc7"
+  ],
+  "chars": 9,
+  "words": 79355,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bc65ebf412a",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/009_波斯人信札",
+  "title": "009_波斯人信札",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "t4d854ecd39",
+   "t89af031a98"
+  ],
+  "chars": 30,
+  "words": 115574,
+  "langs": [
+   "fr"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b95eb1af2cf",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/011_忏悔录（上下册）",
+  "title": "011_忏悔录（上下册）",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "t7e37d87815",
+   "t67d4fff7b9",
+   "t66a59913f4",
+   "t216668530d",
+   "t55a9be0d5c",
+   "t43a2f9b418",
+   "t8d7993ca7a",
+   "t2fd4bb14dd",
+   "t1246ebd3fe",
+   "tbd377fbe9b",
+   "t2871e49075"
+  ],
+  "chars": 100,
+  "words": 244783,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b8b2c3a9cd8",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/012_大洋国",
+  "title": "012_大洋国",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "tc82d9a429c"
+  ],
+  "chars": 10,
+  "words": 113461,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b2fb420952e",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/013_代议制政府",
+  "title": "013_代议制政府",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "t947cc3b74b"
+  ],
+  "chars": 11,
+  "words": 95521,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b59427f732c",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/017_对德意志民族的演讲",
+  "title": "017_对德意志民族的演讲",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "t4893fff247"
+  ],
+  "chars": 16,
+  "words": 74709,
+  "langs": [
+   "de"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "baa2e876a64",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/028_法学总论",
+  "title": "028_法学总论",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "t4344817d0e"
+  ],
+  "chars": 16,
+  "words": 82087,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b1899bbc464",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/035_古代法",
+  "title": "035_古代法",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "t5cac3517b7"
+  ],
+  "chars": 9,
+  "words": 98464,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bf74d0d2042",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/036_关于国家的哲学理论",
+  "title": "036_关于国家的哲学理论",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "t2481e3ee28"
+  ],
+  "chars": 16,
+  "words": 98301,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b1e4f7c8dd1",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/037_国家篇 法律篇",
+  "title": "037_国家篇 法律篇",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "t6e2e2879ba"
+  ],
+  "chars": 8,
+  "words": 34424,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bcff3fe1bcc",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/040_海军战略",
+  "title": "040_海军战略",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "tc3dfdf3f58"
+  ],
+  "chars": 10,
+  "words": 209373,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b300389c504",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/043_互助论",
+  "title": "043_互助论",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "t78304c0635"
+  ],
+  "chars": 12,
+  "words": 95037,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b3759bec766",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/045_回顾",
+  "title": "045_回顾",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "t1c00573070"
+  ],
+  "chars": 9,
+  "words": 78125,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bb848b3510a",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/051_金枝（全两册）",
+  "title": "051_金枝（全两册）",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "t82b8285762"
+  ],
+  "chars": 11,
+  "words": 413321,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b5337ee234e",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/061_论犯罪与刑罚",
+  "title": "061_论犯罪与刑罚",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "tdd2e9d9190"
+  ],
+  "chars": 16,
+  "words": 28971,
+  "langs": [
+   "it"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "ba476e1b461",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/062_论科学与艺术的复兴是否有助",
+  "title": "062_论科学与艺术的复兴是否有助",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "t24b0cf0066"
+  ],
+  "chars": 25,
+  "words": 123616,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b8abe01d86a",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/064_论人与人之间不平等的起因",
+  "title": "064_论人与人之间不平等的起因",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "te87c55ab86",
+   "t66559d5b15"
+  ],
+  "chars": 34,
+  "words": 70219,
+  "langs": [
+   "en",
+   "fr"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "ba52196b6ca",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/065_论世界帝国",
+  "title": "065_论世界帝国",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "t04b8bdfc7e"
+  ],
+  "chars": 14,
+  "words": 87711,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b94cda5d8c5",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/066_论特权：第三等级是什么？",
+  "title": "066_论特权：第三等级是什么？",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "t52a94cfa67"
+  ],
+  "chars": 17,
+  "words": 25075,
+  "langs": [
+   "fr"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b8bc35e2a73",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/068_论宗教宽容",
+  "title": "068_论宗教宽容",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "teb02a75b00"
+  ],
+  "chars": 9,
+  "words": 19921,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b63f7eebb43",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/069_罗马盛衰原因论",
+  "title": "069_罗马盛衰原因论",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "t42dd2a1c28"
+  ],
+  "chars": 15,
+  "words": 74190,
+  "langs": [
+   "fr"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b1f94962dab",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/073_美洲三书",
+  "title": "073_美洲三书",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "t07dc028134"
+  ],
+  "chars": 10,
+  "words": 33263,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b2f16009107",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/075_面包与自由",
+  "title": "075_面包与自由",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "td7813112a1"
+  ],
+  "chars": 12,
+  "words": 74093,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b5ff2dbeed3",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/076_民族主义",
+  "title": "076_民族主义",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "td72eff5028"
+  ],
+  "chars": 11,
+  "words": 26916,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b3903081983",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/077_拿破仑法典",
+  "title": "077_拿破仑法典",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "t2b863ea6ef"
+  ],
+  "chars": 9,
+  "words": 110952,
+  "langs": [
+   "fr"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b59c3415dfe",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/080_女权辩护 妇女的屈从地位",
+  "title": "080_女权辩护 妇女的屈从地位",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "te919c017c1",
+   "ta4077bc79e"
+  ],
+  "chars": 59,
+  "words": 131027,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b836884eb2c",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/082_潘恩选集",
+  "title": "082_潘恩选集",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "t9e08a561d2",
+   "t860de44cae"
+  ],
+  "chars": 30,
+  "words": 115119,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b0365b4fcb0",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/084_贫困的哲学（上下卷）",
+  "title": "084_贫困的哲学（上下卷）",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "t4ff4f4f7db"
+  ],
+  "chars": 10,
+  "words": 142922,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b3c2a838dcb",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/091_人类婚姻史（全三卷）",
+  "title": "091_人类婚姻史（全三卷）",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "tbadc5cfa3f"
+  ],
+  "chars": 14,
+  "words": 248790,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b6358b92643",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/096_山中来信",
+  "title": "096_山中来信",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "t882c5705fc"
+  ],
+  "chars": 10,
+  "words": 85733,
+  "langs": [
+   "fr"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b16cd6434f4",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/103_社会学方法的准则",
+  "title": "103_社会学方法的准则",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "t92f6a2b4a5"
+  ],
+  "chars": 16,
+  "words": 57424,
+  "langs": [
+   "fr"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b5c21fbe637",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/105_什么是所有权",
+  "title": "105_什么是所有权",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "t544c98fce0"
+  ],
+  "chars": 11,
+  "words": 154735,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bfe2fa94ea0",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/106_神学政治论",
+  "title": "106_神学政治论",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "t04137e9e87",
+   "t856b7ea381",
+   "t8a24e70a0f",
+   "t89098d2e33"
+  ],
+  "chars": 52,
+  "words": 105337,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b08fc2dc1ec",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/110_太阳城",
+  "title": "110_太阳城",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "tae2ae712f1"
+  ],
+  "chars": 9,
+  "words": 16646,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b8a6ddcccb4",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/113_托克维尔回忆录",
+  "title": "113_托克维尔回忆录",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "t2ff78c8250"
+  ],
+  "chars": 13,
+  "words": 103380,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bcda2c9c719",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/120_乌有乡消息",
+  "title": "120_乌有乡消息",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "t643cb46519"
+  ],
+  "chars": 12,
+  "words": 78642,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b624a79e2e0",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/121_武士道",
+  "title": "121_武士道",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "ta100ee0487"
+  ],
+  "chars": 243,
+  "words": 33972,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b9ed844e980",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/128_新爱洛漪丝",
+  "title": "128_新爱洛漪丝",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "t8bbebfa009"
+  ],
+  "chars": 11,
+  "words": 313229,
+  "langs": [
+   "fr"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bf6d720355e",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/129_新大西岛",
+  "title": "129_新大西岛",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "t974f65e133"
+  ],
+  "chars": 10,
+  "words": 15764,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "ba4b75a27b0",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/132_雅典政制",
+  "title": "132_雅典政制",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "tdfa8d2612e"
+  ],
+  "chars": 11,
+  "words": 24750,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b465f4a05cc",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/133_一个孤独的散步者的梦",
+  "title": "133_一个孤独的散步者的梦",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "tf7598ef9e4"
+  ],
+  "chars": 16,
+  "words": 42111,
+  "langs": [
+   "fr"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "baf7f7a7de8",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/137_英国宪法",
+  "title": "137_英国宪法",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "ta3de6da07f"
+  ],
+  "chars": 11,
+  "words": 98090,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b637be857a1",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/141_政府片论",
+  "title": "141_政府片论",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "t511617dbde"
+  ],
+  "chars": 10,
+  "words": 44099,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b3dc49a0ec0",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/142_政治经济学",
+  "title": "142_政治经济学",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "t20090a5586"
+  ],
+  "chars": 17,
+  "words": 123621,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "bdc43189a81",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/153_自杀论",
+  "title": "153_自杀论",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "t6ec42f1b02"
+  ],
+  "chars": 11,
+  "words": 148748,
+  "langs": [
+   "fr"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b68298c455c",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/154_自由主义",
+  "title": "154_自由主义",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "t5cf33f14bd"
+  ],
+  "chars": 12,
+  "words": 49087,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ },
+ {
+  "id": "b695bf52dfe",
+  "stream": "08_汉译名著",
+  "path": "08_汉译名著/政治法律社会学/155_宗教生活的基本形式",
+  "title": "155_宗教生活的基本形式",
+  "author": "",
+  "era": "",
+  "streamTitle": "",
+  "texts": [
+   "tbba353d517"
+  ],
+  "chars": 14,
+  "words": 216046,
+  "langs": [
+   "en"
+  ],
+  "licenseClasses": [
+   "pd"
+  ]
+ }
+]

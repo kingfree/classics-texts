@@ -1,0 +1,5 @@
+﻿id,书目条目,获取状态,文本文件,来源,汉字数,英文词数,备注
+"01","君主论（W. K. Marriott 译本）","已获取","text/01_君主论（W._K._Marriott_译本）.md","Project Gutenberg","0","49824","26 章全译"
+"02","君主论（Luigi Ricci 译本）","已获取","text/02_君主论（Luigi_Ricci_译本）.md","Project Gutenberg","0","30943","26 章全译，附导论"
+"03","君主论（Edward Dacres 1640 年译本）","已获取","text/03_君主论（Edward_Dacres_1640_年译本）.md","Project Gutenberg","0","130660","17 世纪英译；此卷另含《战争之术》（Peter Whitehorne 译）"
+"04","Il Principe e le Deche（意大利文）","已获取","text/04_Il_Principe_e_le_Deche（意大利文）.md","archive.org","0","170653","《君主论》及《李维史论》；OCR 纯文本"

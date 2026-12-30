@@ -1,0 +1,158 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "神学大全",
+ "dir": "03_希腊罗马基督教/神学大全",
+ "texts": [
+  {
+   "id": "01",
+   "title": "神学大全 第一部（Prima Pars）",
+   "status": "已获取",
+   "file": "text/01_神学大全_第一部（Prima_Pars）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/17611",
+   "note": "第一部 119 问",
+   "cjk": 0,
+   "words": 490490
+  },
+  {
+   "id": "02",
+   "title": "神学大全 第一集之二（Prima Secundae）",
+   "status": "已获取",
+   "file": "text/02_神学大全_第一集之二（Prima_Secundae）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/17897",
+   "note": "I-II 部 114 问",
+   "cjk": 0,
+   "words": 490173
+  },
+  {
+   "id": "03",
+   "title": "神学大全 第二集之二（Secunda Secundae）",
+   "status": "已获取",
+   "file": "text/03_神学大全_第二集之二（Secunda_Secundae）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/18755",
+   "note": "II-II 部 189 问",
+   "cjk": 0,
+   "words": 706979
+  },
+  {
+   "id": "04",
+   "title": "神学大全 第三部（Tertia Pars）",
+   "status": "已获取",
+   "file": "text/04_神学大全_第三部（Tertia_Pars）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/19950",
+   "note": "第三部 90 问（未含补编）",
+   "cjk": 0,
+   "words": 466851
+  },
+  {
+   "id": "05",
+   "title": "神学大全 补编（Supplement to the Third Part）",
+   "status": "已获取",
+   "file": "text/05_神学大全_补编（Supplement_to_the_Third_Part）.md",
+   "source": "维基文库（英文）",
+   "url": "https://en.wikisource.org/wiki/Summa%20Theologiae%2FSupplement%20to%20the%20Third%20Part",
+   "note": "补编 99 问及附录，补齐第三部；据维基文库逐页抓取",
+   "cjk": 0,
+   "words": 372653
+  },
+  {
+   "id": "06",
+   "title": "神学大全（Thomas Gilby 等现代英译本 / 中文译本）",
+   "status": "未下载（现代版权译本，版权保护）",
+   "file": "",
+   "source": "Cambridge University Press 等",
+   "note": "现代版权译本（Gilby 等），仅登记未下载",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "神学大全",
+  "dir": "03_希腊罗马基督教/神学大全",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 17611,
+    "fm": {
+     "title": "神学大全 第一部（Prima Pars）",
+     "author": "托马斯·阿奎那",
+     "edition": "Project Gutenberg #17611（Benziger Brothers 英文版）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #17611，多明我会英国省教父译（Fathers of the English Dominican Province））",
+     "note": "第一部 119 问"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 17897,
+    "fm": {
+     "title": "神学大全 第一集之二（Prima Secundae）",
+     "author": "托马斯·阿奎那",
+     "edition": "Project Gutenberg #17897（Benziger Brothers 英文版）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #17897，多明我会英国省教父译（Fathers of the English Dominican Province））",
+     "note": "I-II 部 114 问"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "gutenberg",
+    "ebook": 18755,
+    "fm": {
+     "title": "神学大全 第二集之二（Secunda Secundae）",
+     "author": "托马斯·阿奎那",
+     "edition": "Project Gutenberg #18755（Benziger Brothers 英文版）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #18755，多明我会英国省教父译（Fathers of the English Dominican Province））",
+     "note": "II-II 部 189 问"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "gutenberg",
+    "ebook": 19950,
+    "fm": {
+     "title": "神学大全 第三部（Tertia Pars）",
+     "author": "托马斯·阿奎那",
+     "edition": "Project Gutenberg #19950（Benziger Brothers 英文版）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #19950，多明我会英国省教父译（Fathers of the English Dominican Province））",
+     "note": "第三部 90 问（未含补编）"
+    }
+   },
+   {
+    "id": "05",
+    "kind": "wikisource-batch",
+    "site": "en.wikisource.org",
+    "title": "Summa Theologiae/Supplement to the Third Part",
+    "index": "Summa Theologiae/Supplement to the Third Part",
+    "prefix": "Summa Theologiae/Supplement to the Third Part/",
+    "rateMs": 2000,
+    "fm": {
+     "title": "神学大全 补编（Supplement to the Third Part）",
+     "author": "托马斯·阿奎那",
+     "edition": "维基文库（Benziger Brothers 英文版）",
+     "source": "维基文库（英文）",
+     "license": "公有领域（维基文库，多明我会英国省教父译）",
+     "note": "补编 99 问及附录，补齐第三部；据维基文库逐页抓取"
+    }
+   },
+   {
+    "id": "06",
+    "kind": "manual",
+    "status": "未下载（现代版权译本，版权保护）",
+    "fm": {
+     "title": "神学大全（Thomas Gilby 等现代英译本 / 中文译本）",
+     "source": "Cambridge University Press 等"
+    },
+    "note": "现代版权译本（Gilby 等），仅登记未下载"
+   }
+  ]
+ }
+}

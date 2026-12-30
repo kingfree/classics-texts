@@ -1,0 +1,60 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "126. 桑塔亚那 《理性的生活》《怀疑主义与动物信仰》《人与地》",
+ "dir": "07_艾德勒书单/126_桑塔亚那_理性的生活·怀疑主义与动物信仰·人与地",
+ "texts": [
+  {
+   "id": "01",
+   "title": "桑塔亚那：理性的生活（The Life of Reason: The Phases of Human Progress）",
+   "status": "已获取",
+   "file": "text/01_桑塔亚那：理性的生活（The_Life_of_Reason__The_Phases_of_Human_Progress）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/15000",
+   "note": "英文",
+   "cjk": 0,
+   "words": 319742
+  },
+  {
+   "id": "02",
+   "title": "桑塔亚那 《理性的生活》《怀疑主义与动物信仰》《人与地》（未获取部分）",
+   "status": "未获取（《怀疑主义与动物信仰》《人与地》Gutenberg 未检出）",
+   "file": "",
+   "source": "Project Gutenberg",
+   "note": "Gutenberg（Santayana 检索仅见理性的生活等）",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "126. 桑塔亚那 《理性的生活》《怀疑主义与动物信仰》《人与地》",
+  "dir": "07_艾德勒书单/126_桑塔亚那_理性的生活·怀疑主义与动物信仰·人与地",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 15000,
+    "fm": {
+     "title": "桑塔亚那：理性的生活（The Life of Reason: The Phases of Human Progress）",
+     "author": "桑塔亚那",
+     "edition": "Project Gutenberg #15000",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #15000；作者 1952 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "manual",
+    "status": "未获取（《怀疑主义与动物信仰》《人与地》Gutenberg 未检出）",
+    "fm": {
+     "title": "桑塔亚那 《理性的生活》《怀疑主义与动物信仰》《人与地》（未获取部分）",
+     "author": "桑塔亚那",
+     "source": "Project Gutenberg",
+     "note": "Gutenberg（Santayana 检索仅见理性的生活等）"
+    },
+    "note": "Gutenberg（Santayana 检索仅见理性的生活等）"
+   }
+  ]
+ }
+}

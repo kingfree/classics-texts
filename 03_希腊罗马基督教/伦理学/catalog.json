@@ -1,0 +1,84 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "伦理学",
+ "dir": "03_希腊罗马基督教/伦理学",
+ "texts": [
+  {
+   "id": 3800,
+   "title": "伦理学（Ethics，R. H. M. Elwes 英译）",
+   "status": "已获取",
+   "file": "text/3800_伦理学（Ethics，R._H._M._Elwes_英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/3800",
+   "note": "五卷全译，按几何学方式论证",
+   "cjk": 0,
+   "words": 88878
+  },
+  {
+   "id": "02",
+   "title": "伦理学（Ethica ordine geometrico demonstrata，拉丁文原文）",
+   "status": "已获取",
+   "file": "text/02_伦理学（Ethica_ordine_geometrico_demonstrata，拉丁文原文）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/ethica00unkngoog/ethica00unkngoog_djvu.txt",
+   "note": "拉丁文原文；OCR 纯文本",
+   "cjk": 0,
+   "words": 69667
+  },
+  {
+   "id": "03",
+   "title": "伦理学现代译本（Curley、Boyle 等英译；贺麟中译等）",
+   "status": "未下载（现代版权译本，版权保护）",
+   "file": "",
+   "source": "Princeton / Dent / 商务印书馆等",
+   "note": "现代版权译本，仅登记未下载",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "伦理学",
+  "dir": "03_希腊罗马基督教/伦理学",
+  "texts": [
+   {
+    "id": 3800,
+    "kind": "gutenberg",
+    "ebook": 3800,
+    "fm": {
+     "title": "伦理学（Ethics，R. H. M. Elwes 英译）",
+     "author": "斯宾诺莎",
+     "edition": "Project Gutenberg #3800（Elwes 译）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #3800，R. H. M. Elwes 译）",
+     "note": "五卷全译，按几何学方式论证"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "url",
+    "url": "https://archive.org/download/ethica00unkngoog/ethica00unkngoog_djvu.txt",
+    "fmt": "txt",
+    "name": "spinoza_ethica_latina_1905",
+    "fm": {
+     "title": "伦理学（Ethica ordine geometrico demonstrata，拉丁文原文）",
+     "author": "斯宾诺莎",
+     "edition": "Van Vloten–Land 校本（1905）",
+     "source": "archive.org",
+     "license": "公有领域（archive.org 扫描本，拉丁文原本，1905 年校本）",
+     "note": "拉丁文原文；OCR 纯文本"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "manual",
+    "status": "未下载（现代版权译本，版权保护）",
+    "fm": {
+     "title": "伦理学现代译本（Curley、Boyle 等英译；贺麟中译等）",
+     "source": "Princeton / Dent / 商务印书馆等"
+    },
+    "note": "现代版权译本，仅登记未下载"
+   }
+  ]
+ }
+}

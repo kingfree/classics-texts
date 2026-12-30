@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "110_太阳城",
+ "dir": "08_汉译名著/政治法律社会学/110_太阳城",
+ "texts": [
+  {
+   "id": "01",
+   "title": "康帕内拉：太阳城（The City of the Sun，英译）",
+   "status": "已获取",
+   "file": "text/01_康帕内拉：太阳城（The_City_of_the_Sun，英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/2816",
+   "note": "原文为拉丁文/意大利文",
+   "cjk": 0,
+   "words": 16588
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "110_太阳城",
+  "dir": "08_汉译名著/政治法律社会学/110_太阳城",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 2816,
+    "fm": {
+     "title": "康帕内拉：太阳城（The City of the Sun，英译）",
+     "author": "[意] 康帕内拉",
+     "edition": "英译（Gutenberg 校本）",
+     "source": "Project Gutenberg",
+     "license": "公有领域：作者逝世逾 70 年（英/欧/日），出版满 95 年（美国），逝世逾 50 年（中国口径）；Project Gutenberg 公有领域电子书",
+     "note": "原文为拉丁文/意大利文"
+    }
+   }
+  ]
+ }
+}

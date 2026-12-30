@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "155_宗教生活的基本形式",
+ "dir": "08_汉译名著/政治法律社会学/155_宗教生活的基本形式",
+ "texts": [
+  {
+   "id": "01",
+   "title": "涂尔干：宗教生活的基本形式（The Elementary Forms of the Religious Life，英译）",
+   "status": "已获取",
+   "file": "text/01_涂尔干：宗教生活的基本形式（The_Elementary_Forms_of_the_Religious_Life，英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/41360",
+   "note": "原文为法文",
+   "cjk": 0,
+   "words": 215492
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "155_宗教生活的基本形式",
+  "dir": "08_汉译名著/政治法律社会学/155_宗教生活的基本形式",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 41360,
+    "fm": {
+     "title": "涂尔干：宗教生活的基本形式（The Elementary Forms of the Religious Life，英译）",
+     "author": "[法] 爱弥尔·涂尔干",
+     "edition": "英译 Joseph Ward Swain, 1915",
+     "source": "Project Gutenberg",
+     "license": "公有领域：作者逝世逾 70 年（英/欧/日），出版满 95 年（美国），逝世逾 50 年（中国口径）；Project Gutenberg 公有领域电子书",
+     "note": "原文为法文"
+    }
+   }
+  ]
+ }
+}

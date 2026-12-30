@@ -1,0 +1,546 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "追忆似水年华",
+ "dir": "03_希腊罗马基督教/追忆似水年华",
+ "texts": [
+  {
+   "id": 7178,
+   "title": "追忆似水年华 卷一：在斯万家那边（Swann's Way，C. K. Scott Moncrieff 英译）",
+   "status": "已获取",
+   "file": "text/7178_追忆似水年华_卷一：在斯万家那边（Swann's_Way，C._K._Scott_Moncrieff_英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/7178",
+   "note": "英译第一卷；1922 年出版，已入美国公有领域",
+   "cjk": 0,
+   "words": 195822
+  },
+  {
+   "id": 63532,
+   "title": "追忆似水年华 卷二：在少女们身旁（Within a Budding Grove，C. K. Scott Moncrieff 英译）",
+   "status": "已获取",
+   "file": "text/63532_追忆似水年华_卷二：在少女们身旁（Within_a_Budding_Grove，C._K._Scott_Moncrieff_英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/63532",
+   "note": "英译第二卷",
+   "cjk": 0,
+   "words": 236327
+  },
+  {
+   "id": 73425,
+   "title": "追忆似水年华 卷三：盖尔芒特家那边（The Guermantes Way，C. K. Scott Moncrieff 英译）",
+   "status": "已获取",
+   "file": "text/73425_追忆似水年华_卷三：盖尔芒特家那边（The_Guermantes_Way，C._K._Scott_Moncrieff_英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/73425",
+   "note": "英译第三卷",
+   "cjk": 0,
+   "words": 263917
+  },
+  {
+   "id": "04",
+   "title": "追忆似水年华 卷四：索多姆与戈摩尔（The Cities of the Plain，C. K. Scott Moncrieff 英译）",
+   "status": "已获取",
+   "file": "text/04_追忆似水年华_卷四：索多姆与戈摩尔（The_Cities_of_the_Plain，C._K._Scott_Moncrieff_英译）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/citiesofplain00prourich/citiesofplain00prourich_djvu.txt",
+   "note": "英译第四卷（Sodome et Gomorrhe）；OCR 纯文本",
+   "cjk": 0,
+   "words": 236775
+  },
+  {
+   "id": "05",
+   "title": "追忆似水年华 卷五：女囚（The Captive，C. K. Scott Moncrieff 英译）",
+   "status": "已获取",
+   "file": "text/05_追忆似水年华_卷五：女囚（The_Captive，C._K._Scott_Moncrieff_英译）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/captive0000marc_p3u0/captive0000marc_p3u0_djvu.txt",
+   "note": "英译第五卷（La Prisonnière）；OCR 纯文本",
+   "cjk": 0,
+   "words": 183330
+  },
+  {
+   "id": "06",
+   "title": "追忆似水年华 卷六：女逃亡者（The Sweet Cheat Gone，C. K. Scott Moncrieff 英译）",
+   "status": "已获取",
+   "file": "text/06_追忆似水年华_卷六：女逃亡者（The_Sweet_Cheat_Gone，C._K._Scott_Moncrieff_英译）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/sweetcheatgone0000marc_z8i5/sweetcheatgone0000marc_z8i5_djvu.txt",
+   "note": "英译第六卷（Albertine disparue）；OCR 纯文本",
+   "cjk": 0,
+   "words": 123707
+  },
+  {
+   "id": "07",
+   "title": "追忆似水年华 卷七：重现的时光（Time Regained，C. K. Scott Moncrieff 英译）",
+   "status": "已获取",
+   "file": "text/07_追忆似水年华_卷七：重现的时光（Time_Regained，C._K._Scott_Moncrieff_英译）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/dli.ernet.2481/2481-Time%20Regained_djvu.txt",
+   "note": "英译第七卷（Le Temps retrouvé）；美国 2027-01-01 起进入公有领域；OCR 纯文本",
+   "cjk": 0,
+   "words": 141460
+  },
+  {
+   "id": 2650,
+   "title": "追忆似水年华 卷一：Du côté de chez Swann（法文原文）",
+   "status": "已获取",
+   "file": "text/2650_追忆似水年华_卷一：Du_côté_de_chez_Swann（法文原文）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/2650",
+   "note": "法文原文第一卷",
+   "cjk": 0,
+   "words": 190276
+  },
+  {
+   "id": 2998,
+   "title": "追忆似水年华 卷二之一：À l'ombre des jeunes filles en fleurs, Première partie（法文原文）",
+   "status": "已获取",
+   "file": "text/2998_追忆似水年华_卷二之一：À_l'ombre_des_jeunes_filles_en_fleurs,_Première_partie（法文原文）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/2998",
+   "note": "法文原文第二卷第一部分",
+   "cjk": 0,
+   "words": 73318
+  },
+  {
+   "id": 2999,
+   "title": "追忆似水年华 卷二之二：À l'ombre des jeunes filles en fleurs, Deuxième partie（法文原文）",
+   "status": "已获取",
+   "file": "text/2999_追忆似水年华_卷二之二：À_l'ombre_des_jeunes_filles_en_fleurs,_Deuxième_partie（法文原文）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/2999",
+   "note": "法文原文第二卷第二部分",
+   "cjk": 0,
+   "words": 69558
+  },
+  {
+   "id": 3000,
+   "title": "追忆似水年华 卷二之三：À l'ombre des jeunes filles en fleurs, Troisième partie（法文原文）",
+   "status": "已获取",
+   "file": "text/3000_追忆似水年华_卷二之三：À_l'ombre_des_jeunes_filles_en_fleurs,_Troisième_partie（法文原文）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/3000",
+   "note": "法文原文第二卷第三部分",
+   "cjk": 0,
+   "words": 78101
+  },
+  {
+   "id": 8946,
+   "title": "追忆似水年华 卷三之一：Le Côté de Guermantes, Première partie（法文原文）",
+   "status": "已获取",
+   "file": "text/8946_追忆似水年华_卷三之一：Le_Côté_de_Guermantes,_Première_partie（法文原文）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/8946",
+   "note": "法文原文第三卷第一部分",
+   "cjk": 0,
+   "words": 74164
+  },
+  {
+   "id": 12999,
+   "title": "追忆似水年华 卷三之二：Le Côté de Guermantes, Deuxième partie（法文原文）",
+   "status": "已获取",
+   "file": "text/12999_追忆似水年华_卷三之二：Le_Côté_de_Guermantes,_Deuxième_partie（法文原文）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/12999",
+   "note": "法文原文第三卷第二部分",
+   "cjk": 0,
+   "words": 82412
+  },
+  {
+   "id": 13743,
+   "title": "追忆似水年华 卷三之三：Le Côté de Guermantes, Troisième partie（法文原文）",
+   "status": "已获取",
+   "file": "text/13743_追忆似水年华_卷三之三：Le_Côté_de_Guermantes,_Troisième_partie（法文原文）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/13743",
+   "note": "法文原文第三卷第三部分",
+   "cjk": 0,
+   "words": 87514
+  },
+  {
+   "id": 15288,
+   "title": "追忆似水年华 卷四之一：Sodome et Gomorrhe, Première partie（法文原文）",
+   "status": "已获取",
+   "file": "text/15288_追忆似水年华_卷四之一：Sodome_et_Gomorrhe,_Première_partie（法文原文）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/15288",
+   "note": "法文原文第四卷第一部分",
+   "cjk": 0,
+   "words": 110421
+  },
+  {
+   "id": 15075,
+   "title": "追忆似水年华 卷四之二：Sodome et Gomorrhe, Deuxième partie（法文原文）",
+   "status": "已获取",
+   "file": "text/15075_追忆似水年华_卷四之二：Sodome_et_Gomorrhe,_Deuxième_partie（法文原文）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/15075",
+   "note": "法文原文第四卷第二部分",
+   "cjk": 0,
+   "words": 111284
+  },
+  {
+   "id": 60720,
+   "title": "追忆似水年华 卷五：La Prisonnière（法文原文）",
+   "status": "已获取",
+   "file": "text/60720_追忆似水年华_卷五：La_Prisonnière（法文原文）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/60720",
+   "note": "法文原文第五卷",
+   "cjk": 0,
+   "words": 169363
+  },
+  {
+   "id": 64427,
+   "title": "追忆似水年华 卷六之一：Albertine disparue, Tome 1（法文原文）",
+   "status": "已获取",
+   "file": "text/64427_追忆似水年华_卷六之一：Albertine_disparue,_Tome_1（法文原文）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/64427",
+   "note": "法文原文第六卷上册",
+   "cjk": 0,
+   "words": 58362
+  },
+  {
+   "id": 64428,
+   "title": "追忆似水年华 卷六之二：Albertine disparue, Tome 2（法文原文）",
+   "status": "已获取",
+   "file": "text/64428_追忆似水年华_卷六之二：Albertine_disparue,_Tome_2（法文原文）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/64428",
+   "note": "法文原文第六卷下册",
+   "cjk": 0,
+   "words": 54732
+  },
+  {
+   "id": 74090,
+   "title": "追忆似水年华 卷七之一：Le temps retrouvé, Tome 1（法文原文）",
+   "status": "已获取",
+   "file": "text/74090_追忆似水年华_卷七之一：Le_temps_retrouvé,_Tome_1（法文原文）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/74090",
+   "note": "法文原文第七卷上册",
+   "cjk": 0,
+   "words": 74606
+  },
+  {
+   "id": 74091,
+   "title": "追忆似水年华 卷七之二：Le temps retrouvé, Tome 2（法文原文）",
+   "status": "已获取",
+   "file": "text/74091_追忆似水年华_卷七之二：Le_temps_retrouvé,_Tome_2（法文原文）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/74091",
+   "note": "法文原文第七卷下册",
+   "cjk": 0,
+   "words": 83253
+  },
+  {
+   "id": "22",
+   "title": "追忆似水年华现代译本与中译本（Enright/Kilmartin/Reid 1992、Davis 2002、李恒基/徐继曾等中译）",
+   "status": "未下载（现代版权译本，版权保护）",
+   "file": "",
+   "source": "Vintage / Penguin / 译林出版社等",
+   "note": "现代版权译本，仅登记未下载",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "追忆似水年华",
+  "dir": "03_希腊罗马基督教/追忆似水年华",
+  "texts": [
+   {
+    "id": 7178,
+    "kind": "gutenberg",
+    "ebook": 7178,
+    "fm": {
+     "title": "追忆似水年华 卷一：在斯万家那边（Swann's Way，C. K. Scott Moncrieff 英译）",
+     "author": "普鲁斯特",
+     "edition": "Project Gutenberg #7178（Moncrieff 译，1922）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #7178，C. K. Scott Moncrieff 译，1922）",
+     "note": "英译第一卷；1922 年出版，已入美国公有领域"
+    }
+   },
+   {
+    "id": 63532,
+    "kind": "gutenberg",
+    "ebook": 63532,
+    "fm": {
+     "title": "追忆似水年华 卷二：在少女们身旁（Within a Budding Grove，C. K. Scott Moncrieff 英译）",
+     "author": "普鲁斯特",
+     "edition": "Project Gutenberg #63532（Moncrieff 译，1924）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #63532，C. K. Scott Moncrieff 译，1924）",
+     "note": "英译第二卷"
+    }
+   },
+   {
+    "id": 73425,
+    "kind": "gutenberg",
+    "ebook": 73425,
+    "fm": {
+     "title": "追忆似水年华 卷三：盖尔芒特家那边（The Guermantes Way，C. K. Scott Moncrieff 英译）",
+     "author": "普鲁斯特",
+     "edition": "Project Gutenberg #73425（Moncrieff 译，1925）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #73425，C. K. Scott Moncrieff 译，1925）",
+     "note": "英译第三卷"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "url",
+    "url": "https://archive.org/download/citiesofplain00prourich/citiesofplain00prourich_djvu.txt",
+    "fmt": "txt",
+    "name": "proust_cities_of_the_plain_1927",
+    "fm": {
+     "title": "追忆似水年华 卷四：索多姆与戈摩尔（The Cities of the Plain，C. K. Scott Moncrieff 英译）",
+     "author": "普鲁斯特",
+     "edition": "Modern Library 1927（Moncrieff 译）",
+     "source": "archive.org",
+     "license": "公有领域（archive.org 扫描本，C. K. Scott Moncrieff 译，1927；美国 2023 年起公有）",
+     "note": "英译第四卷（Sodome et Gomorrhe）；OCR 纯文本"
+    }
+   },
+   {
+    "id": "05",
+    "kind": "url",
+    "url": "https://archive.org/download/captive0000marc_p3u0/captive0000marc_p3u0_djvu.txt",
+    "fmt": "txt",
+    "name": "proust_captive_1929",
+    "fm": {
+     "title": "追忆似水年华 卷五：女囚（The Captive，C. K. Scott Moncrieff 英译）",
+     "author": "普鲁斯特",
+     "edition": "Modern Library 1929（Moncrieff 译）",
+     "source": "archive.org",
+     "license": "公有领域（archive.org 扫描本，C. K. Scott Moncrieff 译，1929；美国 2025 年起公有）",
+     "note": "英译第五卷（La Prisonnière）；OCR 纯文本"
+    }
+   },
+   {
+    "id": "06",
+    "kind": "url",
+    "url": "https://archive.org/download/sweetcheatgone0000marc_z8i5/sweetcheatgone0000marc_z8i5_djvu.txt",
+    "fmt": "txt",
+    "name": "proust_sweet_cheat_gone_1930",
+    "fm": {
+     "title": "追忆似水年华 卷六：女逃亡者（The Sweet Cheat Gone，C. K. Scott Moncrieff 英译）",
+     "author": "普鲁斯特",
+     "edition": "1930（Moncrieff 译）",
+     "source": "archive.org",
+     "license": "公有领域（archive.org 扫描本，C. K. Scott Moncrieff 译，1930；美国 2026 年起公有）",
+     "note": "英译第六卷（Albertine disparue）；OCR 纯文本"
+    }
+   },
+   {
+    "id": "07",
+    "kind": "url",
+    "url": "https://archive.org/download/dli.ernet.2481/2481-Time%20Regained_djvu.txt",
+    "fmt": "txt",
+    "name": "proust_time_regained_1931",
+    "fm": {
+     "title": "追忆似水年华 卷七：重现的时光（Time Regained，C. K. Scott Moncrieff 英译）",
+     "author": "普鲁斯特",
+     "edition": "1931（Moncrieff 译；末卷）",
+     "source": "archive.org",
+     "license": "公有领域（英国/欧盟：译者 Moncrieff 1930 年去世满 70 年；archive.org 扫描本，1931）",
+     "note": "英译第七卷（Le Temps retrouvé）；美国 2027-01-01 起进入公有领域；OCR 纯文本"
+    }
+   },
+   {
+    "id": 2650,
+    "kind": "gutenberg",
+    "ebook": 2650,
+    "fm": {
+     "title": "追忆似水年华 卷一：Du côté de chez Swann（法文原文）",
+     "author": "普鲁斯特",
+     "edition": "Project Gutenberg #2650（1913 年法文版）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #2650，法文原本，1913）",
+     "note": "法文原文第一卷"
+    }
+   },
+   {
+    "id": 2998,
+    "kind": "gutenberg",
+    "ebook": 2998,
+    "fm": {
+     "title": "追忆似水年华 卷二之一：À l'ombre des jeunes filles en fleurs, Première partie（法文原文）",
+     "author": "普鲁斯特",
+     "edition": "Project Gutenberg #2998（1919）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #2998，法文原本，1919）",
+     "note": "法文原文第二卷第一部分"
+    }
+   },
+   {
+    "id": 2999,
+    "kind": "gutenberg",
+    "ebook": 2999,
+    "fm": {
+     "title": "追忆似水年华 卷二之二：À l'ombre des jeunes filles en fleurs, Deuxième partie（法文原文）",
+     "author": "普鲁斯特",
+     "edition": "Project Gutenberg #2999（1919）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #2999，法文原本，1919）",
+     "note": "法文原文第二卷第二部分"
+    }
+   },
+   {
+    "id": 3000,
+    "kind": "gutenberg",
+    "ebook": 3000,
+    "fm": {
+     "title": "追忆似水年华 卷二之三：À l'ombre des jeunes filles en fleurs, Troisième partie（法文原文）",
+     "author": "普鲁斯特",
+     "edition": "Project Gutenberg #3000（1919）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #3000，法文原本，1919）",
+     "note": "法文原文第二卷第三部分"
+    }
+   },
+   {
+    "id": 8946,
+    "kind": "gutenberg",
+    "ebook": 8946,
+    "fm": {
+     "title": "追忆似水年华 卷三之一：Le Côté de Guermantes, Première partie（法文原文）",
+     "author": "普鲁斯特",
+     "edition": "Project Gutenberg #8946（1920–21）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #8946，法文原本，1920–21）",
+     "note": "法文原文第三卷第一部分"
+    }
+   },
+   {
+    "id": 12999,
+    "kind": "gutenberg",
+    "ebook": 12999,
+    "fm": {
+     "title": "追忆似水年华 卷三之二：Le Côté de Guermantes, Deuxième partie（法文原文）",
+     "author": "普鲁斯特",
+     "edition": "Project Gutenberg #12999（1920–21）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #12999，法文原本，1920–21）",
+     "note": "法文原文第三卷第二部分"
+    }
+   },
+   {
+    "id": 13743,
+    "kind": "gutenberg",
+    "ebook": 13743,
+    "fm": {
+     "title": "追忆似水年华 卷三之三：Le Côté de Guermantes, Troisième partie（法文原文）",
+     "author": "普鲁斯特",
+     "edition": "Project Gutenberg #13743（1920–21）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #13743，法文原本，1920–21）",
+     "note": "法文原文第三卷第三部分"
+    }
+   },
+   {
+    "id": 15288,
+    "kind": "gutenberg",
+    "ebook": 15288,
+    "fm": {
+     "title": "追忆似水年华 卷四之一：Sodome et Gomorrhe, Première partie（法文原文）",
+     "author": "普鲁斯特",
+     "edition": "Project Gutenberg #15288（1921–22）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #15288，法文原本，1921–22）",
+     "note": "法文原文第四卷第一部分"
+    }
+   },
+   {
+    "id": 15075,
+    "kind": "gutenberg",
+    "ebook": 15075,
+    "fm": {
+     "title": "追忆似水年华 卷四之二：Sodome et Gomorrhe, Deuxième partie（法文原文）",
+     "author": "普鲁斯特",
+     "edition": "Project Gutenberg #15075（1921–22）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #15075，法文原本，1921–22）",
+     "note": "法文原文第四卷第二部分"
+    }
+   },
+   {
+    "id": 60720,
+    "kind": "gutenberg",
+    "ebook": 60720,
+    "fm": {
+     "title": "追忆似水年华 卷五：La Prisonnière（法文原文）",
+     "author": "普鲁斯特",
+     "edition": "Project Gutenberg #60720（1923）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #60720，法文原本，1923）",
+     "note": "法文原文第五卷"
+    }
+   },
+   {
+    "id": 64427,
+    "kind": "gutenberg",
+    "ebook": 64427,
+    "fm": {
+     "title": "追忆似水年华 卷六之一：Albertine disparue, Tome 1（法文原文）",
+     "author": "普鲁斯特",
+     "edition": "Project Gutenberg #64427（1925）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #64427，法文原本，1925）",
+     "note": "法文原文第六卷上册"
+    }
+   },
+   {
+    "id": 64428,
+    "kind": "gutenberg",
+    "ebook": 64428,
+    "fm": {
+     "title": "追忆似水年华 卷六之二：Albertine disparue, Tome 2（法文原文）",
+     "author": "普鲁斯特",
+     "edition": "Project Gutenberg #64428（1925）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #64428，法文原本，1925）",
+     "note": "法文原文第六卷下册"
+    }
+   },
+   {
+    "id": 74090,
+    "kind": "gutenberg",
+    "ebook": 74090,
+    "fm": {
+     "title": "追忆似水年华 卷七之一：Le temps retrouvé, Tome 1（法文原文）",
+     "author": "普鲁斯特",
+     "edition": "Project Gutenberg #74090（1927）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #74090，法文原本，1927）",
+     "note": "法文原文第七卷上册"
+    }
+   },
+   {
+    "id": 74091,
+    "kind": "gutenberg",
+    "ebook": 74091,
+    "fm": {
+     "title": "追忆似水年华 卷七之二：Le temps retrouvé, Tome 2（法文原文）",
+     "author": "普鲁斯特",
+     "edition": "Project Gutenberg #74091（1927）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #74091，法文原本，1927）",
+     "note": "法文原文第七卷下册"
+    }
+   },
+   {
+    "id": "22",
+    "kind": "manual",
+    "status": "未下载（现代版权译本，版权保护）",
+    "fm": {
+     "title": "追忆似水年华现代译本与中译本（Enright/Kilmartin/Reid 1992、Davis 2002、李恒基/徐继曾等中译）",
+     "source": "Vintage / Penguin / 译林出版社等"
+    },
+    "note": "现代版权译本，仅登记未下载"
+   }
+  ]
+ }
+}

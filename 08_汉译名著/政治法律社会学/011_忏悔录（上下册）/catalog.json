@@ -1,0 +1,278 @@
+{
+ "stream": "08_汉译名著",
+ "book": "011_忏悔录（上下册）",
+ "dir": "08_汉译名著/政治法律社会学/011_忏悔录（上下册）",
+ "texts": [
+  {
+   "id": "01",
+   "title": "卢梭：忏悔录（Les Confessions，英译） · 卷一",
+   "status": "已获取",
+   "file": "text/01_卢梭：忏悔录（Les_Confessions，英译）_·_卷一.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/3901",
+   "note": "原文为法文；此据英译全本 11 卷",
+   "cjk": 0,
+   "words": 17644
+  },
+  {
+   "id": "02",
+   "title": "卢梭：忏悔录（Les Confessions，英译） · 卷二",
+   "status": "已获取",
+   "file": "text/02_卢梭：忏悔录（Les_Confessions，英译）_·_卷二.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/3902",
+   "note": "原文为法文；此据英译全本 11 卷",
+   "cjk": 0,
+   "words": 16863
+  },
+  {
+   "id": "03",
+   "title": "卢梭：忏悔录（Les Confessions，英译） · 卷三",
+   "status": "已获取",
+   "file": "text/03_卢梭：忏悔录（Les_Confessions，英译）_·_卷三.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/3903",
+   "note": "原文为法文；此据英译全本 11 卷",
+   "cjk": 0,
+   "words": 16507
+  },
+  {
+   "id": "04",
+   "title": "卢梭：忏悔录（Les Confessions，英译） · 卷四",
+   "status": "已获取",
+   "file": "text/04_卢梭：忏悔录（Les_Confessions，英译）_·_卷四.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/3904",
+   "note": "原文为法文；此据英译全本 11 卷",
+   "cjk": 0,
+   "words": 17012
+  },
+  {
+   "id": "05",
+   "title": "卢梭：忏悔录（Les Confessions，英译） · 卷五",
+   "status": "已获取",
+   "file": "text/05_卢梭：忏悔录（Les_Confessions，英译）_·_卷五.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/3905",
+   "note": "原文为法文；此据英译全本 11 卷",
+   "cjk": 0,
+   "words": 20530
+  },
+  {
+   "id": "06",
+   "title": "卢梭：忏悔录（Les Confessions，英译） · 卷六",
+   "status": "已获取",
+   "file": "text/06_卢梭：忏悔录（Les_Confessions，英译）_·_卷六.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/3906",
+   "note": "原文为法文；此据英译全本 11 卷",
+   "cjk": 0,
+   "words": 19714
+  },
+  {
+   "id": "07",
+   "title": "卢梭：忏悔录（Les Confessions，英译） · 卷七",
+   "status": "已获取",
+   "file": "text/07_卢梭：忏悔录（Les_Confessions，英译）_·_卷七.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/3907",
+   "note": "原文为法文；此据英译全本 11 卷",
+   "cjk": 0,
+   "words": 32436
+  },
+  {
+   "id": "08",
+   "title": "卢梭：忏悔录（Les Confessions，英译） · 卷八",
+   "status": "已获取",
+   "file": "text/08_卢梭：忏悔录（Les_Confessions，英译）_·_卷八.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/3908",
+   "note": "原文为法文；此据英译全本 11 卷",
+   "cjk": 0,
+   "words": 23292
+  },
+  {
+   "id": "09",
+   "title": "卢梭：忏悔录（Les Confessions，英译） · 卷九",
+   "status": "已获取",
+   "file": "text/09_卢梭：忏悔录（Les_Confessions，英译）_·_卷九.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/3909",
+   "note": "原文为法文；此据英译全本 11 卷",
+   "cjk": 0,
+   "words": 37624
+  },
+  {
+   "id": "10",
+   "title": "卢梭：忏悔录（Les Confessions，英译） · 卷十",
+   "status": "已获取",
+   "file": "text/10_卢梭：忏悔录（Les_Confessions，英译）_·_卷十.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/3910",
+   "note": "原文为法文；此据英译全本 11 卷",
+   "cjk": 0,
+   "words": 23654
+  },
+  {
+   "id": "11",
+   "title": "卢梭：忏悔录（Les Confessions，英译） · 卷十一",
+   "status": "已获取",
+   "file": "text/11_卢梭：忏悔录（Les_Confessions，英译）_·_卷十一.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/3911",
+   "note": "原文为法文；此据英译全本 11 卷",
+   "cjk": 0,
+   "words": 18901
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "011_忏悔录（上下册）",
+  "dir": "08_汉译名著/政治法律社会学/011_忏悔录（上下册）",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 3901,
+    "fm": {
+     "title": "卢梭：忏悔录（Les Confessions，英译） · 卷一",
+     "author": "[法] 卢梭",
+     "edition": "英译（Gutenberg 分卷本）",
+     "source": "Project Gutenberg",
+     "license": "公有领域：作者逝世逾 70 年（英/欧/日），出版满 95 年（美国），逝世逾 50 年（中国口径）；Project Gutenberg 公有领域电子书",
+     "note": "原文为法文；此据英译全本 11 卷"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 3902,
+    "fm": {
+     "title": "卢梭：忏悔录（Les Confessions，英译） · 卷二",
+     "author": "[法] 卢梭",
+     "edition": "英译（Gutenberg 分卷本）",
+     "source": "Project Gutenberg",
+     "license": "公有领域：作者逝世逾 70 年（英/欧/日），出版满 95 年（美国），逝世逾 50 年（中国口径）；Project Gutenberg 公有领域电子书",
+     "note": "原文为法文；此据英译全本 11 卷"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "gutenberg",
+    "ebook": 3903,
+    "fm": {
+     "title": "卢梭：忏悔录（Les Confessions，英译） · 卷三",
+     "author": "[法] 卢梭",
+     "edition": "英译（Gutenberg 分卷本）",
+     "source": "Project Gutenberg",
+     "license": "公有领域：作者逝世逾 70 年（英/欧/日），出版满 95 年（美国），逝世逾 50 年（中国口径）；Project Gutenberg 公有领域电子书",
+     "note": "原文为法文；此据英译全本 11 卷"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "gutenberg",
+    "ebook": 3904,
+    "fm": {
+     "title": "卢梭：忏悔录（Les Confessions，英译） · 卷四",
+     "author": "[法] 卢梭",
+     "edition": "英译（Gutenberg 分卷本）",
+     "source": "Project Gutenberg",
+     "license": "公有领域：作者逝世逾 70 年（英/欧/日），出版满 95 年（美国），逝世逾 50 年（中国口径）；Project Gutenberg 公有领域电子书",
+     "note": "原文为法文；此据英译全本 11 卷"
+    }
+   },
+   {
+    "id": "05",
+    "kind": "gutenberg",
+    "ebook": 3905,
+    "fm": {
+     "title": "卢梭：忏悔录（Les Confessions，英译） · 卷五",
+     "author": "[法] 卢梭",
+     "edition": "英译（Gutenberg 分卷本）",
+     "source": "Project Gutenberg",
+     "license": "公有领域：作者逝世逾 70 年（英/欧/日），出版满 95 年（美国），逝世逾 50 年（中国口径）；Project Gutenberg 公有领域电子书",
+     "note": "原文为法文；此据英译全本 11 卷"
+    }
+   },
+   {
+    "id": "06",
+    "kind": "gutenberg",
+    "ebook": 3906,
+    "fm": {
+     "title": "卢梭：忏悔录（Les Confessions，英译） · 卷六",
+     "author": "[法] 卢梭",
+     "edition": "英译（Gutenberg 分卷本）",
+     "source": "Project Gutenberg",
+     "license": "公有领域：作者逝世逾 70 年（英/欧/日），出版满 95 年（美国），逝世逾 50 年（中国口径）；Project Gutenberg 公有领域电子书",
+     "note": "原文为法文；此据英译全本 11 卷"
+    }
+   },
+   {
+    "id": "07",
+    "kind": "gutenberg",
+    "ebook": 3907,
+    "fm": {
+     "title": "卢梭：忏悔录（Les Confessions，英译） · 卷七",
+     "author": "[法] 卢梭",
+     "edition": "英译（Gutenberg 分卷本）",
+     "source": "Project Gutenberg",
+     "license": "公有领域：作者逝世逾 70 年（英/欧/日），出版满 95 年（美国），逝世逾 50 年（中国口径）；Project Gutenberg 公有领域电子书",
+     "note": "原文为法文；此据英译全本 11 卷"
+    }
+   },
+   {
+    "id": "08",
+    "kind": "gutenberg",
+    "ebook": 3908,
+    "fm": {
+     "title": "卢梭：忏悔录（Les Confessions，英译） · 卷八",
+     "author": "[法] 卢梭",
+     "edition": "英译（Gutenberg 分卷本）",
+     "source": "Project Gutenberg",
+     "license": "公有领域：作者逝世逾 70 年（英/欧/日），出版满 95 年（美国），逝世逾 50 年（中国口径）；Project Gutenberg 公有领域电子书",
+     "note": "原文为法文；此据英译全本 11 卷"
+    }
+   },
+   {
+    "id": "09",
+    "kind": "gutenberg",
+    "ebook": 3909,
+    "fm": {
+     "title": "卢梭：忏悔录（Les Confessions，英译） · 卷九",
+     "author": "[法] 卢梭",
+     "edition": "英译（Gutenberg 分卷本）",
+     "source": "Project Gutenberg",
+     "license": "公有领域：作者逝世逾 70 年（英/欧/日），出版满 95 年（美国），逝世逾 50 年（中国口径）；Project Gutenberg 公有领域电子书",
+     "note": "原文为法文；此据英译全本 11 卷"
+    }
+   },
+   {
+    "id": "10",
+    "kind": "gutenberg",
+    "ebook": 3910,
+    "fm": {
+     "title": "卢梭：忏悔录（Les Confessions，英译） · 卷十",
+     "author": "[法] 卢梭",
+     "edition": "英译（Gutenberg 分卷本）",
+     "source": "Project Gutenberg",
+     "license": "公有领域：作者逝世逾 70 年（英/欧/日），出版满 95 年（美国），逝世逾 50 年（中国口径）；Project Gutenberg 公有领域电子书",
+     "note": "原文为法文；此据英译全本 11 卷"
+    }
+   },
+   {
+    "id": "11",
+    "kind": "gutenberg",
+    "ebook": 3911,
+    "fm": {
+     "title": "卢梭：忏悔录（Les Confessions，英译） · 卷十一",
+     "author": "[法] 卢梭",
+     "edition": "英译（Gutenberg 分卷本）",
+     "source": "Project Gutenberg",
+     "license": "公有领域：作者逝世逾 70 年（英/欧/日），出版满 95 年（美国），逝世逾 50 年（中国口径）；Project Gutenberg 公有领域电子书",
+     "note": "原文为法文；此据英译全本 11 卷"
+    }
+   }
+  ]
+ }
+}

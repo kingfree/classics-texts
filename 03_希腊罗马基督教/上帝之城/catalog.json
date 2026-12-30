@@ -1,0 +1,88 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "上帝之城",
+ "dir": "03_希腊罗马基督教/上帝之城",
+ "texts": [
+  {
+   "id": "01",
+   "title": "上帝之城 卷一（Marcus Dods 译本）",
+   "status": "已获取",
+   "file": "text/01_上帝之城_卷一（Marcus_Dods_译本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/45304",
+   "note": "第 1–10 卷（上）",
+   "cjk": 0,
+   "words": 229985
+  },
+  {
+   "id": "02",
+   "title": "上帝之城 卷二（Marcus Dods 译本）",
+   "status": "已获取",
+   "file": "text/02_上帝之城_卷二（Marcus_Dods_译本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/45305",
+   "note": "第 11–22 卷（下）",
+   "cjk": 0,
+   "words": 237259
+  },
+  {
+   "id": "03",
+   "title": "De Civitate Dei Libri XXII（拉丁文原本）",
+   "status": "已获取",
+   "file": "text/03_De_Civitate_Dei_Libri_XXII（拉丁文原本）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/decivitatedeilib0000augu/decivitatedeilib0000augu_djvu.txt",
+   "note": "拉丁文 22 卷原文；OCR 纯文本",
+   "cjk": 0,
+   "words": 329281
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "上帝之城",
+  "dir": "03_希腊罗马基督教/上帝之城",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 45304,
+    "fm": {
+     "title": "上帝之城 卷一（Marcus Dods 译本）",
+     "author": "奥古斯丁",
+     "edition": "Project Gutenberg #45304",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #45304，Marcus Dods 译）",
+     "note": "第 1–10 卷（上）"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 45305,
+    "fm": {
+     "title": "上帝之城 卷二（Marcus Dods 译本）",
+     "author": "奥古斯丁",
+     "edition": "Project Gutenberg #45305",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #45305，Marcus Dods 译）",
+     "note": "第 11–22 卷（下）"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "url",
+    "url": "https://archive.org/download/decivitatedeilib0000augu/decivitatedeilib0000augu_djvu.txt",
+    "fmt": "txt",
+    "name": "de_civitate_dei_latina",
+    "fm": {
+     "title": "De Civitate Dei Libri XXII（拉丁文原本）",
+     "author": "奥古斯丁",
+     "edition": "archive.org 扫描本（1825 拉丁文本）",
+     "source": "archive.org",
+     "license": "公有领域（archive.org 扫描本，拉丁文原本）",
+     "note": "拉丁文 22 卷原文；OCR 纯文本"
+    }
+   }
+  ]
+ }
+}

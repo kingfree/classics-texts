@@ -1,0 +1,254 @@
+{
+ "stream": "02_印度佛教",
+ "book": "因明入正理论",
+ "dir": "02_印度佛教/因明入正理论",
+ "texts": [
+  {
+   "id": "01",
+   "title": "因明入正理論（商羯羅主造·玄奘譯）",
+   "status": "已获取",
+   "file": "text/01_因明入正理論（商羯羅主造·玄奘譯）.md",
+   "source": "CBETA（大正藏 T32n1630）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T32/T32n1630.xml",
+   "note": "T32n1630，1卷，约3276字；底本，1卷",
+   "cjk": 3244,
+   "words": 16
+  },
+  {
+   "id": "02",
+   "title": "因明正理門論本（大域龍造·玄奘譯）",
+   "status": "已获取",
+   "file": "text/02_因明正理門論本（大域龍造·玄奘譯）.md",
+   "source": "CBETA（大正藏 T32n1628）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T32/T32n1628.xml",
+   "note": "T32n1628，1卷，约7004字；陈那《正理门论》玄奘译，1卷",
+   "cjk": 6964,
+   "words": 15
+  },
+  {
+   "id": "03",
+   "title": "因明正理門論（大域龍造·義淨譯）",
+   "status": "已获取",
+   "file": "text/03_因明正理門論（大域龍造·義淨譯）.md",
+   "source": "CBETA（大正藏 T32n1629）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T32/T32n1629.xml",
+   "note": "T32n1629，1卷，约7649字；《正理门论》义净译，1卷",
+   "cjk": 7559,
+   "words": 35
+  },
+  {
+   "id": "04",
+   "title": "因明入正理論疏（窺基撰）",
+   "status": "已获取",
+   "file": "text/04_因明入正理論疏（窺基撰）.md",
+   "source": "CBETA（大正藏 T44n1840）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T44/T44n1840.xml",
+   "note": "T44n1840，3卷，约78247字；唐窥基撰，重要注疏，3卷",
+   "cjk": 77935,
+   "words": 18
+  },
+  {
+   "id": "05",
+   "title": "理門論述記（神泰撰）",
+   "status": "已获取",
+   "file": "text/05_理門論述記（神泰撰）.md",
+   "source": "CBETA（大正藏 T44n1839）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T44/T44n1839.xml",
+   "note": "T44n1839，1卷，约22658字；唐神泰撰，1卷",
+   "cjk": 22339,
+   "words": 4
+  },
+  {
+   "id": "06",
+   "title": "因明義斷（慧沼撰）",
+   "status": "已获取",
+   "file": "text/06_因明義斷（慧沼撰）.md",
+   "source": "CBETA（大正藏 T44n1841）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T44/T44n1841.xml",
+   "note": "T44n1841，1卷，约25011字；唐慧沼撰，1卷",
+   "cjk": 24708,
+   "words": 4
+  },
+  {
+   "id": "07",
+   "title": "因明入正理論義纂要（慧沼集）",
+   "status": "已获取",
+   "file": "text/07_因明入正理論義纂要（慧沼集）.md",
+   "source": "CBETA（大正藏 T44n1842）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T44/T44n1842.xml",
+   "note": "T44n1842，1卷，约24245字；唐慧沼集，1卷",
+   "cjk": 24154,
+   "words": 14
+  },
+  {
+   "id": "08",
+   "title": "藏譯《因明入正理論》及法稱因明諸論（德格版）",
+   "status": "未下载（仅登记）",
+   "file": "",
+   "source": "TBRC / 德格版",
+   "note": "藏译本未下载",
+   "cjk": 0,
+   "words": 0
+  },
+  {
+   "id": "09",
+   "title": "Haribhadrasūri: Nyāyapraveśapravṛtti（入正理論梵注）",
+   "status": "已获取",
+   "file": "text/09_Haribhadrasūri__Nyāyapraveśapravṛtti（入正理論梵注）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_haribhadrasUri-nyAyapravezapravRtti.txt",
+   "note": "GRETIL 文件：sa_haribhadrasUri-nyAyapravezapravRtti.txt；《因明入正理論》之梵文注疏",
+   "cjk": 0,
+   "words": 9664
+  },
+  {
+   "id": "10",
+   "title": "Dharmakīrti: Nyāyabindu（因明滴論，梵文）",
+   "status": "已获取",
+   "file": "text/10_Dharmakīrti__Nyāyabindu（因明滴論，梵文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_dharmakIrti-nyAyabindu.txt",
+   "note": "GRETIL 文件：sa_dharmakIrti-nyAyabindu.txt；法稱《因明滴論》梵文原典（附 Dharmottara 疏本系統）",
+   "cjk": 0,
+   "words": 3505
+  }
+ ],
+ "manifest": {
+  "stream": "02_印度佛教",
+  "book": "因明入正理论",
+  "dir": "02_印度佛教/因明入正理论",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "cbeta",
+    "cbeta": "T32n1630",
+    "fm": {
+     "title": "因明入正理論（商羯羅主造·玄奘譯）",
+     "author": "商羯羅主菩薩造　唐 玄奘譯",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T32n1630）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T32n1630，1卷，约3276字；底本，1卷"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "cbeta",
+    "cbeta": "T32n1628",
+    "fm": {
+     "title": "因明正理門論本（大域龍造·玄奘譯）",
+     "author": "大域龍菩薩造　唐 玄奘譯",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T32n1628）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T32n1628，1卷，约7004字；陈那《正理门论》玄奘译，1卷"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "cbeta",
+    "cbeta": "T32n1629",
+    "fm": {
+     "title": "因明正理門論（大域龍造·義淨譯）",
+     "author": "大域龍菩薩造　唐 義淨譯",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T32n1629）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T32n1629，1卷，约7649字；《正理门论》义净译，1卷"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "cbeta",
+    "cbeta": "T44n1840",
+    "fm": {
+     "title": "因明入正理論疏（窺基撰）",
+     "author": "唐 窺基撰",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T44n1840）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T44n1840，3卷，约78247字；唐窥基撰，重要注疏，3卷"
+    }
+   },
+   {
+    "id": "05",
+    "kind": "cbeta",
+    "cbeta": "T44n1839",
+    "fm": {
+     "title": "理門論述記（神泰撰）",
+     "author": "唐 神泰撰",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T44n1839）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T44n1839，1卷，约22658字；唐神泰撰，1卷"
+    }
+   },
+   {
+    "id": "06",
+    "kind": "cbeta",
+    "cbeta": "T44n1841",
+    "fm": {
+     "title": "因明義斷（慧沼撰）",
+     "author": "唐 慧沼撰",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T44n1841）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T44n1841，1卷，约25011字；唐慧沼撰，1卷"
+    }
+   },
+   {
+    "id": "07",
+    "kind": "cbeta",
+    "cbeta": "T44n1842",
+    "fm": {
+     "title": "因明入正理論義纂要（慧沼集）",
+     "author": "唐 慧沼集",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T44n1842）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T44n1842，1卷，约24245字；唐慧沼集，1卷"
+    }
+   },
+   {
+    "id": "08",
+    "kind": "manual",
+    "status": "未下载（仅登记）",
+    "fm": {
+     "title": "藏譯《因明入正理論》及法稱因明諸論（德格版）",
+     "source": "TBRC / 德格版"
+    },
+    "note": "藏译本未下载"
+   },
+   {
+    "id": "09",
+    "kind": "url",
+    "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_haribhadrasUri-nyAyapravezapravRtti.txt",
+    "fmt": "txt",
+    "name": "gretil_nyayapravesa_vrtti",
+    "fm": {
+     "title": "Haribhadrasūri: Nyāyapraveśapravṛtti（入正理論梵注）",
+     "author": "Śaṅkarasvāmin（商羯羅主）原論；Haribhadrasūri 疏",
+     "edition": "據 A.B. Dhruva 校訂本；DSBC 錄入（legacy: bsa066_u.htm）",
+     "note": "GRETIL 文件：sa_haribhadrasUri-nyAyapravezapravRtti.txt；《因明入正理論》之梵文注疏",
+     "source": "GRETIL",
+     "license": "CC BY-NC-SA 4.0（Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International；GRETIL 纯文本文件头部 Licence 声明）"
+    }
+   },
+   {
+    "id": "10",
+    "kind": "url",
+    "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_dharmakIrti-nyAyabindu.txt",
+    "fmt": "txt",
+    "name": "gretil_nyayabindu",
+    "fm": {
+     "title": "Dharmakīrti: Nyāyabindu（因明滴論，梵文）",
+     "author": "法稱（Dharmakīrti）",
+     "edition": "Motoi Ono 校錄（GRETIL）",
+     "note": "GRETIL 文件：sa_dharmakIrti-nyAyabindu.txt；法稱《因明滴論》梵文原典（附 Dharmottara 疏本系統）",
+     "source": "GRETIL",
+     "license": "CC BY-NC-SA 4.0（Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International；GRETIL 纯文本文件头部 Licence 声明）"
+    }
+   }
+  ]
+ }
+}

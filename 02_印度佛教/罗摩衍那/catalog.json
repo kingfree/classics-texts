@@ -1,0 +1,160 @@
+{
+ "stream": "02_印度佛教",
+ "book": "罗摩衍那",
+ "dir": "02_印度佛教/罗摩衍那",
+ "texts": [
+  {
+   "id": "01",
+   "title": "The Rámáyan of Válmíki（Griffith 诗体英译全本）",
+   "status": "已获取",
+   "file": "text/01_The_Rámáyan_of_Válmíki（Griffith_诗体英译全本）.md",
+   "source": "Project Gutenberg #24869",
+   "url": "https://www.gutenberg.org/ebooks/24869",
+   "note": "七篇全译，诗体",
+   "cjk": 0,
+   "words": 412223
+  },
+  {
+   "id": "02",
+   "title": "Hindu Literature（含《罗摩衍那》节译）",
+   "status": "已获取",
+   "file": "text/02_Hindu_Literature（含《罗摩衍那》节译）.md",
+   "source": "Project Gutenberg #13268",
+   "url": "https://www.gutenberg.org/ebooks/13268",
+   "note": "与《五卷书》《那罗与达摩衍蒂》《沙恭达罗》合刊的选译，仅部分",
+   "cjk": 0,
+   "words": 124935
+  },
+  {
+   "id": "03",
+   "title": "罗摩衍那中文全译本（季羡林译，7 卷 8 册）",
+   "status": "未下载（现代译本，版权保护）",
+   "file": "",
+   "source": "人民文学出版社",
+   "note": "现代中文全译本受版权保护，仅登记",
+   "cjk": 0,
+   "words": 0
+  },
+  {
+   "id": "04",
+   "title": "Vālmīki: Rāmāyaṇa（羅摩衍那，梵文全本）",
+   "status": "已获取",
+   "file": "text/04_Vālmīki__Rāmāyaṇa（羅摩衍那，梵文全本）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_rAmAyaNa.txt",
+   "note": "GRETIL 文件：sa_rAmAyaNa.txt；全本（頌後附 R_ 篇・章・頌編號）",
+   "cjk": 0,
+   "words": 384097
+  },
+  {
+   "id": "05",
+   "title": "Vālmīki: Rāmāyaṇa – Ayodhyākāṇḍa（修訂本 2–3，羅摩衍那·第二篇阿逾陀篇，梵文）",
+   "status": "已获取",
+   "file": "text/05_Vālmīki__Rāmāyaṇa_–_Ayodhyākāṇḍa（修訂本_2–3，羅摩衍那·第二篇阿逾陀篇，梵文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_vAlmIki-rAmAyaNa-rev-2-3.txt",
+   "note": "GRETIL 文件：sa_vAlmIki-rAmAyaNa-rev-2-3.txt；含 pada 標記",
+   "cjk": 0,
+   "words": 107752
+  },
+  {
+   "id": "06",
+   "title": "Vālmīki: Rāmāyaṇa – Ayodhyākāṇḍa (Southern recension)（羅摩衍那·第二篇南方本，梵文）",
+   "status": "已获取",
+   "file": "text/06_Vālmīki__Rāmāyaṇa_–_Ayodhyākāṇḍa_(Southern_recension)（羅摩衍那·第二篇南方本，梵文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_vAlmIki-rAmAyaNa-southern-2.txt",
+   "note": "GRETIL 文件：sa_vAlmIki-rAmAyaNa-southern-2.txt；南方系統（Southern recension）第二篇",
+   "cjk": 0,
+   "words": 65690
+  }
+ ],
+ "manifest": {
+  "stream": "02_印度佛教",
+  "book": "罗摩衍那",
+  "dir": "02_印度佛教/罗摩衍那",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 24869,
+    "fm": {
+     "title": "The Rámáyan of Válmíki（Griffith 诗体英译全本）",
+     "author": "Valmiki 著；Ralph T. H. Griffith 译",
+     "edition": "London: Trübner & Co.（1870-1874）",
+     "source": "Project Gutenberg #24869",
+     "license": "公有领域（Project Gutenberg）",
+     "note": "七篇全译，诗体"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 13268,
+    "fm": {
+     "title": "Hindu Literature（含《罗摩衍那》节译）",
+     "author": "Toru Dutt 等译",
+     "edition": "1900 年前后选集",
+     "source": "Project Gutenberg #13268",
+     "license": "公有领域（Project Gutenberg）",
+     "note": "与《五卷书》《那罗与达摩衍蒂》《沙恭达罗》合刊的选译，仅部分"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "manual",
+    "status": "未下载（现代译本，版权保护）",
+    "fm": {
+     "title": "罗摩衍那中文全译本（季羡林译，7 卷 8 册）",
+     "source": "人民文学出版社"
+    },
+    "note": "现代中文全译本受版权保护，仅登记"
+   },
+   {
+    "id": "04",
+    "kind": "url",
+    "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_rAmAyaNa.txt",
+    "fmt": "txt",
+    "name": "gretil_ramayana",
+    "fm": {
+     "title": "Vālmīki: Rāmāyaṇa（羅摩衍那，梵文全本）",
+     "author": "Vālmīki（蟻垤）",
+     "edition": "Muneo Tokunaga 錄入、John Smith 貢獻（GRETIL 電子文本）",
+     "note": "GRETIL 文件：sa_rAmAyaNa.txt；全本（頌後附 R_ 篇・章・頌編號）",
+     "source": "GRETIL",
+     "license": "CC BY-NC-SA 4.0（Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International；GRETIL 纯文本文件头部 Licence 声明）"
+    }
+   },
+   {
+    "id": "05",
+    "kind": "url",
+    "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_vAlmIki-rAmAyaNa-rev-2-3.txt",
+    "fmt": "txt",
+    "name": "gretil_ramayana_rev23",
+    "fm": {
+     "title": "Vālmīki: Rāmāyaṇa – Ayodhyākāṇḍa（修訂本 2–3，羅摩衍那·第二篇阿逾陀篇，梵文）",
+     "author": "Vālmīki",
+     "edition": "Muneo Tokunaga 錄入、Oliver Hellwig 修訂（legacy: ram_02au.htm）",
+     "note": "GRETIL 文件：sa_vAlmIki-rAmAyaNa-rev-2-3.txt；含 pada 標記",
+     "source": "GRETIL",
+     "license": "CC BY-NC-SA 4.0（Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International；GRETIL 纯文本文件头部 Licence 声明）"
+    }
+   },
+   {
+    "id": "06",
+    "kind": "url",
+    "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_vAlmIki-rAmAyaNa-southern-2.txt",
+    "fmt": "txt",
+    "name": "gretil_ramayana_southern2",
+    "fm": {
+     "title": "Vālmīki: Rāmāyaṇa – Ayodhyākāṇḍa (Southern recension)（羅摩衍那·第二篇南方本，梵文）",
+     "author": "Vālmīki",
+     "edition": "據 T.R. Krishnacarya 校本；Oliver Hellwig 校錄（legacy: ram_02su.htm）",
+     "note": "GRETIL 文件：sa_vAlmIki-rAmAyaNa-southern-2.txt；南方系統（Southern recension）第二篇",
+     "source": "GRETIL",
+     "license": "CC BY-NC-SA 4.0（Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International；GRETIL 纯文本文件头部 Licence 声明）"
+    }
+   }
+  ]
+ }
+}

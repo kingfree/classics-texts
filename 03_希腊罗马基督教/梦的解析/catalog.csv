@@ -1,0 +1,6 @@
+﻿id,书目条目,获取状态,文本文件,来源,汉字数,英文词数,备注
+"01","梦的解析（Die Traumdeutung，德文原著）","已获取","text/01_梦的解析（Die_Traumdeutung，德文原著）.md","Project Gutenberg","0","229966","德文全本"
+"02","梦的解析（Die Traumdeutung，德文，第 3 版增订本，1911）","已获取","text/02_梦的解析（Die_Traumdeutung，德文，第_3_版增订本，1911）.md","archive.org","0","197600","德文第 3 版 OCR 纯文本"
+"03","梦的解析（The Interpretation of Dreams，A. A. Brill 英译，1913）","已获取","text/03_梦的解析（The_Interpretation_of_Dreams，A._A._Brill_英译，1913）.md","Project Gutenberg","0","205612","英文全译"
+"04","梦的解析（The Interpretation of Dreams，A. A. Brill 英译，1913 年 Macmillan 版 OCR）","已获取","text/04_梦的解析（The_Interpretation_of_Dreams，A._A._Brill_英译，1913_年_Macmillan_版_OCR）.md","archive.org","0","207997","1913 年英译本 OCR 纯文本"
+"05","梦的解析现代中译本（孙名之译，商务印书馆；高觉敷译等）","未下载（现代中译本，版权保护）","","商务印书馆等","0","0","现代版权中译本，仅登记未下载"

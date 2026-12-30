@@ -1,0 +1,7 @@
+﻿id,书目条目,获取状态,文本文件,来源,汉字数,英文词数,备注
+"01","神学大全 第一部（Prima Pars）","已获取","text/01_神学大全_第一部（Prima_Pars）.md","Project Gutenberg","0","490490","第一部 119 问"
+"02","神学大全 第一集之二（Prima Secundae）","已获取","text/02_神学大全_第一集之二（Prima_Secundae）.md","Project Gutenberg","0","490173","I-II 部 114 问"
+"03","神学大全 第二集之二（Secunda Secundae）","已获取","text/03_神学大全_第二集之二（Secunda_Secundae）.md","Project Gutenberg","0","706979","II-II 部 189 问"
+"04","神学大全 第三部（Tertia Pars）","已获取","text/04_神学大全_第三部（Tertia_Pars）.md","Project Gutenberg","0","466851","第三部 90 问（未含补编）"
+"05","神学大全 补编（Supplement to the Third Part）","已获取","text/05_神学大全_补编（Supplement_to_the_Third_Part）.md","维基文库（英文）","0","372653","补编 99 问及附录，补齐第三部；据维基文库逐页抓取"
+"06","神学大全（Thomas Gilby 等现代英译本 / 中文译本）","未下载（现代版权译本，版权保护）","","Cambridge University Press 等","0","0","现代版权译本（Gilby 等），仅登记未下载"

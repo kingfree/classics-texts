@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "61. [英] 马尔萨斯 人口原理",
+ "dir": "08_汉译名著/经济/061_人口原理",
+ "texts": [
+  {
+   "id": "01",
+   "title": "马尔萨斯：人口原理（An Essay on the Principle of Population，英文原著）",
+   "status": "已获取",
+   "file": "text/01_马尔萨斯：人口原理（An_Essay_on_the_Principle_of_Population，英文原著）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/4239",
+   "note": "英文原著",
+   "cjk": 0,
+   "words": 54149
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "61. [英] 马尔萨斯 人口原理",
+  "dir": "08_汉译名著/经济/061_人口原理",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 4239,
+    "fm": {
+     "title": "马尔萨斯：人口原理（An Essay on the Principle of Population，英文原著）",
+     "author": "马尔萨斯",
+     "edition": "英文原著（Project Gutenberg 校本）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（作者 1834 年卒；1798 年初版，美国出版满 95 年）",
+     "note": "英文原著"
+    }
+   }
+  ]
+ }
+}

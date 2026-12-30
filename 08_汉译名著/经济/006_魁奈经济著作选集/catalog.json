@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "6. [法] 魁奈 魁奈经济著作选集",
+ "dir": "08_汉译名著/经济/006_魁奈经济著作选集",
+ "texts": [
+  {
+   "id": "01",
+   "title": "魁奈：经济与哲学著作集（Oeuvres économiques et philosophiques de F. Quesnay，法文原文）",
+   "status": "已获取",
+   "file": "text/01_魁奈：经济与哲学著作集（Oeuvres_économiques_et_philosophiques_de_F._Quesnay，法文原文）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/oeuvresconomiq00ques/oeuvresconomiq00ques_djvu.txt",
+   "note": "《魁奈经济著作选集》所据法文著作集",
+   "cjk": 0,
+   "words": 215000
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "6. [法] 魁奈 魁奈经济著作选集",
+  "dir": "08_汉译名著/经济/006_魁奈经济著作选集",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/oeuvresconomiq00ques/oeuvresconomiq00ques_djvu.txt",
+    "fmt": "txt",
+    "name": "oeuvresconomiq00ques",
+    "fm": {
+     "title": "魁奈：经济与哲学著作集（Oeuvres économiques et philosophiques de F. Quesnay，法文原文）",
+     "author": "弗朗索瓦·魁奈",
+     "edition": "Oncken 编，1888 年法文版（archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（作者 1774 年卒，逝世逾 70 年；1888 年编校本，美国出版满 95 年；编者 1905 年卒，亦满 70 年）",
+     "note": "《魁奈经济著作选集》所据法文著作集"
+    },
+    "path": "（本地源件，未随库发布）"
+   }
+  ]
+ }
+}

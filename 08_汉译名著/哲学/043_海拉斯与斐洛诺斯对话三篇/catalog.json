@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "43. [英] 贝克莱 海拉斯与斐洛诺斯对话三篇",
+ "dir": "08_汉译名著/哲学/043_海拉斯与斐洛诺斯对话三篇",
+ "texts": [
+  {
+   "id": "01",
+   "title": "贝克莱：海拉斯与斐洛诺斯对话三篇（Three Dialogues Between Hylas and Philonous，英译）",
+   "status": "已获取",
+   "file": "text/01_贝克莱：海拉斯与斐洛诺斯对话三篇（Three_Dialogues_Between_Hylas_and_Philonous，英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/4724",
+   "note": "英文原著",
+   "cjk": 0,
+   "words": 36503
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "43. [英] 贝克莱 海拉斯与斐洛诺斯对话三篇",
+  "dir": "08_汉译名著/哲学/043_海拉斯与斐洛诺斯对话三篇",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 4724,
+    "fm": {
+     "title": "贝克莱：海拉斯与斐洛诺斯对话三篇（Three Dialogues Between Hylas and Philonous，英译）",
+     "author": "贝克莱",
+     "edition": "Project Gutenberg #4724",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #4724；作者 1753 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 30 年代及以前出版），美国出版满 95 年）",
+     "note": "英文原著"
+    }
+   }
+  ]
+ }
+}

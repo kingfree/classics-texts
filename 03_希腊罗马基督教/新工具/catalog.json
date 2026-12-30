@@ -1,0 +1,86 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "新工具",
+ "dir": "03_希腊罗马基督教/新工具",
+ "texts": [
+  {
+   "id": "01",
+   "title": "新工具（Novum Organum，Joseph Devey 编英译）",
+   "status": "已获取",
+   "file": "text/01_新工具（Novum_Organum，Joseph_Devey_编英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/45988",
+   "note": "英文全译，含编者导论与注",
+   "cjk": 0,
+   "words": 91333
+  },
+  {
+   "id": "02",
+   "title": "新工具（Novum Organum，拉丁文原文，维基文库校录本）",
+   "status": "已获取",
+   "file": "text/02_新工具（Novum_Organum，拉丁文原文，维基文库校录本）.md",
+   "source": "维基文库（拉丁文）",
+   "url": "https://la.wikisource.org/wiki/Novum%20Organum",
+   "note": "拉丁文原文全本",
+   "cjk": 0,
+   "words": 66800
+  },
+  {
+   "id": "03",
+   "title": "新工具现代中译本（许宝骙译，商务印书馆；等）",
+   "status": "未下载（现代中译本，版权保护）",
+   "file": "",
+   "source": "商务印书馆等",
+   "note": "现代版权中译本，仅登记未下载",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "新工具",
+  "dir": "03_希腊罗马基督教/新工具",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 45988,
+    "fm": {
+     "title": "新工具（Novum Organum，Joseph Devey 编英译）",
+     "author": "培根",
+     "edition": "Project Gutenberg #45988（据 Devey 编本，19 世纪）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #45988，Joseph Devey 编，1823–1897）",
+     "note": "英文全译，含编者导论与注"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "wikisource-batch",
+    "site": "la.wikisource.org",
+    "title": "Novum Organum",
+    "index": "Novum Organum",
+    "prefix": "Novum Organum/",
+    "rateMs": 2000,
+    "fm": {
+     "title": "新工具（Novum Organum，拉丁文原文，维基文库校录本）",
+     "author": "培根",
+     "edition": "维基文库（拉丁文）：题献、序言、Instauratio Magna 各篇及卷一、卷二",
+     "source": "维基文库（拉丁文）",
+     "license": "公有领域（1620 年原著；维基文库校录本）",
+     "note": "拉丁文原文全本"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "manual",
+    "status": "未下载（现代中译本，版权保护）",
+    "fm": {
+     "title": "新工具现代中译本（许宝骙译，商务印书馆；等）",
+     "source": "商务印书馆等"
+    },
+    "note": "现代版权中译本，仅登记未下载"
+   }
+  ]
+ }
+}

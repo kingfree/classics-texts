@@ -1,0 +1,110 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "尤利西斯",
+ "dir": "03_希腊罗马基督教/尤利西斯",
+ "texts": [
+  {
+   "id": 4300,
+   "title": "尤利西斯（Ulysses，据 1922 年巴黎版文字）",
+   "status": "已获取",
+   "file": "text/4300_尤利西斯（Ulysses，据_1922_年巴黎版文字）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/4300",
+   "note": "18 章全本",
+   "cjk": 0,
+   "words": 268652
+  },
+  {
+   "id": "02",
+   "title": "尤利西斯（Ulysses，1922 年巴黎版：Egoist Press / John Rodker 印本）",
+   "status": "已获取",
+   "file": "text/02_尤利西斯（Ulysses，1922_年巴黎版：Egoist_Press___John_Rodker_印本）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/ulysses00joyc_1/ulysses00joyc_1_djvu.txt",
+   "note": "1922 年《尤利西斯》初版系统之 Egoist Press 印本；OCR 纯文本",
+   "cjk": 0,
+   "words": 269168
+  },
+  {
+   "id": "03",
+   "title": "尤利西斯（Ulysses，1922 年巴黎版：Shakespeare and Company 印本）",
+   "status": "已获取",
+   "file": "text/03_尤利西斯（Ulysses，1922_年巴黎版：Shakespeare_and_Company_印本）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/ulyssesshake1922_1large/ulyssesshake1922_1large_djvu.txt",
+   "note": "1922 年 Shakespeare and Company 初版印本；OCR 纯文本",
+   "cjk": 0,
+   "words": 268269
+  },
+  {
+   "id": "04",
+   "title": "尤利西斯现代校本与中译本（Gabler 1986 校勘版、萧乾/文洁若中译等）",
+   "status": "未下载（现代版权译本，版权保护）",
+   "file": "",
+   "source": "Garland / 译林出版社等",
+   "note": "现代版权校本/译本，仅登记未下载",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "尤利西斯",
+  "dir": "03_希腊罗马基督教/尤利西斯",
+  "texts": [
+   {
+    "id": 4300,
+    "kind": "gutenberg",
+    "ebook": 4300,
+    "fm": {
+     "title": "尤利西斯（Ulysses，据 1922 年巴黎版文字）",
+     "author": "乔伊斯",
+     "edition": "Project Gutenberg #4300（据 1922 年巴黎版，pre-1923 print editions）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #4300，James Joyce，1922 年巴黎版文字）",
+     "note": "18 章全本"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "url",
+    "url": "https://archive.org/download/ulysses00joyc_1/ulysses00joyc_1_djvu.txt",
+    "fmt": "txt",
+    "name": "joyce_ulysses_1922_egoist",
+    "fm": {
+     "title": "尤利西斯（Ulysses，1922 年巴黎版：Egoist Press / John Rodker 印本）",
+     "author": "乔伊斯",
+     "edition": "John Rodker for the Egoist Press, Paris 1922",
+     "source": "archive.org",
+     "license": "公有领域（archive.org 扫描本，1922 年巴黎版）",
+     "note": "1922 年《尤利西斯》初版系统之 Egoist Press 印本；OCR 纯文本"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "url",
+    "url": "https://archive.org/download/ulyssesshake1922_1large/ulyssesshake1922_1large_djvu.txt",
+    "fmt": "txt",
+    "name": "joyce_ulysses_1922_shakespeare",
+    "fm": {
+     "title": "尤利西斯（Ulysses，1922 年巴黎版：Shakespeare and Company 印本）",
+     "author": "乔伊斯",
+     "edition": "Shakespeare and Company, Paris 1922",
+     "source": "archive.org",
+     "license": "公有领域（archive.org 扫描本，1922 年巴黎版）",
+     "note": "1922 年 Shakespeare and Company 初版印本；OCR 纯文本"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "manual",
+    "status": "未下载（现代版权译本，版权保护）",
+    "fm": {
+     "title": "尤利西斯现代校本与中译本（Gabler 1986 校勘版、萧乾/文洁若中译等）",
+     "source": "Garland / 译林出版社等"
+    },
+    "note": "现代版权校本/译本，仅登记未下载"
+   }
+  ]
+ }
+}

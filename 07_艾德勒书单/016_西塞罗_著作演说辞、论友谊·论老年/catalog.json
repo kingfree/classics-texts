@@ -1,0 +1,110 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "16. 西塞罗 著作（演说辞、《论友谊》《论老年》）",
+ "dir": "07_艾德勒书单/016_西塞罗_著作演说辞、论友谊·论老年",
+ "texts": [
+  {
+   "id": "01",
+   "title": "西塞罗：论友谊与论老年（Treatises on Friendship and Old Age）",
+   "status": "已获取",
+   "file": "text/01_西塞罗：论友谊与论老年（Treatises_on_Friendship_and_Old_Age）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/2808",
+   "note": "含《论友谊》《论老年》英译",
+   "cjk": 0,
+   "words": 29736
+  },
+  {
+   "id": "02",
+   "title": "西塞罗：图斯库卢姆辩论（Cicero's Tusculan Disputations）",
+   "status": "已获取",
+   "file": "text/02_西塞罗：图斯库卢姆辩论（Cicero's_Tusculan_Disputations）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/14988",
+   "note": "哲学对话五种",
+   "cjk": 0,
+   "words": 180951
+  },
+  {
+   "id": "03",
+   "title": "西塞罗：学园派问题·论至善与至恶·图斯库卢姆辩论（The Academic Questions, Treatise De Finibus, and Tusculan Disputations）",
+   "status": "已获取",
+   "file": "text/03_西塞罗：学园派问题·论至善与至恶·图斯库卢姆辩论（The_Academic_Questions,_Treatise_De_Finibus,_and_Tusculan_Disputations）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/29247",
+   "note": "哲学著作合刊",
+   "cjk": 0,
+   "words": 214504
+  },
+  {
+   "id": "04",
+   "title": "西塞罗：演说辞 卷四（The Orations of Marcus Tullius Cicero, Volume 4）",
+   "status": "已获取",
+   "file": "text/04_西塞罗：演说辞_卷四（The_Orations_of_Marcus_Tullius_Cicero,_Volume_4）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/11080",
+   "note": "演说辞",
+   "cjk": 0,
+   "words": 224910
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "16. 西塞罗 著作（演说辞、《论友谊》《论老年》）",
+  "dir": "07_艾德勒书单/016_西塞罗_著作演说辞、论友谊·论老年",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 2808,
+    "fm": {
+     "title": "西塞罗：论友谊与论老年（Treatises on Friendship and Old Age）",
+     "author": "西塞罗",
+     "edition": "Project Gutenberg #2808",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #2808；古代作品，作者逝世逾两千年，各法域均属公有领域）",
+     "note": "含《论友谊》《论老年》英译"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 14988,
+    "fm": {
+     "title": "西塞罗：图斯库卢姆辩论（Cicero's Tusculan Disputations）",
+     "author": "西塞罗",
+     "edition": "Project Gutenberg #14988",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #14988；古代作品，作者逝世逾两千年，各法域均属公有领域）",
+     "note": "哲学对话五种"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "gutenberg",
+    "ebook": 29247,
+    "fm": {
+     "title": "西塞罗：学园派问题·论至善与至恶·图斯库卢姆辩论（The Academic Questions, Treatise De Finibus, and Tusculan Disputations）",
+     "author": "西塞罗",
+     "edition": "Project Gutenberg #29247",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #29247；古代作品，作者逝世逾两千年，各法域均属公有领域）",
+     "note": "哲学著作合刊"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "gutenberg",
+    "ebook": 11080,
+    "fm": {
+     "title": "西塞罗：演说辞 卷四（The Orations of Marcus Tullius Cicero, Volume 4）",
+     "author": "西塞罗",
+     "edition": "Project Gutenberg #11080",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #11080；古代作品，作者逝世逾两千年，各法域均属公有领域）",
+     "note": "演说辞"
+    }
+   }
+  ]
+ }
+}

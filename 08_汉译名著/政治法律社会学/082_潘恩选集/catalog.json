@@ -1,0 +1,62 @@
+{
+ "stream": "08_汉译名著",
+ "book": "082_潘恩选集",
+ "dir": "08_汉译名著/政治法律社会学/082_潘恩选集",
+ "texts": [
+  {
+   "id": "01",
+   "title": "潘恩：常识・人的权利（英文原文） · 常识",
+   "status": "已获取",
+   "file": "text/01_潘恩：常识・人的权利（英文原文）_·_常识.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/147",
+   "note": "",
+   "cjk": 0,
+   "words": 21933
+  },
+  {
+   "id": "02",
+   "title": "潘恩：常识・人的权利（英文原文） · 人的权利",
+   "status": "已获取",
+   "file": "text/02_潘恩：常识・人的权利（英文原文）_·_人的权利.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/3742",
+   "note": "",
+   "cjk": 0,
+   "words": 92770
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "082_潘恩选集",
+  "dir": "08_汉译名著/政治法律社会学/082_潘恩选集",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 147,
+    "fm": {
+     "title": "潘恩：常识・人的权利（英文原文） · 常识",
+     "author": "[美] 托马斯·潘恩",
+     "edition": "1776 / 1791-92 年英文原刊本",
+     "source": "Project Gutenberg",
+     "license": "公有领域：作者逝世逾 70 年（英/欧/日），出版满 95 年（美国），逝世逾 50 年（中国口径）；Project Gutenberg 公有领域电子书",
+     "note": ""
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 3742,
+    "fm": {
+     "title": "潘恩：常识・人的权利（英文原文） · 人的权利",
+     "author": "[美] 托马斯·潘恩",
+     "edition": "1776 / 1791-92 年英文原刊本",
+     "source": "Project Gutenberg",
+     "license": "公有领域：作者逝世逾 70 年（英/欧/日），出版满 95 年（美国），逝世逾 50 年（中国口径）；Project Gutenberg 公有领域电子书",
+     "note": ""
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "stream": "04_伊斯兰",
+ "book": "圣训集",
+ "dir": "04_伊斯兰/圣训集",
+ "texts": [
+  {
+   "id": "01",
+   "title": "A Manual of Hadith",
+   "status": "已获取",
+   "file": "text/01_A_Manual_of_Hadith.md",
+   "source": "Internet Archive: in.ernet.dli.2015.458515",
+   "url": "https://archive.org/download/in.ernet.dli.2015.458515/2015.458515.A-Manual-Of-Hadith_djvu.txt",
+   "note": "圣训选译手册，非《布哈里》《穆斯林》两部确凿集全文",
+   "cjk": 0,
+   "words": 94186
+  },
+  {
+   "id": "02",
+   "title": "《布哈里圣训实录》汉译本",
+   "status": "未下载（现代译本，版权保护）",
+   "file": "",
+   "source": "宗教文化出版社等",
+   "note": "通行汉译本受版权保护；archive.org 仅有现代版权英译扫描本",
+   "cjk": 0,
+   "words": 0
+  },
+  {
+   "id": "03",
+   "title": "《穆斯林圣训实录》汉译本",
+   "status": "未下载（现代译本，版权保护）",
+   "file": "",
+   "source": "宗教文化出版社等",
+   "note": "同上",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "04_伊斯兰",
+  "book": "圣训集",
+  "dir": "04_伊斯兰/圣训集",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "url",
+    "url": "https://archive.org/download/in.ernet.dli.2015.458515/2015.458515.A-Manual-Of-Hadith_djvu.txt",
+    "fmt": "txt",
+    "name": "manual_of_hadith",
+    "fm": {
+     "title": "A Manual of Hadith",
+     "author": "Maulana Muhammad Ali",
+     "edition": "1921 年英译选本（archive.org 扫描 OCR 文本）",
+     "source": "Internet Archive: in.ernet.dli.2015.458515",
+     "license": "公有领域",
+     "note": "圣训选译手册，非《布哈里》《穆斯林》两部确凿集全文"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "manual",
+    "status": "未下载（现代译本，版权保护）",
+    "fm": {
+     "title": "《布哈里圣训实录》汉译本",
+     "source": "宗教文化出版社等"
+    },
+    "note": "通行汉译本受版权保护；archive.org 仅有现代版权英译扫描本"
+   },
+   {
+    "id": "03",
+    "kind": "manual",
+    "status": "未下载（现代译本，版权保护）",
+    "fm": {
+     "title": "《穆斯林圣训实录》汉译本",
+     "source": "宗教文化出版社等"
+    },
+    "note": "同上"
+   }
+  ]
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "10. [德] 李斯特 政治经济学的国民体系",
+ "dir": "08_汉译名著/经济/010_政治经济学的国民体系",
+ "texts": [
+  {
+   "id": "01",
+   "title": "李斯特：政治经济学的国民体系（National System of Political Economy，英译）",
+   "status": "已获取",
+   "file": "text/01_李斯特：政治经济学的国民体系（National_System_of_Political_Economy，英译）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/nationalsystemof00listrich_202411/nationalsystemof00listrich_djvu.txt",
+   "note": "原文为德文；此据 19 世纪英译",
+   "cjk": 0,
+   "words": 201438
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "10. [德] 李斯特 政治经济学的国民体系",
+  "dir": "08_汉译名著/经济/010_政治经济学的国民体系",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/nationalsystemof00listrich_202411/nationalsystemof00listrich_djvu.txt",
+    "fmt": "txt",
+    "name": "nationalsystemof00listrich_202411",
+    "fm": {
+     "title": "李斯特：政治经济学的国民体系（National System of Political Economy，英译）",
+     "author": "李斯特",
+     "edition": "英译（1885 年 Lloyd 译本，archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（作者 1846 年卒；英译 1885 年出版，美国出版满 95 年）",
+     "note": "原文为德文；此据 19 世纪英译"
+    },
+    "path": "（本地源件，未随库发布）"
+   }
+  ]
+ }
+}

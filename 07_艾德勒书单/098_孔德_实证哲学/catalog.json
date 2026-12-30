@@ -1,0 +1,158 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "98. 孔德 《实证哲学》",
+ "dir": "07_艾德勒书单/098_孔德_实证哲学",
+ "texts": [
+  {
+   "id": "01",
+   "title": "孔德：实证哲学教程 1/6（Cours de philosophie positive）",
+   "status": "已获取",
+   "file": "text/01_孔德：实证哲学教程_1_6（Cours_de_philosophie_positive）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/31881",
+   "note": "法文原文",
+   "cjk": 0,
+   "words": 165222
+  },
+  {
+   "id": "02",
+   "title": "孔德：实证哲学教程 2/6（Cours de philosophie positive）",
+   "status": "已获取",
+   "file": "text/02_孔德：实证哲学教程_2_6（Cours_de_philosophie_positive）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/31882",
+   "note": "法文原文",
+   "cjk": 0,
+   "words": 151545
+  },
+  {
+   "id": "03",
+   "title": "孔德：实证哲学教程 3/6（Cours de philosophie positive）",
+   "status": "已获取",
+   "file": "text/03_孔德：实证哲学教程_3_6（Cours_de_philosophie_positive）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/31883",
+   "note": "法文原文",
+   "cjk": 0,
+   "words": 178389
+  },
+  {
+   "id": "04",
+   "title": "孔德：实证哲学教程 4/6（Cours de philosophie positive）",
+   "status": "已获取",
+   "file": "text/04_孔德：实证哲学教程_4_6（Cours_de_philosophie_positive）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/31947",
+   "note": "法文原文",
+   "cjk": 0,
+   "words": 155750
+  },
+  {
+   "id": "05",
+   "title": "孔德：实证哲学教程 5/6（Cours de philosophie positive）",
+   "status": "已获取",
+   "file": "text/05_孔德：实证哲学教程_5_6（Cours_de_philosophie_positive）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/52880",
+   "note": "法文原文",
+   "cjk": 0,
+   "words": 164284
+  },
+  {
+   "id": "06",
+   "title": "孔德：实证哲学教程 6/6（Cours de philosophie positive）",
+   "status": "已获取",
+   "file": "text/06_孔德：实证哲学教程_6_6（Cours_de_philosophie_positive）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/50786",
+   "note": "法文原文",
+   "cjk": 0,
+   "words": 231947
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "98. 孔德 《实证哲学》",
+  "dir": "07_艾德勒书单/098_孔德_实证哲学",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 31881,
+    "fm": {
+     "title": "孔德：实证哲学教程 1/6（Cours de philosophie positive）",
+     "author": "孔德",
+     "edition": "Project Gutenberg #31881",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #31881；作者 1857 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "法文原文"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 31882,
+    "fm": {
+     "title": "孔德：实证哲学教程 2/6（Cours de philosophie positive）",
+     "author": "孔德",
+     "edition": "Project Gutenberg #31882",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #31882；作者 1857 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "法文原文"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "gutenberg",
+    "ebook": 31883,
+    "fm": {
+     "title": "孔德：实证哲学教程 3/6（Cours de philosophie positive）",
+     "author": "孔德",
+     "edition": "Project Gutenberg #31883",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #31883；作者 1857 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "法文原文"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "gutenberg",
+    "ebook": 31947,
+    "fm": {
+     "title": "孔德：实证哲学教程 4/6（Cours de philosophie positive）",
+     "author": "孔德",
+     "edition": "Project Gutenberg #31947",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #31947；作者 1857 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "法文原文"
+    }
+   },
+   {
+    "id": "05",
+    "kind": "gutenberg",
+    "ebook": 52880,
+    "fm": {
+     "title": "孔德：实证哲学教程 5/6（Cours de philosophie positive）",
+     "author": "孔德",
+     "edition": "Project Gutenberg #52880",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #52880；作者 1857 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "法文原文"
+    }
+   },
+   {
+    "id": "06",
+    "kind": "gutenberg",
+    "ebook": 50786,
+    "fm": {
+     "title": "孔德：实证哲学教程 6/6（Cours de philosophie positive）",
+     "author": "孔德",
+     "edition": "Project Gutenberg #50786",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #50786；作者 1857 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "法文原文"
+    }
+   }
+  ]
+ }
+}

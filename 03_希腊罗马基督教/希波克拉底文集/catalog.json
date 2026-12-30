@@ -1,0 +1,206 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "希波克拉底文集",
+ "dir": "03_希腊罗马基督教/希波克拉底文集",
+ "texts": [
+  {
+   "id": "01",
+   "title": "希波克拉底文集（希腊文原文，Perseus 校本）",
+   "status": "已获取",
+   "file": "text/01_希波克拉底文集（希腊文原文，Perseus_校本）.md",
+   "source": "Perseus Digital Library",
+   "url": "",
+   "note": "《古代医学》《论空气水土》《预后》《急性病摄生》《箴言》《誓言》《神圣病》等 19 篇希腊文原文；TEI XML 转纯文本",
+   "cjk": 0,
+   "words": 48
+  },
+  {
+   "id": "02",
+   "title": "希波克拉底全集 卷一（Francis Adams 英译，1849）",
+   "status": "已获取",
+   "file": "text/02_希波克拉底全集_卷一（Francis_Adams_英译，1849）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/72583",
+   "note": "英译全集卷一",
+   "cjk": 0,
+   "words": 189859
+  },
+  {
+   "id": "03",
+   "title": "希波克拉底全集 卷二（Francis Adams 英译，1886）",
+   "status": "已获取",
+   "file": "text/03_希波克拉底全集_卷二（Francis_Adams_英译，1886）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/genuineworkship00hippgoog/genuineworkship00hippgoog_djvu.txt",
+   "note": "英译全集卷二 OCR 纯文本，与 Gutenberg 卷一合成全本",
+   "cjk": 0,
+   "words": 199506
+  },
+  {
+   "id": "04",
+   "title": "希波克拉底文集 卷一（Loeb Classical Library，W. H. S. Jones 希腊文—英译对照，1923）",
+   "status": "已获取",
+   "file": "text/04_希波克拉底文集_卷一（Loeb_Classical_Library，W._H._S._Jones_希腊文—英译对照，1923）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/hippocrates01hippuoft/hippocrates01hippuoft_djvu.txt",
+   "note": "《古代医学》《论空气水土》《流行病方》《誓言》等；希腊文与英译对照 OCR",
+   "cjk": 0,
+   "words": 70014
+  },
+  {
+   "id": "05",
+   "title": "希波克拉底文集 卷二（Loeb Classical Library，W. H. S. Jones 希腊文—英译对照，1923）",
+   "status": "已获取",
+   "file": "text/05_希波克拉底文集_卷二（Loeb_Classical_Library，W._H._S._Jones_希腊文—英译对照，1923）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/hippocrates02hippuoft/hippocrates02hippuoft_djvu.txt",
+   "note": "《预后》《论摄生》等；希腊文与英译对照 OCR",
+   "cjk": 0,
+   "words": 67744
+  },
+  {
+   "id": "06",
+   "title": "希波克拉底文集 卷三（Loeb Classical Library，E. T. Withington 希腊文—英译对照，1927）",
+   "status": "已获取",
+   "file": "text/06_希波克拉底文集_卷三（Loeb_Classical_Library，E._T._Withington_希腊文—英译对照，1927）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/hippocrates03hippuoft/hippocrates03hippuoft_djvu.txt",
+   "note": "《论神圣病》《论手术》《论骨折》等；希腊文与英译对照 OCR",
+   "cjk": 0,
+   "words": 128386
+  },
+  {
+   "id": "07",
+   "title": "希波克拉底文集 卷四（Loeb，W. H. S. Jones，1931）及卷五至卷七（Paul Potter 1988、Wesley D. Smith 1994）",
+   "status": "未下载（Loeb 卷四及 Potter/Smith 各卷仍在版权期）",
+   "file": "",
+   "source": "Loeb Classical Library / Harvard University Press",
+   "note": "Loeb IV（1931）在美国 2027 年才满 95 年、英国/欧盟至 2033 年；Vol. V–VII（Potter 1988、Smith 1994）为现代版权译本，未下载",
+   "cjk": 0,
+   "words": 0
+  },
+  {
+   "id": "08",
+   "title": "希波克拉底文集现代中译本（人民卫生出版社等）",
+   "status": "未下载（现代中译本，版权保护）",
+   "file": "",
+   "source": "人民卫生出版社等",
+   "note": "现代版权中译本，仅登记未下载",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "希波克拉底文集",
+  "dir": "03_希腊罗马基督教/希波克拉底文集",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "path": "03_希腊罗马基督教/希波克拉底文集/sources/perseus_hippocrates_grc.txt",
+    "fm": {
+     "title": "希波克拉底文集（希腊文原文，Perseus 校本）",
+     "author": "希波克拉底",
+     "edition": "Perseus Digital Library（canonical-greekLit: tlg0627，19 篇）",
+     "source": "Perseus Digital Library",
+     "license": "CC BY-SA 3.0（Perseus Digital Library，古希腊文校本）",
+     "note": "《古代医学》《论空气水土》《预后》《急性病摄生》《箴言》《誓言》《神圣病》等 19 篇希腊文原文；TEI XML 转纯文本"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 72583,
+    "fm": {
+     "title": "希波克拉底全集 卷一（Francis Adams 英译，1849）",
+     "author": "希波克拉底",
+     "edition": "Project Gutenberg #72583（据 1886 年 New York: William Wood 版）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #72583，Francis Adams 译，1849；Adams 1861 年去世）",
+     "note": "英译全集卷一"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "url",
+    "url": "https://archive.org/download/genuineworkship00hippgoog/genuineworkship00hippgoog_djvu.txt",
+    "fmt": "txt",
+    "name": "hippocrates_adams_vol2",
+    "fm": {
+     "title": "希波克拉底全集 卷二（Francis Adams 英译，1886）",
+     "author": "希波克拉底",
+     "edition": "archive.org 扫描本（1886 年 New York: William Wood 版）",
+     "source": "archive.org",
+     "license": "公有领域（archive.org 扫描本，1886 年版；Francis Adams 译，1861 年去世）",
+     "note": "英译全集卷二 OCR 纯文本，与 Gutenberg 卷一合成全本"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "url",
+    "url": "https://archive.org/download/hippocrates01hippuoft/hippocrates01hippuoft_djvu.txt",
+    "fmt": "txt",
+    "name": "hippocrates_loeb_vol1",
+    "fm": {
+     "title": "希波克拉底文集 卷一（Loeb Classical Library，W. H. S. Jones 希腊文—英译对照，1923）",
+     "author": "希波克拉底",
+     "edition": "Loeb Classical Library Vol. I（London: Heinemann / New York: Putnam, 1923）",
+     "source": "archive.org",
+     "license": "公有领域（美国：1923 年出版已满 95 年；中国：译者 Jones 1963 年去世已满 50 年；英国/欧盟：译者 1963 年去世，版权至 2033 年）",
+     "note": "《古代医学》《论空气水土》《流行病方》《誓言》等；希腊文与英译对照 OCR"
+    }
+   },
+   {
+    "id": "05",
+    "kind": "url",
+    "url": "https://archive.org/download/hippocrates02hippuoft/hippocrates02hippuoft_djvu.txt",
+    "fmt": "txt",
+    "name": "hippocrates_loeb_vol2",
+    "fm": {
+     "title": "希波克拉底文集 卷二（Loeb Classical Library，W. H. S. Jones 希腊文—英译对照，1923）",
+     "author": "希波克拉底",
+     "edition": "Loeb Classical Library Vol. II（1923）",
+     "source": "archive.org",
+     "license": "公有领域（美国：1923 年出版已满 95 年；中国：译者 Jones 1963 年去世已满 50 年；英国/欧盟：版权至 2033 年）",
+     "note": "《预后》《论摄生》等；希腊文与英译对照 OCR"
+    }
+   },
+   {
+    "id": "06",
+    "kind": "url",
+    "url": "https://archive.org/download/hippocrates03hippuoft/hippocrates03hippuoft_djvu.txt",
+    "fmt": "txt",
+    "name": "hippocrates_loeb_vol3",
+    "fm": {
+     "title": "希波克拉底文集 卷三（Loeb Classical Library，E. T. Withington 希腊文—英译对照，1927）",
+     "author": "希波克拉底",
+     "edition": "Loeb Classical Library Vol. III（1927）",
+     "source": "archive.org",
+     "license": "公有领域（美国：1927 年出版已满 95 年；英国/欧盟：译者 Withington 1939 年去世满 70 年；中国：满 50 年）",
+     "note": "《论神圣病》《论手术》《论骨折》等；希腊文与英译对照 OCR"
+    }
+   },
+   {
+    "id": "07",
+    "kind": "manual",
+    "status": "未下载（Loeb 卷四及 Potter/Smith 各卷仍在版权期）",
+    "fm": {
+     "title": "希波克拉底文集 卷四（Loeb，W. H. S. Jones，1931）及卷五至卷七（Paul Potter 1988、Wesley D. Smith 1994）",
+     "source": "Loeb Classical Library / Harvard University Press"
+    },
+    "note": "Loeb IV（1931）在美国 2027 年才满 95 年、英国/欧盟至 2033 年；Vol. V–VII（Potter 1988、Smith 1994）为现代版权译本，未下载"
+   },
+   {
+    "id": "08",
+    "kind": "manual",
+    "status": "未下载（现代中译本，版权保护）",
+    "fm": {
+     "title": "希波克拉底文集现代中译本（人民卫生出版社等）",
+     "source": "人民卫生出版社等"
+    },
+    "note": "现代版权中译本，仅登记未下载"
+   }
+  ]
+ }
+}

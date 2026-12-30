@@ -1,0 +1,3 @@
+﻿id,书目条目,获取状态,文本文件,来源,汉字数,英文词数,备注
+"01","联邦党人文集（The Federalist Papers）","已获取","text/01_联邦党人文集（The_Federalist_Papers）.md","Project Gutenberg","0","191975","英文"
+"02","杰伊、麦迪逊、汉密尔顿 《联邦党人文集》（附邦联条例、美国宪法、独立宣言）（未获取部分）","未获取（附《邦联条例》《美国宪法》《独立宣言》未单独抓取）","","Project Gutenberg","0","0","Gutenberg（Declaration of Independence United States Constitution 检索无对应单行本）；已抓《联邦党人文集》"

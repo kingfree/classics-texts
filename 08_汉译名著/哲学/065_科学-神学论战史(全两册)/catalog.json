@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "65. [美] 安德鲁·迪克森·怀特 科学 - 神学论战史 ( 全两册 )",
+ "dir": "08_汉译名著/哲学/065_科学-神学论战史(全两册)",
+ "texts": [
+  {
+   "id": "01",
+   "title": "怀特：科学-神学论战史（History of the Warfare of Science with Theology in Christendom，英译）",
+   "status": "已获取",
+   "file": "text/01_怀特：科学-神学论战史（History_of_the_Warfare_of_Science_with_Theology_in_Christendom，英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/505",
+   "note": "英文原著（两卷合刊）",
+   "cjk": 0,
+   "words": 320905
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "65. [美] 安德鲁·迪克森·怀特 科学 - 神学论战史 ( 全两册 )",
+  "dir": "08_汉译名著/哲学/065_科学-神学论战史(全两册)",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 505,
+    "fm": {
+     "title": "怀特：科学-神学论战史（History of the Warfare of Science with Theology in Christendom，英译）",
+     "author": "安德鲁·迪克森·怀特",
+     "edition": "Project Gutenberg #505",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #505；作者 1918 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 30 年代及以前出版），美国出版满 95 年）",
+     "note": "英文原著（两卷合刊）"
+    }
+   }
+  ]
+ }
+}

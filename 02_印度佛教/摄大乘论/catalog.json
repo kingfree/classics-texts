@@ -1,0 +1,202 @@
+{
+ "stream": "02_印度佛教",
+ "book": "摄大乘论",
+ "dir": "02_印度佛教/摄大乘论",
+ "texts": [
+  {
+   "id": "01",
+   "title": "攝大乘論本（無著造·玄奘譯）",
+   "status": "已获取",
+   "file": "text/01_攝大乘論本（無著造·玄奘譯）.md",
+   "source": "CBETA（大正藏 T31n1594）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T31/T31n1594.xml",
+   "note": "T31n1594，3卷，约26167字；底本，3卷",
+   "cjk": 26029,
+   "words": 47
+  },
+  {
+   "id": "02",
+   "title": "攝大乘論（佛陀扇多譯）",
+   "status": "已获取",
+   "file": "text/02_攝大乘論（佛陀扇多譯）.md",
+   "source": "CBETA（大正藏 T31n1592）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T31/T31n1592.xml",
+   "note": "T31n1592，2卷，约22632字；异译，2卷",
+   "cjk": 22378,
+   "words": 77
+  },
+  {
+   "id": "03",
+   "title": "攝大乘論（真諦譯）",
+   "status": "已获取",
+   "file": "text/03_攝大乘論（真諦譯）.md",
+   "source": "CBETA（大正藏 T31n1593）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T31/T31n1593.xml",
+   "note": "T31n1593，3卷，约29570字；异译，3卷",
+   "cjk": 29256,
+   "words": 112
+  },
+  {
+   "id": "04",
+   "title": "攝大乘論釋（世親釋·真諦譯）",
+   "status": "已获取",
+   "file": "text/04_攝大乘論釋（世親釋·真諦譯）.md",
+   "source": "CBETA（大正藏 T31n1595）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T31/T31n1595.xml",
+   "note": "T31n1595，15卷，约164743字；世亲释，陈真谛译，15卷",
+   "cjk": 163500,
+   "words": 200
+  },
+  {
+   "id": "05",
+   "title": "攝大乘論釋論（世親造·笈多共行矩等譯）",
+   "status": "已获取",
+   "file": "text/05_攝大乘論釋論（世親造·笈多共行矩等譯）.md",
+   "source": "CBETA（大正藏 T31n1596）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T31/T31n1596.xml",
+   "note": "T31n1596，10卷，约73104字；世亲释，隋笈多共行矩等译，10卷",
+   "cjk": 72501,
+   "words": 62
+  },
+  {
+   "id": "06",
+   "title": "攝大乘論釋（世親釋·玄奘譯）",
+   "status": "已获取",
+   "file": "text/06_攝大乘論釋（世親釋·玄奘譯）.md",
+   "source": "CBETA（大正藏 T31n1597）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T31/T31n1597.xml",
+   "note": "T31n1597，10卷，约79104字；世亲释，唐玄奘译，10卷",
+   "cjk": 78793,
+   "words": 152
+  },
+  {
+   "id": "07",
+   "title": "攝大乘論釋（無性釋·玄奘譯）",
+   "status": "已获取",
+   "file": "text/07_攝大乘論釋（無性釋·玄奘譯）.md",
+   "source": "CBETA（大正藏 T31n1598）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T31/T31n1598.xml",
+   "note": "T31n1598，10卷，约98868字；无性释，唐玄奘译，10卷",
+   "cjk": 98483,
+   "words": 140
+  },
+  {
+   "id": "08",
+   "title": "藏譯《攝大乘論》及世親釋（德格版）",
+   "status": "未下载（仅登记）",
+   "file": "",
+   "source": "TBRC / 德格版",
+   "note": "藏译本未下载",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "02_印度佛教",
+  "book": "摄大乘论",
+  "dir": "02_印度佛教/摄大乘论",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "cbeta",
+    "cbeta": "T31n1594",
+    "fm": {
+     "title": "攝大乘論本（無著造·玄奘譯）",
+     "author": "無著菩薩造　唐 玄奘譯",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T31n1594）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T31n1594，3卷，约26167字；底本，3卷"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "cbeta",
+    "cbeta": "T31n1592",
+    "fm": {
+     "title": "攝大乘論（佛陀扇多譯）",
+     "author": "阿僧伽作　後魏 佛陀扇多譯",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T31n1592）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T31n1592，2卷，约22632字；异译，2卷"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "cbeta",
+    "cbeta": "T31n1593",
+    "fm": {
+     "title": "攝大乘論（真諦譯）",
+     "author": "無著菩薩造　陳 真諦譯",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T31n1593）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T31n1593，3卷，约29570字；异译，3卷"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "cbeta",
+    "cbeta": "T31n1595",
+    "fm": {
+     "title": "攝大乘論釋（世親釋·真諦譯）",
+     "author": "世親菩薩釋　陳 真諦譯",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T31n1595）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T31n1595，15卷，约164743字；世亲释，陈真谛译，15卷"
+    }
+   },
+   {
+    "id": "05",
+    "kind": "cbeta",
+    "cbeta": "T31n1596",
+    "fm": {
+     "title": "攝大乘論釋論（世親造·笈多共行矩等譯）",
+     "author": "世親菩薩造　隋 笈多共行矩等譯",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T31n1596）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T31n1596，10卷，约73104字；世亲释，隋笈多共行矩等译，10卷"
+    }
+   },
+   {
+    "id": "06",
+    "kind": "cbeta",
+    "cbeta": "T31n1597",
+    "fm": {
+     "title": "攝大乘論釋（世親釋·玄奘譯）",
+     "author": "世親菩薩造　唐 玄奘譯",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T31n1597）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T31n1597，10卷，约79104字；世亲释，唐玄奘译，10卷"
+    }
+   },
+   {
+    "id": "07",
+    "kind": "cbeta",
+    "cbeta": "T31n1598",
+    "fm": {
+     "title": "攝大乘論釋（無性釋·玄奘譯）",
+     "author": "無性菩薩造　唐 玄奘譯",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T31n1598）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T31n1598，10卷，约98868字；无性释，唐玄奘译，10卷"
+    }
+   },
+   {
+    "id": "08",
+    "kind": "manual",
+    "status": "未下载（仅登记）",
+    "fm": {
+     "title": "藏譯《攝大乘論》及世親釋（德格版）",
+     "source": "TBRC / 德格版"
+    },
+    "note": "藏译本未下载"
+   }
+  ]
+ }
+}

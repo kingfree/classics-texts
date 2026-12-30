@@ -1,0 +1,4 @@
+﻿id,书目条目,获取状态,文本文件,来源,汉字数,英文词数,备注
+"01","牛顿：自然哲学的数学原理 拉丁文原文（Philosophiae Naturalis Principia Mathematica）","已获取","text/01_牛顿：自然哲学的数学原理_拉丁文原文（Philosophiae_Naturalis_Principia_Mathematica）.md","Project Gutenberg","0","117736","拉丁文原文"
+"02","牛顿：自然哲学的数学原理 英译（Newton's Principia: The mathematical principles of natural philosophy）","已获取","text/02_牛顿：自然哲学的数学原理_英译（Newton's_Principia__The_mathematical_principles_of_natural_philosophy）.md","Project Gutenberg","0","264053","Gutenberg #76404 仅提供 HTML（ebook 页无 txt），经 url 通道转换"
+"03","牛顿：光学（Opticks）","已获取","text/03_牛顿：光学（Opticks）.md","Project Gutenberg","0","98878","英文"

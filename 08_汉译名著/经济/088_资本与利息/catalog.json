@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "88. [奥] 庞巴维克 资本与利息",
+ "dir": "08_汉译名著/经济/088_资本与利息",
+ "texts": [
+  {
+   "id": "01",
+   "title": "庞巴维克：资本与利息（Capital and Interest，Smart 英译）",
+   "status": "已获取",
+   "file": "text/01_庞巴维克：资本与利息（Capital_and_Interest，Smart_英译）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/capitalinterestc00bh/capitalinterestc00bh_djvu.txt",
+   "note": "原文为德文；此据 1890 年英译",
+   "cjk": 0,
+   "words": 178865
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "88. [奥] 庞巴维克 资本与利息",
+  "dir": "08_汉译名著/经济/088_资本与利息",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/capitalinterestc00bh/capitalinterestc00bh_djvu.txt",
+    "fmt": "txt",
+    "name": "capitalinterestc00bh",
+    "fm": {
+     "title": "庞巴维克：资本与利息（Capital and Interest，Smart 英译）",
+     "author": "庞巴维克",
+     "edition": "英译 William Smart（1890 年初版；archive.org 扫描本）",
+     "source": "archive.org",
+     "license": "公有领域（作者 1914 年卒，逝世满 70 年；Smart 英译 1890 年出版，美国出版满 95 年）",
+     "note": "原文为德文；此据 1890 年英译"
+    },
+    "path": "（本地源件，未随库发布）"
+   }
+  ]
+ }
+}

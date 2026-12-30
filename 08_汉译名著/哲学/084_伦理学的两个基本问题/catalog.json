@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "84. [德] 叔本华 伦理学的两个基本问题",
+ "dir": "08_汉译名著/哲学/084_伦理学的两个基本问题",
+ "texts": [
+  {
+   "id": "01",
+   "title": "叔本华：论道德的基础（The Basis of Morality，英译）",
+   "status": "已获取",
+   "file": "text/01_叔本华：论道德的基础（The_Basis_of_Morality，英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/44929",
+   "note": "《伦理学的两个基本问题》之二；之一《论意志的自由》Gutenberg 未检得",
+   "cjk": 0,
+   "words": 74707
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "84. [德] 叔本华 伦理学的两个基本问题",
+  "dir": "08_汉译名著/哲学/084_伦理学的两个基本问题",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 44929,
+    "fm": {
+     "title": "叔本华：论道德的基础（The Basis of Morality，英译）",
+     "author": "叔本华",
+     "edition": "Project Gutenberg #44929",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #44929；作者 1860 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 30 年代及以前出版），美国出版满 95 年）",
+     "note": "《伦理学的两个基本问题》之二；之一《论意志的自由》Gutenberg 未检得"
+    }
+   }
+  ]
+ }
+}

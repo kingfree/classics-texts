@@ -1,0 +1,107 @@
+{
+ "stream": "04_伊斯兰",
+ "book": "玛斯纳维",
+ "dir": "04_伊斯兰/玛斯纳维",
+ "texts": [
+  {
+   "id": "01",
+   "title": "The Mesnevi（Redhouse 英译）",
+   "status": "已获取",
+   "file": "text/01_The_Mesnevi（Redhouse_英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/61724",
+   "note": "",
+   "cjk": 0,
+   "words": 131527
+  },
+  {
+   "id": "02",
+   "title": "Teachings of Rumi: The Masnavi（Whinfield 英译）",
+   "status": "已获取",
+   "file": "text/02_Teachings_of_Rumi__The_Masnavi（Whinfield_英译）.md",
+   "source": "Internet Archive: in.ernet.dli.2015.65659",
+   "url": "https://archive.org/download/in.ernet.dli.2015.65659/2015.65659.Teachings-Of-Rumi-The-Masnavi_djvu.txt",
+   "note": "OCR 文本，引用前请对照扫描件",
+   "cjk": 0,
+   "words": 106508
+  },
+  {
+   "id": "03",
+   "title": "The Persian Mystics: Jalálu'd-dín Rúmí",
+   "status": "已获取",
+   "file": "text/03_The_Persian_Mystics__Jalálu'd-dín_Rúmí.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/45159",
+   "note": "鲁米诗文选译",
+   "cjk": 0,
+   "words": 17760
+  },
+  {
+   "id": "04",
+   "title": "Nicholson 英译 The Masnavi",
+   "status": "未下载（版权状态需逐卷核）",
+   "file": "",
+   "source": "archive.org",
+   "note": "1926—1940 年分卷出版，末卷在美国仍受版权保护，未下载",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "04_伊斯兰",
+  "book": "玛斯纳维",
+  "dir": "04_伊斯兰/玛斯纳维",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 61724,
+    "fm": {
+     "title": "The Mesnevi（Redhouse 英译）",
+     "author": "Jalal al-Din Rumi；Sir James W. Redhouse 译",
+     "edition": "Project Gutenberg #61724",
+     "source": "Project Gutenberg",
+     "license": "公有领域"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "url",
+    "url": "https://archive.org/download/in.ernet.dli.2015.65659/2015.65659.Teachings-Of-Rumi-The-Masnavi_djvu.txt",
+    "fmt": "txt",
+    "name": "whinfield_masnavi",
+    "fm": {
+     "title": "Teachings of Rumi: The Masnavi（Whinfield 英译）",
+     "author": "E. H. Whinfield 译",
+     "edition": "1887 年英译本（archive.org 扫描 OCR 文本）",
+     "source": "Internet Archive: in.ernet.dli.2015.65659",
+     "license": "公有领域",
+     "note": "OCR 文本，引用前请对照扫描件"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "gutenberg",
+    "ebook": 45159,
+    "fm": {
+     "title": "The Persian Mystics: Jalálu'd-dín Rúmí",
+     "author": "F. Hadland Davis 选编",
+     "edition": "Project Gutenberg #45159",
+     "source": "Project Gutenberg",
+     "license": "公有领域",
+     "note": "鲁米诗文选译"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "manual",
+    "status": "未下载（版权状态需逐卷核）",
+    "fm": {
+     "title": "Nicholson 英译 The Masnavi",
+     "source": "archive.org"
+    },
+    "note": "1926—1940 年分卷出版，末卷在美国仍受版权保护，未下载"
+   }
+  ]
+ }
+}

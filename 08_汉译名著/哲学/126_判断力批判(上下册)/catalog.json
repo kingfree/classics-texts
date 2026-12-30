@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "126. [德] 康德 判断力批判 ( 上下册 )",
+ "dir": "08_汉译名著/哲学/126_判断力批判(上下册)",
+ "texts": [
+  {
+   "id": "01",
+   "title": "康德：判断力批判（Kant's Critique of Judgement，英译）",
+   "status": "已获取",
+   "file": "text/01_康德：判断力批判（Kant's_Critique_of_Judgement，英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/48433",
+   "note": "英译（Bernard 译本）",
+   "cjk": 0,
+   "words": 134849
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "126. [德] 康德 判断力批判 ( 上下册 )",
+  "dir": "08_汉译名著/哲学/126_判断力批判(上下册)",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 48433,
+    "fm": {
+     "title": "康德：判断力批判（Kant's Critique of Judgement，英译）",
+     "author": "康德",
+     "edition": "Project Gutenberg #48433",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #48433；作者 1804 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 30 年代及以前出版），美国出版满 95 年）",
+     "note": "英译（Bernard 译本）"
+    }
+   }
+  ]
+ }
+}

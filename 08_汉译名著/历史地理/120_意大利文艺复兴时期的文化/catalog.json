@@ -1,0 +1,39 @@
+{
+ "stream": "08_汉译名著",
+ "book": "120. [瑞士] 布克哈特 意大利文艺复兴时期的文化",
+ "dir": "08_汉译名著/历史地理/120_意大利文艺复兴时期的文化",
+ "texts": [
+  {
+   "id": "01",
+   "title": "意大利文艺复兴时期的文化（The Civilisation of the Renaissance in Italy）",
+   "status": "已获取",
+   "file": "text/01_意大利文艺复兴时期的文化（The_Civilisation_of_the_Renaissance_in_Italy）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/2074",
+   "note": "英译全本",
+   "cjk": 0,
+   "words": 210903
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "120. [瑞士] 布克哈特 意大利文艺复兴时期的文化",
+  "dir": "08_汉译名著/历史地理/120_意大利文艺复兴时期的文化",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 2074,
+    "fm": {
+     "title": "意大利文艺复兴时期的文化（The Civilisation of the Renaissance in Italy）",
+     "author": "[瑞士] 布克哈特",
+     "edition": "英译（S. G. C. Middlemore 译），Project Gutenberg #2074",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg 电子本，开放获取；作者 1897 年卒，逝世满 70 年（英/欧/日）；译本/版本为 20 世纪 20 年代及以前出版，美国出版满 95 年）",
+     "note": "英译全本"
+    },
+    "note": "英译全本"
+   }
+  ]
+ }
+}

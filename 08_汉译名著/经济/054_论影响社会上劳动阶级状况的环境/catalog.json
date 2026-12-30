@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "54. [英] 约翰·巴顿 论影响社会上劳动阶级状况的环境",
+ "dir": "08_汉译名著/经济/054_论影响社会上劳动阶级状况的环境",
+ "texts": [
+  {
+   "id": "01",
+   "title": "巴顿：论影响社会上劳动阶级状况的环境（Observations on the Circumstances Which Influence the Condition of the Labouring Classes of Society，英文原著）",
+   "status": "已获取",
+   "file": "text/01_巴顿：论影响社会上劳动阶级状况的环境（Observations_on_the_Circumstances_Which_Influence_the_Condition_of_the_Labouring_Classes_of_Society，英文原著）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/b21947041/b21947041_djvu.txt",
+   "note": "英文原著",
+   "cjk": 0,
+   "words": 18740
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "54. [英] 约翰·巴顿 论影响社会上劳动阶级状况的环境",
+  "dir": "08_汉译名著/经济/054_论影响社会上劳动阶级状况的环境",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/b21947041/b21947041_djvu.txt",
+    "fmt": "txt",
+    "name": "b21947041",
+    "fm": {
+     "title": "巴顿：论影响社会上劳动阶级状况的环境（Observations on the Circumstances Which Influence the Condition of the Labouring Classes of Society，英文原著）",
+     "author": "约翰·巴顿",
+     "edition": "1817 年初版（archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（作者 1852 年卒；1817 年出版，美国出版满 95 年）",
+     "note": "英文原著"
+    },
+    "path": "（本地源件，未随库发布）"
+   }
+  ]
+ }
+}

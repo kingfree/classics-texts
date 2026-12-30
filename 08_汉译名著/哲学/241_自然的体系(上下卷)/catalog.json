@@ -1,0 +1,62 @@
+{
+ "stream": "08_汉译名著",
+ "book": "241. [法] 霍尔巴赫 自然的体系 ( 上下卷 )",
+ "dir": "08_汉译名著/哲学/241_自然的体系(上下卷)",
+ "texts": [
+  {
+   "id": "01",
+   "title": "霍尔巴赫：自然的体系 卷一（The System of Nature, vol. 1，英译）",
+   "status": "已获取",
+   "file": "text/01_霍尔巴赫：自然的体系_卷一（The_System_of_Nature,_vol._1，英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/8909",
+   "note": "英译 2 卷本 卷一",
+   "cjk": 0,
+   "words": 120850
+  },
+  {
+   "id": "02",
+   "title": "霍尔巴赫：自然的体系 卷二（The System of Nature, vol. 2）",
+   "status": "已获取",
+   "file": "text/02_霍尔巴赫：自然的体系_卷二（The_System_of_Nature,_vol._2）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/8910",
+   "note": "英译 2 卷本 卷二",
+   "cjk": 0,
+   "words": 137028
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "241. [法] 霍尔巴赫 自然的体系 ( 上下卷 )",
+  "dir": "08_汉译名著/哲学/241_自然的体系(上下卷)",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 8909,
+    "fm": {
+     "title": "霍尔巴赫：自然的体系 卷一（The System of Nature, vol. 1，英译）",
+     "author": "霍尔巴赫",
+     "edition": "Project Gutenberg #8909",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #8909；作者 1789 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 30 年代及以前出版），美国出版满 95 年）",
+     "note": "英译 2 卷本 卷一"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 8910,
+    "fm": {
+     "title": "霍尔巴赫：自然的体系 卷二（The System of Nature, vol. 2）",
+     "author": "霍尔巴赫",
+     "edition": "Project Gutenberg #8910",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #8910；作者 1789 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 30 年代及以前出版），美国出版满 95 年）",
+     "note": "英译 2 卷本 卷二"
+    }
+   }
+  ]
+ }
+}

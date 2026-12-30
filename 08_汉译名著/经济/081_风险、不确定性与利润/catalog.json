@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "81. [美] 奈特 风险、不确定性与利润",
+ "dir": "08_汉译名著/经济/081_风险、不确定性与利润",
+ "texts": [
+  {
+   "id": "01",
+   "title": "奈特：风险、不确定性与利润（Risk, Uncertainty and Profit，英文原著）",
+   "status": "已获取",
+   "file": "text/01_奈特：风险、不确定性与利润（Risk,_Uncertainty_and_Profit，英文原著）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/in.ernet.dli.2015.15338/2015.15338.Risk-Uncertainty-And-Profit_djvu.txt",
+   "note": "英文原著",
+   "cjk": 0,
+   "words": 133891
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "81. [美] 奈特 风险、不确定性与利润",
+  "dir": "08_汉译名著/经济/081_风险、不确定性与利润",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/in.ernet.dli.2015.15338/2015.15338.Risk-Uncertainty-And-Profit_djvu.txt",
+    "fmt": "txt",
+    "name": "in.ernet.dli.2015.15338",
+    "fm": {
+     "title": "奈特：风险、不确定性与利润（Risk, Uncertainty and Profit，英文原著）",
+     "author": "奈特",
+     "edition": "1921 年初版（archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（1921 年初版，美国出版满 95 年（2017 年起）；作者 1972 年卒，英/欧未满 70 年，本地自用）",
+     "note": "英文原著"
+    },
+    "path": "（本地源件，未随库发布）、不确定性与利润\\sources\\url\\in.ernet.dli.2015.15338.txt"
+   }
+  ]
+ }
+}

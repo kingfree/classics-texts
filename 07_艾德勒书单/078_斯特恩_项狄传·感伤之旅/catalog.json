@@ -1,0 +1,62 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "78. 斯特恩 《项狄传》《感伤之旅》",
+ "dir": "07_艾德勒书单/078_斯特恩_项狄传·感伤之旅",
+ "texts": [
+  {
+   "id": "01",
+   "title": "斯特恩：项狄传（The life and opinions of Tristram Shandy, gentleman）",
+   "status": "已获取",
+   "file": "text/01_斯特恩：项狄传（The_life_and_opinions_of_Tristram_Shandy,_gentleman）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/1079",
+   "note": "英文",
+   "cjk": 0,
+   "words": 190344
+  },
+  {
+   "id": "02",
+   "title": "斯特恩：感伤之旅（A Sentimental Journey Through France and Italy）",
+   "status": "已获取",
+   "file": "text/02_斯特恩：感伤之旅（A_Sentimental_Journey_Through_France_and_Italy）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/804",
+   "note": "英文",
+   "cjk": 0,
+   "words": 41383
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "78. 斯特恩 《项狄传》《感伤之旅》",
+  "dir": "07_艾德勒书单/078_斯特恩_项狄传·感伤之旅",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 1079,
+    "fm": {
+     "title": "斯特恩：项狄传（The life and opinions of Tristram Shandy, gentleman）",
+     "author": "斯特恩",
+     "edition": "Project Gutenberg #1079",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #1079；作者 1768 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 804,
+    "fm": {
+     "title": "斯特恩：感伤之旅（A Sentimental Journey Through France and Italy）",
+     "author": "斯特恩",
+     "edition": "Project Gutenberg #804",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #804；作者 1768 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   }
+  ]
+ }
+}

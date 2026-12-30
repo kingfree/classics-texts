@@ -1,0 +1,4 @@
+﻿id,书目条目,获取状态,文本文件,来源,汉字数,英文词数,备注
+"01","On Computable Numbers, with an Application to the Entscheidungsproblem（原文，1936）","已获取","text/01_On_Computable_Numbers_IA_LMS42.md","archive.org（伦敦数学会会议录扫描本）","0","12300","OCR 文本，公式、上下标与希腊字母有识别错误；已去除页眉并插入〔p.NNN〕页码标记，原文分页可据以核对"
+"02","On Computable Numbers, with an Application to the Entscheidungsproblem（原文，UVA 扫描本）","已获取","text/02_On_Computable_Numbers_UVA_scan.md","cs.virginia.edu/~robins（扫描 PDF）","0","12492","另一份扫描的 OCR 文字层，可与 01 交叉校对；公式与上下标同样有识别错误"
+"03","中文译本（《论可计算数》，现代译本）","未下载（版权保护）","","现代出版物","0","0","中文译本及注释本均受版权保护，未下载；论文在美国境内仍受保护（1936 年出版，95 年期至 2031 年底），仅按英国/欧盟口径收录原文"

@@ -1,0 +1,106 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "莎士比亚全集",
+ "dir": "03_希腊罗马基督教/莎士比亚全集",
+ "texts": [
+  {
+   "id": "01",
+   "title": "莎士比亚全集（The Complete Works of William Shakespeare）",
+   "status": "已获取",
+   "file": "text/01_莎士比亚全集（The_Complete_Works_of_William_Shakespeare）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/100",
+   "note": "全集：喜剧、历史剧、悲剧、诗歌",
+   "cjk": 0,
+   "words": 984784
+  },
+  {
+   "id": "02",
+   "title": "莎士比亚第一对开本（Shakespeare's First Folio, 1623）",
+   "status": "已获取",
+   "file": "text/02_莎士比亚第一对开本（Shakespeare's_First_Folio,_1623）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/2270",
+   "note": "1623 年首版对开本，36 剧",
+   "cjk": 0,
+   "words": 815578
+  },
+  {
+   "id": "03",
+   "title": "莎士比亚十四行诗（Shakespeare's Sonnets）",
+   "status": "已获取",
+   "file": "text/03_莎士比亚十四行诗（Shakespeare's_Sonnets）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/1041",
+   "note": "154 首十四行诗",
+   "cjk": 0,
+   "words": 18212
+  },
+  {
+   "id": "04",
+   "title": "莎士比亚全集现代校注本（Arden、Oxford、新剑桥等）",
+   "status": "未下载（现代版权译本，版权保护）",
+   "file": "",
+   "source": "Bloomsbury / Oxford / Cambridge",
+   "note": "现代版权校注本，仅登记未下载",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "莎士比亚全集",
+  "dir": "03_希腊罗马基督教/莎士比亚全集",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 100,
+    "fm": {
+     "title": "莎士比亚全集（The Complete Works of William Shakespeare）",
+     "author": "莎士比亚",
+     "edition": "Project Gutenberg #100",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #100，环球版/牛津单卷本系统（无署名编者））",
+     "note": "全集：喜剧、历史剧、悲剧、诗歌"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 2270,
+    "fm": {
+     "title": "莎士比亚第一对开本（Shakespeare's First Folio, 1623）",
+     "author": "莎士比亚",
+     "edition": "Project Gutenberg #2270",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #2270，1623 年第一对开本原文）",
+     "note": "1623 年首版对开本，36 剧"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "gutenberg",
+    "ebook": 1041,
+    "fm": {
+     "title": "莎士比亚十四行诗（Shakespeare's Sonnets）",
+     "author": "莎士比亚",
+     "edition": "Project Gutenberg #1041",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #1041，1609 年四开本原文）",
+     "note": "154 首十四行诗"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "manual",
+    "status": "未下载（现代版权译本，版权保护）",
+    "fm": {
+     "title": "莎士比亚全集现代校注本（Arden、Oxford、新剑桥等）",
+     "source": "Bloomsbury / Oxford / Cambridge"
+    },
+    "note": "现代版权校注本，仅登记未下载"
+   }
+  ]
+ }
+}

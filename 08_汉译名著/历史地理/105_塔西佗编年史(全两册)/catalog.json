@@ -1,0 +1,83 @@
+{
+ "stream": "08_汉译名著",
+ "book": "105. [古罗马] 塔西佗 塔西佗《编年史》( 全两册 )",
+ "dir": "08_汉译名著/历史地理/105_塔西佗编年史(全两册)",
+ "texts": [
+  {
+   "id": "01",
+   "title": "[古罗马] 塔西佗 塔西佗《编年史》( 全两册 )",
+   "status": "已见 07_艾德勒书单/023_塔西佗_历史·编年史·阿古利可拉传·日耳曼尼亚志（该册仅收《编年史》前六卷节译（Project Gutenberg #7959））",
+   "file": "",
+   "source": "07_艾德勒书单",
+   "note": "该册仅收《编年史》前六卷节译（Project Gutenberg #7959）",
+   "cjk": 0,
+   "words": 0
+  },
+  {
+   "id": "02",
+   "title": "塔西佗《编年史》拉丁文原文（Ab excessu divi Augusti / Annales）",
+   "status": "已获取",
+   "file": "text/02_塔西佗《编年史》拉丁文原文（Ab_excessu_divi_Augusti___Annales）.md",
+   "source": "拉丁文维基文库（la.wikisource.org）",
+   "url": "https://la.wikisource.org/wiki/Ab%20excessu%20divi%20Augusti%20(Annales)%2FLiber%20I",
+   "note": "拉丁文原文全本；另见第 01 条（艾德勒分册节译）",
+   "cjk": 0,
+   "words": 120524
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "105. [古罗马] 塔西佗 塔西佗《编年史》( 全两册 )",
+  "dir": "08_汉译名著/历史地理/105_塔西佗编年史(全两册)",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "manual",
+    "status": "已见 07_艾德勒书单/023_塔西佗_历史·编年史·阿古利可拉传·日耳曼尼亚志（该册仅收《编年史》前六卷节译（Project Gutenberg #7959））",
+    "fm": {
+     "title": "[古罗马] 塔西佗 塔西佗《编年史》( 全两册 )",
+     "author": "[古罗马] 塔西佗",
+     "source": "07_艾德勒书单",
+     "note": "该册仅收《编年史》前六卷节译（Project Gutenberg #7959）"
+    },
+    "note": "该册仅收《编年史》前六卷节译（Project Gutenberg #7959）"
+   },
+   {
+    "id": "02",
+    "kind": "wikisource-batch",
+    "site": "la.wikisource.org",
+    "rateMs": 2000,
+    "pages": [
+     "Ab excessu divi Augusti (Annales)/Liber I",
+     "Ab excessu divi Augusti (Annales)/Liber II",
+     "Ab excessu divi Augusti (Annales)/Liber III",
+     "Ab excessu divi Augusti (Annales)/Liber IV",
+     "Ab excessu divi Augusti (Annales)/Liber V",
+     "Ab excessu divi Augusti (Annales)/Liber VI",
+     "Ab excessu divi Augusti (Annales)/Liber XI",
+     "Ab excessu divi Augusti (Annales)/Liber XII",
+     "Ab excessu divi Augusti (Annales)/Liber XIII",
+     "Ab excessu divi Augusti (Annales)/Liber XIV",
+     "Ab excessu divi Augusti (Annales)/Liber XV",
+     "Ab excessu divi Augusti (Annales)/Liber XVI",
+     "Ab excessu divi Augusti (Annales) - Liber I",
+     "Ab excessu divi Augusti (Annales) - Liber V",
+     "Ab excessu divi Augusti (Annales) - Liber XI",
+     "Ab excessu divi Augusti (Annales) - Liber XIII",
+     "Ab excessu divi Augusti (Annales) - Liber XIV",
+     "Ab excessu divi Augusti (Annales) - Liber XV",
+     "Ab excessu divi Augusti (Annales) - Liber XVI"
+    ],
+    "fm": {
+     "title": "塔西佗《编年史》拉丁文原文（Ab excessu divi Augusti / Annales）",
+     "author": "[古罗马] 塔西佗",
+     "edition": "拉丁文原文，拉丁文维基文库校本",
+     "source": "拉丁文维基文库（la.wikisource.org）",
+     "license": "公有领域（作者 120 年卒，逝世满 70 年，原文各法域均属公有领域；维基文库转录文本以 CC BY-SA 3.0 授权）",
+     "note": "拉丁文原文全本；另见第 01 条（艾德勒分册节译）"
+    },
+    "note": "拉丁文原文全本；另见第 01 条（艾德勒分册节译）"
+   }
+  ]
+ }
+}

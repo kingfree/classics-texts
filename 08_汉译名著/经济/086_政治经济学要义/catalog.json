@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "86. [英] 詹姆斯·穆勒 政治经济学要义",
+ "dir": "08_汉译名著/经济/086_政治经济学要义",
+ "texts": [
+  {
+   "id": "01",
+   "title": "詹姆斯·穆勒：政治经济学要义（Elements of Political Economy，英文原著）",
+   "status": "已获取",
+   "file": "text/01_詹姆斯·穆勒：政治经济学要义（Elements_of_Political_Economy，英文原著）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/elementsofpoliti00millrich/elementsofpoliti00millrich_djvu.txt",
+   "note": "英文原著",
+   "cjk": 0,
+   "words": 52049
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "86. [英] 詹姆斯·穆勒 政治经济学要义",
+  "dir": "08_汉译名著/经济/086_政治经济学要义",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/elementsofpoliti00millrich/elementsofpoliti00millrich_djvu.txt",
+    "fmt": "txt",
+    "name": "elementsofpoliti00millrich",
+    "fm": {
+     "title": "詹姆斯·穆勒：政治经济学要义（Elements of Political Economy，英文原著）",
+     "author": "詹姆斯·穆勒",
+     "edition": "1821 年初版（archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（作者 1836 年卒；1821 年初版，美国出版满 95 年）",
+     "note": "英文原著"
+    },
+    "path": "（本地源件，未随库发布）"
+   }
+  ]
+ }
+}

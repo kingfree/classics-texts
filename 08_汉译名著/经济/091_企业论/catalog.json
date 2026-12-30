@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "91. [美] 凡勃伦 企业论",
+ "dir": "08_汉译名著/经济/091_企业论",
+ "texts": [
+  {
+   "id": "01",
+   "title": "凡勃伦：企业论（The Theory of Business Enterprise，英文原著）",
+   "status": "已获取",
+   "file": "text/01_凡勃伦：企业论（The_Theory_of_Business_Enterprise，英文原著）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/in.ernet.dli.2015.206146/2015.206146.The-Theory_djvu.txt",
+   "note": "英文原著",
+   "cjk": 0,
+   "words": 102600
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "91. [美] 凡勃伦 企业论",
+  "dir": "08_汉译名著/经济/091_企业论",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/in.ernet.dli.2015.206146/2015.206146.The-Theory_djvu.txt",
+    "fmt": "txt",
+    "name": "in.ernet.dli.2015.206146",
+    "fm": {
+     "title": "凡勃伦：企业论（The Theory of Business Enterprise，英文原著）",
+     "author": "凡勃伦",
+     "edition": "1904 年初版（archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（作者 1929 年卒，逝世满 70 年（英/欧）；1904 年初版，美国出版满 95 年）",
+     "note": "英文原著"
+    },
+    "path": "（本地源件，未随库发布）"
+   }
+  ]
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "stream": "08_汉译名著",
+ "book": "253. [德] 叔本华 作为意志和表象的世界",
+ "dir": "08_汉译名著/哲学/253_作为意志和表象的世界",
+ "texts": [
+  {
+   "id": "01",
+   "title": "叔本华：作为意志和表象的世界 卷一（The World as Will and Idea, vol. 1，Haldane & Kemp 英译）",
+   "status": "已获取",
+   "file": "text/01_叔本华：作为意志和表象的世界_卷一（The_World_as_Will_and_Idea,_vol._1，Haldane_&_Kemp_英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/38427",
+   "note": "英译 3 卷本 卷一",
+   "cjk": 0,
+   "words": 190120
+  },
+  {
+   "id": "02",
+   "title": "叔本华：作为意志和表象的世界 卷二（vol. 2）",
+   "status": "已获取",
+   "file": "text/02_叔本华：作为意志和表象的世界_卷二（vol._2）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/40097",
+   "note": "英译 3 卷本 卷二",
+   "cjk": 0,
+   "words": 166916
+  },
+  {
+   "id": "03",
+   "title": "叔本华：作为意志和表象的世界 卷三（vol. 3）",
+   "status": "已获取",
+   "file": "text/03_叔本华：作为意志和表象的世界_卷三（vol._3）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/40868",
+   "note": "英译 3 卷本 卷三",
+   "cjk": 0,
+   "words": 171398
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "253. [德] 叔本华 作为意志和表象的世界",
+  "dir": "08_汉译名著/哲学/253_作为意志和表象的世界",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 38427,
+    "fm": {
+     "title": "叔本华：作为意志和表象的世界 卷一（The World as Will and Idea, vol. 1，Haldane & Kemp 英译）",
+     "author": "叔本华",
+     "edition": "Project Gutenberg #38427",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #38427；作者 1860 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 30 年代及以前出版），美国出版满 95 年）",
+     "note": "英译 3 卷本 卷一"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 40097,
+    "fm": {
+     "title": "叔本华：作为意志和表象的世界 卷二（vol. 2）",
+     "author": "叔本华",
+     "edition": "Project Gutenberg #40097",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #40097；作者 1860 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 30 年代及以前出版），美国出版满 95 年）",
+     "note": "英译 3 卷本 卷二"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "gutenberg",
+    "ebook": 40868,
+    "fm": {
+     "title": "叔本华：作为意志和表象的世界 卷三（vol. 3）",
+     "author": "叔本华",
+     "edition": "Project Gutenberg #40868",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #40868；作者 1860 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 30 年代及以前出版），美国出版满 95 年）",
+     "note": "英译 3 卷本 卷三"
+    }
+   }
+  ]
+ }
+}

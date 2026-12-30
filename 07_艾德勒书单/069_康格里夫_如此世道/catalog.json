@@ -1,0 +1,38 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "69. 康格里夫 《如此世道》",
+ "dir": "07_艾德勒书单/069_康格里夫_如此世道",
+ "texts": [
+  {
+   "id": "01",
+   "title": "康格里夫：如此世道（The Way of the World）",
+   "status": "已获取",
+   "file": "text/01_康格里夫：如此世道（The_Way_of_the_World）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/1292",
+   "note": "英文剧本",
+   "cjk": 0,
+   "words": 29410
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "69. 康格里夫 《如此世道》",
+  "dir": "07_艾德勒书单/069_康格里夫_如此世道",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 1292,
+    "fm": {
+     "title": "康格里夫：如此世道（The Way of the World）",
+     "author": "康格里夫",
+     "edition": "Project Gutenberg #1292",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #1292；作者 1729 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文剧本"
+    }
+   }
+  ]
+ }
+}

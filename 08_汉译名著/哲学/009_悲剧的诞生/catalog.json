@@ -1,0 +1,62 @@
+{
+ "stream": "08_汉译名著",
+ "book": "9. [德] 尼采 悲剧的诞生",
+ "dir": "08_汉译名著/哲学/009_悲剧的诞生",
+ "texts": [
+  {
+   "id": "01",
+   "title": "尼采：悲剧的诞生（The Birth of Tragedy，英译）",
+   "status": "已获取",
+   "file": "text/01_尼采：悲剧的诞生（The_Birth_of_Tragedy，英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/51356",
+   "note": "英译（Haussmann 译本）",
+   "cjk": 0,
+   "words": 54146
+  },
+  {
+   "id": "02",
+   "title": "尼采：悲剧的诞生 德文原文（Die Geburt der Tragödie）",
+   "status": "已获取",
+   "file": "text/02_尼采：悲剧的诞生_德文原文（Die_Geburt_der_Tragödie）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/7206",
+   "note": "德文原文",
+   "cjk": 0,
+   "words": 45007
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "9. [德] 尼采 悲剧的诞生",
+  "dir": "08_汉译名著/哲学/009_悲剧的诞生",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 51356,
+    "fm": {
+     "title": "尼采：悲剧的诞生（The Birth of Tragedy，英译）",
+     "author": "尼采",
+     "edition": "Project Gutenberg #51356",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #51356；作者 1900 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 30 年代及以前出版），美国出版满 95 年）",
+     "note": "英译（Haussmann 译本）"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 7206,
+    "fm": {
+     "title": "尼采：悲剧的诞生 德文原文（Die Geburt der Tragödie）",
+     "author": "尼采",
+     "edition": "Project Gutenberg #7206",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #7206；作者 1900 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 30 年代及以前出版），美国出版满 95 年）",
+     "note": "德文原文"
+    }
+   }
+  ]
+ }
+}

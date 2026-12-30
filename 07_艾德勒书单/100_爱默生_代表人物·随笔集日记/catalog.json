@@ -1,0 +1,108 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "100. 爱默生 《代表人物》《随笔集》日记",
+ "dir": "07_艾德勒书单/100_爱默生_代表人物·随笔集日记",
+ "texts": [
+  {
+   "id": "01",
+   "title": "爱默生：随笔集 第一辑（Essays — First Series）",
+   "status": "已获取",
+   "file": "text/01_爱默生：随笔集_第一辑（Essays_—_First_Series）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/2944",
+   "note": "英文",
+   "cjk": 0,
+   "words": 74578
+  },
+  {
+   "id": "02",
+   "title": "爱默生：随笔集 第二辑（Essays — Second Series）",
+   "status": "已获取",
+   "file": "text/02_爱默生：随笔集_第二辑（Essays_—_Second_Series）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/2945",
+   "note": "英文",
+   "cjk": 0,
+   "words": 58636
+  },
+  {
+   "id": "03",
+   "title": "爱默生：代表人物（Representative Men: Seven Lectures）",
+   "status": "已获取",
+   "file": "text/03_爱默生：代表人物（Representative_Men__Seven_Lectures）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/6312",
+   "note": "英文",
+   "cjk": 0,
+   "words": 58130
+  },
+  {
+   "id": "04",
+   "title": "爱默生 《代表人物》《随笔集》日记（未获取部分）",
+   "status": "未获取（日记未单独抓取）",
+   "file": "",
+   "source": "Project Gutenberg",
+   "note": "Gutenberg 未检出日记开放文本；已抓《代表人物》《随笔集》第一、二辑",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "100. 爱默生 《代表人物》《随笔集》日记",
+  "dir": "07_艾德勒书单/100_爱默生_代表人物·随笔集日记",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 2944,
+    "fm": {
+     "title": "爱默生：随笔集 第一辑（Essays — First Series）",
+     "author": "爱默生",
+     "edition": "Project Gutenberg #2944",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #2944；作者 1882 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 2945,
+    "fm": {
+     "title": "爱默生：随笔集 第二辑（Essays — Second Series）",
+     "author": "爱默生",
+     "edition": "Project Gutenberg #2945",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #2945；作者 1882 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "gutenberg",
+    "ebook": 6312,
+    "fm": {
+     "title": "爱默生：代表人物（Representative Men: Seven Lectures）",
+     "author": "爱默生",
+     "edition": "Project Gutenberg #6312",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #6312；作者 1882 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "manual",
+    "status": "未获取（日记未单独抓取）",
+    "fm": {
+     "title": "爱默生 《代表人物》《随笔集》日记（未获取部分）",
+     "author": "爱默生",
+     "source": "Project Gutenberg",
+     "note": "Gutenberg 未检出日记开放文本；已抓《代表人物》《随笔集》第一、二辑"
+    },
+    "note": "Gutenberg 未检出日记开放文本；已抓《代表人物》《随笔集》第一、二辑"
+   }
+  ]
+ }
+}

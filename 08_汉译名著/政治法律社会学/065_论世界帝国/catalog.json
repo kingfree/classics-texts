@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "065_论世界帝国",
+ "dir": "08_汉译名著/政治法律社会学/065_论世界帝国",
+ "texts": [
+  {
+   "id": "01",
+   "title": "但丁：论世界帝国（De Monarchia，拉丁文原著英译）",
+   "status": "已获取",
+   "file": "text/01_但丁：论世界帝国（De_Monarchia，拉丁文原著英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/33896",
+   "note": "",
+   "cjk": 0,
+   "words": 87137
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "065_论世界帝国",
+  "dir": "08_汉译名著/政治法律社会学/065_论世界帝国",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 33896,
+    "fm": {
+     "title": "但丁：论世界帝国（De Monarchia，拉丁文原著英译）",
+     "author": "[意] 但丁",
+     "edition": "英译 R. W. Church（附其论文）",
+     "source": "Project Gutenberg",
+     "license": "公有领域：作者逝世逾 70 年（英/欧/日），出版满 95 年（美国），逝世逾 50 年（中国口径）；Project Gutenberg 公有领域电子书",
+     "note": ""
+    }
+   }
+  ]
+ }
+}

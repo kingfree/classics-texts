@@ -1,0 +1,2 @@
+﻿id,书目条目,获取状态,文本文件,来源,汉字数,英文词数,备注
+"01","索绪尔：普通语言学教程（Cours de linguistique générale，法文原文）","已获取","text/01_索绪尔：普通语言学教程（Cours_de_linguistique_générale，法文原文）.md","维基文库（法语）","0","95383","法文原文；经 lib.mjs fetchJson + rateLimit(""wikimedia"", 2000) 抓取"

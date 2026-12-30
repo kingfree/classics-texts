@@ -1,0 +1,65 @@
+{
+ "stream": "08_汉译名著",
+ "book": "064_论人与人之间不平等的起因",
+ "dir": "08_汉译名著/政治法律社会学/064_论人与人之间不平等的起因",
+ "texts": [
+  {
+   "id": "01",
+   "title": "卢梭：论人与人之间不平等的起因（A Discourse Upon the Origin and the Foundation of the Inequality Among Mankind，英译）",
+   "status": "已获取",
+   "file": "text/01_卢梭：论人与人之间不平等的起因（A_Discourse_Upon_the_Origin_and_the_Foundation_of_the_Inequality_Among_Mankind，英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/11136",
+   "note": "原文为法文",
+   "cjk": 0,
+   "words": 26813
+  },
+  {
+   "id": "02",
+   "title": "卢梭：论人与人之间不平等的起因（法文原文）",
+   "status": "已获取",
+   "file": "text/02_卢梭：论人与人之间不平等的起因（法文原文）.md",
+   "source": "维基文库",
+   "url": "https://fr.wikisource.org/wiki/Discours%20sur%20l%E2%80%99origine%20et%20les%20fondements%20de%20l%E2%80%99in%C3%A9galit%C3%A9%20parmi%20les%20hommes",
+   "note": "原文语种照录",
+   "cjk": 0,
+   "words": 45909
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "064_论人与人之间不平等的起因",
+  "dir": "08_汉译名著/政治法律社会学/064_论人与人之间不平等的起因",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 11136,
+    "fm": {
+     "title": "卢梭：论人与人之间不平等的起因（A Discourse Upon the Origin and the Foundation of the Inequality Among Mankind，英译）",
+     "author": "[法] 卢梭",
+     "edition": "英译（Gutenberg 校本）",
+     "source": "Project Gutenberg",
+     "license": "公有领域：作者逝世逾 70 年（英/欧/日），出版满 95 年（美国），逝世逾 50 年（中国口径）；Project Gutenberg 公有领域电子书",
+     "note": "原文为法文"
+    }
+   },
+   {
+    "kind": "wikisource-batch",
+    "site": "fr.wikisource.org",
+    "title": "Discours sur l’origine et les fondements de l’inégalité parmi les hommes",
+    "index": "Discours sur l’origine et les fondements de l’inégalité parmi les hommes",
+    "prefix": "Discours sur l’origine et les fondements de l’inégalité parmi les hommes/",
+    "fm": {
+     "author": "[法] 卢梭",
+     "source": "维基文库",
+     "license": "公有领域（作者逝世逾 70 年；维基文库开放校对文本）",
+     "edition": "法文原文，维基文库校本",
+     "note": "原文语种照录",
+     "title": "卢梭：论人与人之间不平等的起因（法文原文）"
+    },
+    "id": "02"
+   }
+  ]
+ }
+}

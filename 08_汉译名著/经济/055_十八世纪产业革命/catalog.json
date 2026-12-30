@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "55. [法] 保尔·芒图 十八世纪产业革命",
+ "dir": "08_汉译名著/经济/055_十八世纪产业革命",
+ "texts": [
+  {
+   "id": "01",
+   "title": "芒图：十八世纪产业革命（The Industrial Revolution in the Eighteenth Century，英译）",
+   "status": "已获取",
+   "file": "text/01_芒图：十八世纪产业革命（The_Industrial_Revolution_in_the_Eighteenth_Century，英译）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/in.ernet.dli.2015.89909/2015.89909.The-Industrial-Revolution-In-The-Eighteenth-Century-An-Outline-Of-The-Beginnings-Of-The-Modern-Factory-System-In-England_djvu.txt",
+   "note": "原文为法文；此据 1928 年英译",
+   "cjk": 0,
+   "words": 238301
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "55. [法] 保尔·芒图 十八世纪产业革命",
+  "dir": "08_汉译名著/经济/055_十八世纪产业革命",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/in.ernet.dli.2015.89909/2015.89909.The-Industrial-Revolution-In-The-Eighteenth-Century-An-Outline-Of-The-Beginnings-Of-The-Modern-Factory-System-In-England_djvu.txt",
+    "fmt": "txt",
+    "name": "in.ernet.dli.2015.89909",
+    "fm": {
+     "title": "芒图：十八世纪产业革命（The Industrial Revolution in the Eighteenth Century，英译）",
+     "author": "保尔·芒图",
+     "edition": "英译（1928 年初版；archive.org 扫描本）",
+     "source": "archive.org",
+     "license": "公有领域（1928 年英译初版，美国出版满 95 年（2024 年起）；作者 1956 年卒，英/欧未满 70 年，本地自用）",
+     "note": "原文为法文；此据 1928 年英译"
+    },
+    "path": "（本地源件，未随库发布）"
+   }
+  ]
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "随笔集",
+ "dir": "03_希腊罗马基督教/随笔集",
+ "texts": [
+  {
+   "id": "01",
+   "title": "随笔集（Charles Cotton 英译，William Hazlitt 编）",
+   "status": "已获取",
+   "file": "text/01_随笔集（Charles_Cotton_英译，William_Hazlitt_编）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/3600",
+   "note": "三卷全译，含 Hazlitt 序与作者小传",
+   "cjk": 0,
+   "words": 526839
+  },
+  {
+   "id": "02",
+   "title": "Essais de Montaigne 卷一（法文原本）",
+   "status": "已获取",
+   "file": "text/02_Essais_de_Montaigne_卷一（法文原本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/48529",
+   "note": "法文版《随笔集》卷一；OCR/校订文本",
+   "cjk": 0,
+   "words": 317767
+  },
+  {
+   "id": "03",
+   "title": "Essais de Montaigne 卷二（法文原本）",
+   "status": "已获取",
+   "file": "text/03_Essais_de_Montaigne_卷二（法文原本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/49168",
+   "note": "法文版《随笔集》卷二",
+   "cjk": 0,
+   "words": 325192
+  },
+  {
+   "id": "04",
+   "title": "Essais de Montaigne 卷三（法文原本）",
+   "status": "已获取",
+   "file": "text/04_Essais_de_Montaigne_卷三（法文原本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/58801",
+   "note": "法文版《随笔集》卷三",
+   "cjk": 0,
+   "words": 335093
+  },
+  {
+   "id": "05",
+   "title": "Essais de Montaigne 卷四（法文原本）",
+   "status": "已获取",
+   "file": "text/05_Essais_de_Montaigne_卷四（法文原本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/58706",
+   "note": "法文版《随笔集》卷四",
+   "cjk": 0,
+   "words": 487932
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "随笔集",
+  "dir": "03_希腊罗马基督教/随笔集",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 3600,
+    "fm": {
+     "title": "随笔集（Charles Cotton 英译，William Hazlitt 编）",
+     "author": "蒙田",
+     "edition": "Project Gutenberg #3600",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #3600，Charles Cotton 译（1685）；William Hazlitt 编（1845））",
+     "note": "三卷全译，含 Hazlitt 序与作者小传"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 48529,
+    "fm": {
+     "title": "Essais de Montaigne 卷一（法文原本）",
+     "author": "蒙田",
+     "edition": "Project Gutenberg #48529",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #48529，法文原本）",
+     "note": "法文版《随笔集》卷一；OCR/校订文本"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "gutenberg",
+    "ebook": 49168,
+    "fm": {
+     "title": "Essais de Montaigne 卷二（法文原本）",
+     "author": "蒙田",
+     "edition": "Project Gutenberg #49168",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #49168，法文原本）",
+     "note": "法文版《随笔集》卷二"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "gutenberg",
+    "ebook": 58801,
+    "fm": {
+     "title": "Essais de Montaigne 卷三（法文原本）",
+     "author": "蒙田",
+     "edition": "Project Gutenberg #58801",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #58801，法文原本）",
+     "note": "法文版《随笔集》卷三"
+    }
+   },
+   {
+    "id": "05",
+    "kind": "gutenberg",
+    "ebook": 58706,
+    "fm": {
+     "title": "Essais de Montaigne 卷四（法文原本）",
+     "author": "蒙田",
+     "edition": "Project Gutenberg #58706",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #58706，法文原本）",
+     "note": "法文版《随笔集》卷四"
+    }
+   }
+  ]
+ }
+}

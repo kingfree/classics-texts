@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "21. [德] 尼采 敌基督者",
+ "dir": "08_汉译名著/哲学/021_敌基督者",
+ "texts": [
+  {
+   "id": "01",
+   "title": "尼采：敌基督者（The Antichrist，英译）",
+   "status": "已获取",
+   "file": "text/01_尼采：敌基督者（The_Antichrist，英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/19322",
+   "note": "英译",
+   "cjk": 0,
+   "words": 33852
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "21. [德] 尼采 敌基督者",
+  "dir": "08_汉译名著/哲学/021_敌基督者",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 19322,
+    "fm": {
+     "title": "尼采：敌基督者（The Antichrist，英译）",
+     "author": "尼采",
+     "edition": "Project Gutenberg #19322",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #19322；作者 1900 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 30 年代及以前出版），美国出版满 95 年）",
+     "note": "英译"
+    }
+   }
+  ]
+ }
+}

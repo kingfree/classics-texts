@@ -1,0 +1,38 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "97. 莱尔 《地质学原理》",
+ "dir": "07_艾德勒书单/097_莱尔_地质学原理",
+ "texts": [
+  {
+   "id": "01",
+   "title": "莱尔：地质学原理（Principles of Geology）",
+   "status": "已获取",
+   "file": "text/01_莱尔：地质学原理（Principles_of_Geology）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/33224",
+   "note": "英文",
+   "cjk": 0,
+   "words": 419489
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "97. 莱尔 《地质学原理》",
+  "dir": "07_艾德勒书单/097_莱尔_地质学原理",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 33224,
+    "fm": {
+     "title": "莱尔：地质学原理（Principles of Geology）",
+     "author": "莱尔",
+     "edition": "Project Gutenberg #33224",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #33224；作者 1875 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   }
+  ]
+ }
+}

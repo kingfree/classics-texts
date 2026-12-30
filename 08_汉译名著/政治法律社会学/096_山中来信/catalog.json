@@ -1,0 +1,42 @@
+{
+ "stream": "08_汉译名著",
+ "book": "096_山中来信",
+ "dir": "08_汉译名著/政治法律社会学/096_山中来信",
+ "texts": [
+  {
+   "id": "01",
+   "title": "卢梭：山中来信（Lettres écrites de la montagne，法文原文）",
+   "status": "已获取",
+   "file": "text/01_卢梭：山中来信（Lettres_écrites_de_la_montagne，法文原文）.md",
+   "source": "维基文库",
+   "url": "https://fr.wikisource.org/wiki/Lettres%20%C3%A9crites%20de%20la%20montagne",
+   "note": "原文语种照录；维基文库录入是否全帙未标注",
+   "cjk": 0,
+   "words": 89796
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "096_山中来信",
+  "dir": "08_汉译名著/政治法律社会学/096_山中来信",
+  "texts": [
+   {
+    "kind": "wikisource",
+    "site": "fr.wikisource.org",
+    "title": "Lettres écrites de la montagne",
+    "pages": [
+     "Lettres écrites de la montagne/Texte entier"
+    ],
+    "fm": {
+     "author": "[法] 卢梭 马塞尔·莫斯",
+     "source": "维基文库",
+     "license": "公有领域（作者逝世逾 70 年；维基文库开放校对文本）",
+     "edition": "法文原文（Collection complète des œuvres, t.6，维基文库校本）",
+     "note": "原文语种照录；维基文库录入是否全帙未标注",
+     "title": "卢梭：山中来信（Lettres écrites de la montagne，法文原文）"
+    },
+    "id": "01"
+   }
+  ]
+ }
+}

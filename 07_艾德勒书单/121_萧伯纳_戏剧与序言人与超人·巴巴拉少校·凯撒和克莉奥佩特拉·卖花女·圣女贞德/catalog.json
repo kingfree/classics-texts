@@ -1,0 +1,134 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "121. 萧伯纳 戏剧与序言（《人与超人》《巴巴拉少校》《凯撒和克莉奥佩特拉》《卖花女》《圣女贞德》）",
+ "dir": "07_艾德勒书单/121_萧伯纳_戏剧与序言人与超人·巴巴拉少校·凯撒和克莉奥佩特拉·卖花女·圣女贞德",
+ "texts": [
+  {
+   "id": "01",
+   "title": "萧伯纳：人与超人（Man and Superman）",
+   "status": "已获取",
+   "file": "text/01_萧伯纳：人与超人（Man_and_Superman）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/3328",
+   "note": "英文剧本",
+   "cjk": 0,
+   "words": 68756
+  },
+  {
+   "id": "02",
+   "title": "萧伯纳：巴巴拉少校（Major Barbara）",
+   "status": "已获取",
+   "file": "text/02_萧伯纳：巴巴拉少校（Major_Barbara）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/3790",
+   "note": "英文剧本",
+   "cjk": 0,
+   "words": 32598
+  },
+  {
+   "id": "03",
+   "title": "萧伯纳：卖花女（Pygmalion）",
+   "status": "已获取",
+   "file": "text/03_萧伯纳：卖花女（Pygmalion）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/3825",
+   "note": "英文剧本",
+   "cjk": 0,
+   "words": 34784
+  },
+  {
+   "id": "04",
+   "title": "萧伯纳：凯撒和克莉奥佩特拉（Caesar and Cleopatra）",
+   "status": "已获取",
+   "file": "text/04_萧伯纳：凯撒和克莉奥佩特拉（Caesar_and_Cleopatra）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/3329",
+   "note": "英文剧本",
+   "cjk": 0,
+   "words": 36648
+  },
+  {
+   "id": "05",
+   "title": "萧伯纳：圣女贞德（Saint Joan）",
+   "status": "已获取",
+   "file": "text/05_萧伯纳：圣女贞德（Saint_Joan）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/76323",
+   "note": "英文剧本",
+   "cjk": 0,
+   "words": 57414
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "121. 萧伯纳 戏剧与序言（《人与超人》《巴巴拉少校》《凯撒和克莉奥佩特拉》《卖花女》《圣女贞德》）",
+  "dir": "07_艾德勒书单/121_萧伯纳_戏剧与序言人与超人·巴巴拉少校·凯撒和克莉奥佩特拉·卖花女·圣女贞德",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 3328,
+    "fm": {
+     "title": "萧伯纳：人与超人（Man and Superman）",
+     "author": "萧伯纳",
+     "edition": "Project Gutenberg #3328",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #3328；作者 1950 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文剧本"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 3790,
+    "fm": {
+     "title": "萧伯纳：巴巴拉少校（Major Barbara）",
+     "author": "萧伯纳",
+     "edition": "Project Gutenberg #3790",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #3790；作者 1950 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文剧本"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "gutenberg",
+    "ebook": 3825,
+    "fm": {
+     "title": "萧伯纳：卖花女（Pygmalion）",
+     "author": "萧伯纳",
+     "edition": "Project Gutenberg #3825",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #3825；作者 1950 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文剧本"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "gutenberg",
+    "ebook": 3329,
+    "fm": {
+     "title": "萧伯纳：凯撒和克莉奥佩特拉（Caesar and Cleopatra）",
+     "author": "萧伯纳",
+     "edition": "Project Gutenberg #3329",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #3329；作者 1950 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文剧本"
+    }
+   },
+   {
+    "id": "05",
+    "kind": "gutenberg",
+    "ebook": 76323,
+    "fm": {
+     "title": "萧伯纳：圣女贞德（Saint Joan）",
+     "author": "萧伯纳",
+     "edition": "Project Gutenberg #76323",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #76323；作者 1950 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文剧本"
+    }
+   }
+  ]
+ }
+}

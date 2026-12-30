@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "036_关于国家的哲学理论",
+ "dir": "08_汉译名著/政治法律社会学/036_关于国家的哲学理论",
+ "texts": [
+  {
+   "id": "01",
+   "title": "鲍桑葵：关于国家的哲学理论（The Philosophical Theory of the State，英文原文）",
+   "status": "已获取",
+   "file": "text/01_鲍桑葵：关于国家的哲学理论（The_Philosophical_Theory_of_the_State，英文原文）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/63249",
+   "note": "",
+   "cjk": 0,
+   "words": 97675
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "036_关于国家的哲学理论",
+  "dir": "08_汉译名著/政治法律社会学/036_关于国家的哲学理论",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 63249,
+    "fm": {
+     "title": "鲍桑葵：关于国家的哲学理论（The Philosophical Theory of the State，英文原文）",
+     "author": "[英] 鲍桑葵",
+     "edition": "1899 年英文原刊本",
+     "source": "Project Gutenberg",
+     "license": "公有领域：作者逝世逾 70 年（英/欧/日），出版满 95 年（美国），逝世逾 50 年（中国口径）；Project Gutenberg 公有领域电子书",
+     "note": ""
+    }
+   }
+  ]
+ }
+}

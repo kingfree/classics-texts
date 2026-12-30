@@ -1,0 +1,62 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "46. 加尔文 《基督教要义》",
+ "dir": "07_艾德勒书单/046_加尔文_基督教要义",
+ "texts": [
+  {
+   "id": "01",
+   "title": "加尔文：基督教要义 卷一（Institutes of the Christian Religion, Vol. 1 of 2）",
+   "status": "已获取",
+   "file": "text/01_加尔文：基督教要义_卷一（Institutes_of_the_Christian_Religion,_Vol._1_of_2）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/45001",
+   "note": "英译",
+   "cjk": 0,
+   "words": 320818
+  },
+  {
+   "id": "02",
+   "title": "加尔文：基督教要义 卷二（Institutes of the Christian Religion, Vol. 2 of 2）",
+   "status": "已获取",
+   "file": "text/02_加尔文：基督教要义_卷二（Institutes_of_the_Christian_Religion,_Vol._2_of_2）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/64392",
+   "note": "英译",
+   "cjk": 0,
+   "words": 321919
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "46. 加尔文 《基督教要义》",
+  "dir": "07_艾德勒书单/046_加尔文_基督教要义",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 45001,
+    "fm": {
+     "title": "加尔文：基督教要义 卷一（Institutes of the Christian Religion, Vol. 1 of 2）",
+     "author": "加尔文",
+     "edition": "Project Gutenberg #45001",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #45001；作者 1564 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英译"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 64392,
+    "fm": {
+     "title": "加尔文：基督教要义 卷二（Institutes of the Christian Religion, Vol. 2 of 2）",
+     "author": "加尔文",
+     "edition": "Project Gutenberg #64392",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #64392；作者 1564 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英译"
+    }
+   }
+  ]
+ }
+}

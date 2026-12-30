@@ -1,0 +1,86 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "76. 休谟 《人性论》《道德与政治论文集》《人类理智研究》",
+ "dir": "07_艾德勒书单/076_休谟_人性论·道德与政治论文集·人类理智研究",
+ "texts": [
+  {
+   "id": "01",
+   "title": "休谟：人性论（A Treatise of Human Nature）",
+   "status": "已获取",
+   "file": "text/01_休谟：人性论（A_Treatise_of_Human_Nature）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/4705",
+   "note": "英文",
+   "cjk": 0,
+   "words": 225657
+  },
+  {
+   "id": "02",
+   "title": "休谟：人类理智研究（An Enquiry Concerning Human Understanding）",
+   "status": "已获取",
+   "file": "text/02_休谟：人类理智研究（An_Enquiry_Concerning_Human_Understanding）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/9662",
+   "note": "英文",
+   "cjk": 0,
+   "words": 57213
+  },
+  {
+   "id": "03",
+   "title": "休谟：道德与政治论文集（Essays）",
+   "status": "已获取",
+   "file": "text/03_休谟：道德与政治论文集（Essays）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/36120",
+   "note": "英文",
+   "cjk": 0,
+   "words": 35494
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "76. 休谟 《人性论》《道德与政治论文集》《人类理智研究》",
+  "dir": "07_艾德勒书单/076_休谟_人性论·道德与政治论文集·人类理智研究",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 4705,
+    "fm": {
+     "title": "休谟：人性论（A Treatise of Human Nature）",
+     "author": "休谟",
+     "edition": "Project Gutenberg #4705",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #4705；作者 1776 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 9662,
+    "fm": {
+     "title": "休谟：人类理智研究（An Enquiry Concerning Human Understanding）",
+     "author": "休谟",
+     "edition": "Project Gutenberg #9662",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #9662；作者 1776 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "gutenberg",
+    "ebook": 36120,
+    "fm": {
+     "title": "休谟：道德与政治论文集（Essays）",
+     "author": "休谟",
+     "edition": "Project Gutenberg #36120",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #36120；作者 1776 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   }
+  ]
+ }
+}

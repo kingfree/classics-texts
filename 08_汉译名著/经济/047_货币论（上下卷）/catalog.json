@@ -1,0 +1,68 @@
+{
+ "stream": "08_汉译名著",
+ "book": "47. [英] 凯恩斯 货币论（上下卷）",
+ "dir": "08_汉译名著/经济/047_货币论（上下卷）",
+ "texts": [
+  {
+   "id": "01",
+   "title": "凯恩斯：货币论 上卷（A Treatise on Money, Vol. I，英文原著）",
+   "status": "已获取",
+   "file": "text/01_凯恩斯：货币论_上卷（A_Treatise_on_Money,_Vol._I，英文原著）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/in.ernet.dli.2015.45480/2015.45480.A-Treatise-On-Money--Vol1_djvu.txt",
+   "note": "英文原著，上卷",
+   "cjk": 0,
+   "words": 113339
+  },
+  {
+   "id": "02",
+   "title": "凯恩斯：货币论 下卷（A Treatise on Money, Vol. II，英文原著）",
+   "status": "已获取",
+   "file": "text/02_凯恩斯：货币论_下卷（A_Treatise_on_Money,_Vol._II，英文原著）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/in.ernet.dli.2015.30221/2015.30221.A-Treatise-On-Money-Vol-ii1930_djvu.txt",
+   "note": "英文原著，下卷",
+   "cjk": 0,
+   "words": 131590
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "47. [英] 凯恩斯 货币论（上下卷）",
+  "dir": "08_汉译名著/经济/047_货币论（上下卷）",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/in.ernet.dli.2015.45480/2015.45480.A-Treatise-On-Money--Vol1_djvu.txt",
+    "fmt": "txt",
+    "name": "in.ernet.dli.2015.45480",
+    "fm": {
+     "title": "凯恩斯：货币论 上卷（A Treatise on Money, Vol. I，英文原著）",
+     "author": "凯恩斯",
+     "edition": "1930 年初版 上卷（archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（作者 1946 年卒，逝世满 70 年（英/欧/日，2017 年起）；1930 年初版，美国出版满 95 年（2026 年起）；商务印书馆汉译本仍在版权保护期）",
+     "note": "英文原著，上卷"
+    },
+    "path": "（本地源件，未随库发布）（上下卷）\\sources\\url\\in.ernet.dli.2015.45480.txt"
+   },
+   {
+    "id": "02",
+    "kind": "txt",
+    "url": "https://archive.org/download/in.ernet.dli.2015.30221/2015.30221.A-Treatise-On-Money-Vol-ii1930_djvu.txt",
+    "fmt": "txt",
+    "name": "in.ernet.dli.2015.30221",
+    "fm": {
+     "title": "凯恩斯：货币论 下卷（A Treatise on Money, Vol. II，英文原著）",
+     "author": "凯恩斯",
+     "edition": "1930 年初版 下卷（archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（作者 1946 年卒，逝世满 70 年（英/欧/日，2017 年起）；1930 年初版，美国出版满 95 年（2026 年起）；商务印书馆汉译本仍在版权保护期）",
+     "note": "英文原著，下卷"
+    },
+    "path": "（本地源件，未随库发布）（上下卷）\\sources\\url\\in.ernet.dli.2015.30221.txt"
+   }
+  ]
+ }
+}

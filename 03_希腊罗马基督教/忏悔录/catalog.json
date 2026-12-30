@@ -1,0 +1,62 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "忏悔录",
+ "dir": "03_希腊罗马基督教/忏悔录",
+ "texts": [
+  {
+   "id": "01",
+   "title": "忏悔录（E. B. Pusey 译本）",
+   "status": "已获取",
+   "file": "text/01_忏悔录（E._B._Pusey_译本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/3296",
+   "note": "13 卷全译，牛津运动经典英译",
+   "cjk": 0,
+   "words": 111865
+  },
+  {
+   "id": "02",
+   "title": "Confessiones（拉丁文原本）",
+   "status": "已获取",
+   "file": "text/02_Confessiones（拉丁文原本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/33849",
+   "note": "拉丁文 13 卷原文",
+   "cjk": 0,
+   "words": 137891
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "忏悔录",
+  "dir": "03_希腊罗马基督教/忏悔录",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 3296,
+    "fm": {
+     "title": "忏悔录（E. B. Pusey 译本）",
+     "author": "奥古斯丁",
+     "edition": "Project Gutenberg #3296",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #3296，E. B. Pusey 译）",
+     "note": "13 卷全译，牛津运动经典英译"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 33849,
+    "fm": {
+     "title": "Confessiones（拉丁文原本）",
+     "author": "奥古斯丁",
+     "edition": "Project Gutenberg #33849",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #33849，拉丁文原本（无编译者））",
+     "note": "拉丁文 13 卷原文"
+    }
+   }
+  ]
+ }
+}

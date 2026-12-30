@@ -1,0 +1,64 @@
+{
+ "stream": "08_汉译名著",
+ "book": "63. [法] 伏尔泰 路易十四时代",
+ "dir": "08_汉译名著/历史地理/063_路易十四时代",
+ "texts": [
+  {
+   "id": "01",
+   "title": "路易十四时代 卷一（Siècle de Louis XIV, Tome I）",
+   "status": "已获取",
+   "file": "text/01_路易十四时代_卷一（Siècle_de_Louis_XIV,_Tome_I）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/68355",
+   "note": "法文原文",
+   "cjk": 0,
+   "words": 162338
+  },
+  {
+   "id": "02",
+   "title": "路易十四时代 卷二（Siècle de Louis XIV, Tome II）",
+   "status": "已获取",
+   "file": "text/02_路易十四时代_卷二（Siècle_de_Louis_XIV,_Tome_II）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/69631",
+   "note": "法文原文",
+   "cjk": 0,
+   "words": 176532
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "63. [法] 伏尔泰 路易十四时代",
+  "dir": "08_汉译名著/历史地理/063_路易十四时代",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 68355,
+    "fm": {
+     "title": "路易十四时代 卷一（Siècle de Louis XIV, Tome I）",
+     "author": "[法] 伏尔泰",
+     "edition": "法文原文（Beuchot 编《伏尔泰全集》卷十九），Project Gutenberg #68355",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg 电子本，开放获取；作者 1778 年卒，逝世满 70 年（英/欧/日）；译本/版本为 20 世纪 20 年代及以前出版，美国出版满 95 年）",
+     "note": "法文原文"
+    },
+    "note": "法文原文"
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 69631,
+    "fm": {
+     "title": "路易十四时代 卷二（Siècle de Louis XIV, Tome II）",
+     "author": "[法] 伏尔泰",
+     "edition": "法文原文（Beuchot 编《伏尔泰全集》卷二十），Project Gutenberg #69631",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg 电子本，开放获取；作者 1778 年卒，逝世满 70 年（英/欧/日）；译本/版本为 20 世纪 20 年代及以前出版，美国出版满 95 年）",
+     "note": "法文原文"
+    },
+    "note": "法文原文"
+   }
+  ]
+ }
+}

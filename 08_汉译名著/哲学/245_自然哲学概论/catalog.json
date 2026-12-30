@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "245. [德] 奥斯特瓦尔德 自然哲学概论",
+ "dir": "08_汉译名著/哲学/245_自然哲学概论",
+ "texts": [
+  {
+   "id": "01",
+   "title": "奥斯特瓦尔德：自然哲学概论（Natural Philosophy，英译）",
+   "status": "已获取",
+   "file": "text/01_奥斯特瓦尔德：自然哲学概论（Natural_Philosophy，英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/43791",
+   "note": "英译（1910）",
+   "cjk": 0,
+   "words": 48021
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "245. [德] 奥斯特瓦尔德 自然哲学概论",
+  "dir": "08_汉译名著/哲学/245_自然哲学概论",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 43791,
+    "fm": {
+     "title": "奥斯特瓦尔德：自然哲学概论（Natural Philosophy，英译）",
+     "author": "奥斯特瓦尔德",
+     "edition": "Project Gutenberg #43791",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #43791；作者 1932 年卒，逝世满 70 年（英/欧/日）；原著/初版 1910 年，美国出版满 95 年）",
+     "note": "英译（1910）"
+    }
+   }
+  ]
+ }
+}

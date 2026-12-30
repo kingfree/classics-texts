@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "227. [美] 杜威 哲学的改造",
+ "dir": "08_汉译名著/哲学/227_哲学的改造",
+ "texts": [
+  {
+   "id": "01",
+   "title": "杜威：哲学的改造（Reconstruction in Philosophy，英文原著）",
+   "status": "已获取",
+   "file": "text/01_杜威：哲学的改造（Reconstruction_in_Philosophy，英文原著）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/40089",
+   "note": "英文原著（1920）",
+   "cjk": 0,
+   "words": 50062
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "227. [美] 杜威 哲学的改造",
+  "dir": "08_汉译名著/哲学/227_哲学的改造",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 40089,
+    "fm": {
+     "title": "杜威：哲学的改造（Reconstruction in Philosophy，英文原著）",
+     "author": "杜威",
+     "edition": "Project Gutenberg #40089",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #40089；作者 1952 年卒，逝世满 70 年（英/欧/日）；原著/初版 1920 年，美国出版满 95 年）",
+     "note": "英文原著（1920）"
+    }
+   }
+  ]
+ }
+}

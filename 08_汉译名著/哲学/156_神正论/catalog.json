@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "156. [德] 莱布尼茨 神正论",
+ "dir": "08_汉译名著/哲学/156_神正论",
+ "texts": [
+  {
+   "id": "01",
+   "title": "莱布尼茨：神正论（Theodicy，Huggard 英译）",
+   "status": "已获取",
+   "file": "text/01_莱布尼茨：神正论（Theodicy，Huggard_英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/17147",
+   "note": "英译",
+   "cjk": 0,
+   "words": 186909
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "156. [德] 莱布尼茨 神正论",
+  "dir": "08_汉译名著/哲学/156_神正论",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 17147,
+    "fm": {
+     "title": "莱布尼茨：神正论（Theodicy，Huggard 英译）",
+     "author": "莱布尼茨",
+     "edition": "Project Gutenberg #17147",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #17147；作者 1716 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 30 年代及以前出版），美国出版满 95 年）",
+     "note": "英译"
+    }
+   }
+  ]
+ }
+}

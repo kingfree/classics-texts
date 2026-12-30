@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "45. [美] 罗斯托夫采夫 罗马帝国社会经济史（上下册）",
+ "dir": "08_汉译名著/经济/045_罗马帝国社会经济史（上下册）",
+ "texts": [
+  {
+   "id": "01",
+   "title": "罗斯托夫采夫：罗马帝国社会经济史（The Social and Economic History of the Roman Empire，英文原著）",
+   "status": "已获取",
+   "file": "text/01_罗斯托夫采夫：罗马帝国社会经济史（The_Social_and_Economic_History_of_the_Roman_Empire，英文原著）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/in.ernet.dli.2015.283766/2015.283766.The-Social_djvu.txt",
+   "note": "英文原著",
+   "cjk": 0,
+   "words": 321536
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "45. [美] 罗斯托夫采夫 罗马帝国社会经济史（上下册）",
+  "dir": "08_汉译名著/经济/045_罗马帝国社会经济史（上下册）",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/in.ernet.dli.2015.283766/2015.283766.The-Social_djvu.txt",
+    "fmt": "txt",
+    "name": "in.ernet.dli.2015.283766",
+    "fm": {
+     "title": "罗斯托夫采夫：罗马帝国社会经济史（The Social and Economic History of the Roman Empire，英文原著）",
+     "author": "罗斯托夫采夫",
+     "edition": "1926 年初版（archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（作者 1952 年卒，逝世满 70 年（英/欧，2023 年起）；1926 年初版，美国出版满 95 年（2022 年起））",
+     "note": "英文原著"
+    },
+    "path": "（本地源件，未随库发布）（上下册）\\sources\\url\\in.ernet.dli.2015.283766.txt"
+   }
+  ]
+ }
+}

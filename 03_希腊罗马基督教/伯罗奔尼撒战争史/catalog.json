@@ -1,0 +1,90 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "伯罗奔尼撒战争史",
+ "dir": "03_希腊罗马基督教/伯罗奔尼撒战争史",
+ "texts": [
+  {
+   "id": "01",
+   "title": "伯罗奔尼撒战争史（Richard Crawley 译本）",
+   "status": "已获取",
+   "file": "text/01_伯罗奔尼撒战争史（Richard_Crawley_译本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/7142",
+   "note": "全 8 卷，1874 年英译",
+   "cjk": 0,
+   "words": 205057
+  },
+  {
+   "id": "02",
+   "title": "伯罗奔尼撒战争史（Benjamin Jowett 译本，卷一）",
+   "status": "已获取",
+   "file": "text/02_伯罗奔尼撒战争史（Benjamin_Jowett_译本，卷一）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/thucydidestransl01thuc/thucydidestransl01thuc_djvu.txt",
+   "note": "卷一：绪论与第 1–3 卷；OCR 纯文本",
+   "cjk": 0,
+   "words": 131863
+  },
+  {
+   "id": "03",
+   "title": "伯罗奔尼撒战争史（Benjamin Jowett 译本，卷二）",
+   "status": "已获取",
+   "file": "text/03_伯罗奔尼撒战争史（Benjamin_Jowett_译本，卷二）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/thucydidestransl02thuc/thucydidestransl02thuc_djvu.txt",
+   "note": "卷二：第 4–8 卷及索引；OCR 纯文本",
+   "cjk": 0,
+   "words": 190002
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "伯罗奔尼撒战争史",
+  "dir": "03_希腊罗马基督教/伯罗奔尼撒战争史",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 7142,
+    "fm": {
+     "title": "伯罗奔尼撒战争史（Richard Crawley 译本）",
+     "author": "修昔底德",
+     "edition": "Project Gutenberg #7142",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #7142，Richard Crawley 译）",
+     "note": "全 8 卷，1874 年英译"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "url",
+    "url": "https://archive.org/download/thucydidestransl01thuc/thucydidestransl01thuc_djvu.txt",
+    "fmt": "txt",
+    "name": "jowett_thucydides_vol1",
+    "fm": {
+     "title": "伯罗奔尼撒战争史（Benjamin Jowett 译本，卷一）",
+     "author": "修昔底德",
+     "edition": "archive.org 扫描本（1900 重印，1881 初版）",
+     "source": "archive.org",
+     "license": "公有领域（archive.org 扫描本，Benjamin Jowett 译）",
+     "note": "卷一：绪论与第 1–3 卷；OCR 纯文本"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "url",
+    "url": "https://archive.org/download/thucydidestransl02thuc/thucydidestransl02thuc_djvu.txt",
+    "fmt": "txt",
+    "name": "jowett_thucydides_vol2",
+    "fm": {
+     "title": "伯罗奔尼撒战争史（Benjamin Jowett 译本，卷二）",
+     "author": "修昔底德",
+     "edition": "archive.org 扫描本（1900 重印，1881 初版）",
+     "source": "archive.org",
+     "license": "公有领域（archive.org 扫描本，Benjamin Jowett 译）",
+     "note": "卷二：第 4–8 卷及索引；OCR 纯文本"
+    }
+   }
+  ]
+ }
+}

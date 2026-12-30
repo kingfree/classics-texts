@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "70. [法] 巴斯夏 经济和谐论 .",
+ "dir": "08_汉译名著/经济/070_经济和谐论",
+ "texts": [
+  {
+   "id": "01",
+   "title": "巴斯夏：经济和谐论（Harmonies of Political Economy，英译）",
+   "status": "已获取",
+   "file": "text/01_巴斯夏：经济和谐论（Harmonies_of_Political_Economy，英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/45002",
+   "note": "原文为法文；此据 19 世纪英译",
+   "cjk": 0,
+   "words": 231881
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "70. [法] 巴斯夏 经济和谐论 .",
+  "dir": "08_汉译名著/经济/070_经济和谐论",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 45002,
+    "fm": {
+     "title": "巴斯夏：经济和谐论（Harmonies of Political Economy，英译）",
+     "author": "巴斯夏",
+     "edition": "英译 Patrick James Stirling（Project Gutenberg 校本）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（作者 1850 年卒；英译 19 世纪出版，美国出版满 95 年）",
+     "note": "原文为法文；此据 19 世纪英译"
+    }
+   }
+  ]
+ }
+}

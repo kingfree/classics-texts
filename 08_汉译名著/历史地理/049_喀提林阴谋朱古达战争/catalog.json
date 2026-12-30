@@ -1,0 +1,64 @@
+{
+ "stream": "08_汉译名著",
+ "book": "49. [古罗马] 撒路斯提乌斯 喀提林阴谋 朱古达战争",
+ "dir": "08_汉译名著/历史地理/049_喀提林阴谋朱古达战争",
+ "texts": [
+  {
+   "id": "01",
+   "title": "喀提林阴谋·朱古达战争（Conspiracy of Catiline and the Jugurthine War）",
+   "status": "已获取",
+   "file": "text/01_喀提林阴谋·朱古达战争（Conspiracy_of_Catiline_and_the_Jugurthine_War）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/7990",
+   "note": "英译全本",
+   "cjk": 0,
+   "words": 91254
+  },
+  {
+   "id": "02",
+   "title": "喀提林阴谋·朱古达战争 拉丁文原文（C. Sallusti Crispi De Bello Catilinario et Jugurthino）",
+   "status": "已获取",
+   "file": "text/02_喀提林阴谋·朱古达战争_拉丁文原文（C._Sallusti_Crispi_De_Bello_Catilinario_et_Jugurthino）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/7402",
+   "note": "拉丁文原文",
+   "cjk": 0,
+   "words": 69015
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "49. [古罗马] 撒路斯提乌斯 喀提林阴谋 朱古达战争",
+  "dir": "08_汉译名著/历史地理/049_喀提林阴谋朱古达战争",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 7990,
+    "fm": {
+     "title": "喀提林阴谋·朱古达战争（Conspiracy of Catiline and the Jugurthine War）",
+     "author": "[古罗马] 撒路斯提乌斯",
+     "edition": "英译（J. S. Watson 译），Project Gutenberg #7990",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg 电子本，开放获取；古代作品，作者逝世逾两千年，各法域均属公有领域）",
+     "note": "英译全本"
+    },
+    "note": "英译全本"
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 7402,
+    "fm": {
+     "title": "喀提林阴谋·朱古达战争 拉丁文原文（C. Sallusti Crispi De Bello Catilinario et Jugurthino）",
+     "author": "[古罗马] 撒路斯提乌斯",
+     "edition": "拉丁文原文（L. Schmitz 编注），Project Gutenberg #7402",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg 电子本，开放获取；古代作品，作者逝世逾两千年，各法域均属公有领域）",
+     "note": "拉丁文原文"
+    },
+    "note": "拉丁文原文"
+   }
+  ]
+ }
+}

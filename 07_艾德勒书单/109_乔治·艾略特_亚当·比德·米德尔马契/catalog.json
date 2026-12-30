@@ -1,0 +1,62 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "109. 乔治·艾略特 《亚当·比德》《米德尔马契》",
+ "dir": "07_艾德勒书单/109_乔治·艾略特_亚当·比德·米德尔马契",
+ "texts": [
+  {
+   "id": "01",
+   "title": "乔治·艾略特：米德尔马契（Middlemarch）",
+   "status": "已获取",
+   "file": "text/01_乔治·艾略特：米德尔马契（Middlemarch）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/145",
+   "note": "英文",
+   "cjk": 0,
+   "words": 321947
+  },
+  {
+   "id": "02",
+   "title": "乔治·艾略特：亚当·比德（Adam Bede）",
+   "status": "已获取",
+   "file": "text/02_乔治·艾略特：亚当·比德（Adam_Bede）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/507",
+   "note": "英文",
+   "cjk": 0,
+   "words": 221344
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "109. 乔治·艾略特 《亚当·比德》《米德尔马契》",
+  "dir": "07_艾德勒书单/109_乔治·艾略特_亚当·比德·米德尔马契",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 145,
+    "fm": {
+     "title": "乔治·艾略特：米德尔马契（Middlemarch）",
+     "author": "乔治·艾略特",
+     "edition": "Project Gutenberg #145",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #145；作者 1880 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 507,
+    "fm": {
+     "title": "乔治·艾略特：亚当·比德（Adam Bede）",
+     "author": "乔治·艾略特",
+     "edition": "Project Gutenberg #507",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #507；作者 1880 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   }
+  ]
+ }
+}

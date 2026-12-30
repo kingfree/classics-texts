@@ -1,0 +1,88 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "65. 牛顿 《自然哲学的数学原理》《光学》",
+ "dir": "07_艾德勒书单/065_牛顿_自然哲学的数学原理·光学",
+ "texts": [
+  {
+   "id": "01",
+   "title": "牛顿：自然哲学的数学原理 拉丁文原文（Philosophiae Naturalis Principia Mathematica）",
+   "status": "已获取",
+   "file": "text/01_牛顿：自然哲学的数学原理_拉丁文原文（Philosophiae_Naturalis_Principia_Mathematica）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/28233",
+   "note": "拉丁文原文",
+   "cjk": 0,
+   "words": 117736
+  },
+  {
+   "id": "02",
+   "title": "牛顿：自然哲学的数学原理 英译（Newton's Principia: The mathematical principles of natural philosophy）",
+   "status": "已获取",
+   "file": "text/02_牛顿：自然哲学的数学原理_英译（Newton's_Principia__The_mathematical_principles_of_natural_philosophy）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/cache/epub/76404/pg76404-images.html",
+   "note": "Gutenberg #76404 仅提供 HTML（ebook 页无 txt），经 url 通道转换",
+   "cjk": 0,
+   "words": 264053
+  },
+  {
+   "id": "03",
+   "title": "牛顿：光学（Opticks）",
+   "status": "已获取",
+   "file": "text/03_牛顿：光学（Opticks）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/33504",
+   "note": "英文",
+   "cjk": 0,
+   "words": 98878
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "65. 牛顿 《自然哲学的数学原理》《光学》",
+  "dir": "07_艾德勒书单/065_牛顿_自然哲学的数学原理·光学",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 28233,
+    "fm": {
+     "title": "牛顿：自然哲学的数学原理 拉丁文原文（Philosophiae Naturalis Principia Mathematica）",
+     "author": "牛顿",
+     "edition": "Project Gutenberg #28233",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #28233；作者 1727 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "拉丁文原文"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "url",
+    "url": "https://www.gutenberg.org/cache/epub/76404/pg76404-images.html",
+    "fmt": "html",
+    "name": "pg76404",
+    "fm": {
+     "title": "牛顿：自然哲学的数学原理 英译（Newton's Principia: The mathematical principles of natural philosophy）",
+     "author": "牛顿",
+     "edition": "Project Gutenberg #76404（HTML 版）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #76404；作者 1727 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "Gutenberg #76404 仅提供 HTML（ebook 页无 txt），经 url 通道转换"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "gutenberg",
+    "ebook": 33504,
+    "fm": {
+     "title": "牛顿：光学（Opticks）",
+     "author": "牛顿",
+     "edition": "Project Gutenberg #33504",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #33504；作者 1727 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   }
+  ]
+ }
+}

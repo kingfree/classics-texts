@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "51. [德] 费尔巴哈 基督教的本质",
+ "dir": "08_汉译名著/哲学/051_基督教的本质",
+ "texts": [
+  {
+   "id": "01",
+   "title": "费尔巴哈：基督教的本质（The Essence of Christianity，George Eliot 英译）",
+   "status": "已获取",
+   "file": "text/01_费尔巴哈：基督教的本质（The_Essence_of_Christianity，George_Eliot_英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/47025",
+   "note": "英译（1854）",
+   "cjk": 0,
+   "words": 147510
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "51. [德] 费尔巴哈 基督教的本质",
+  "dir": "08_汉译名著/哲学/051_基督教的本质",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 47025,
+    "fm": {
+     "title": "费尔巴哈：基督教的本质（The Essence of Christianity，George Eliot 英译）",
+     "author": "费尔巴哈",
+     "edition": "Project Gutenberg #47025",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #47025；作者 1872 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 30 年代及以前出版），美国出版满 95 年）",
+     "note": "英译（1854）"
+    }
+   }
+  ]
+ }
+}

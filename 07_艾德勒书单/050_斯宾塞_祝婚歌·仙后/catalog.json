@@ -1,0 +1,84 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "50. 斯宾塞 《祝婚歌》《仙后》",
+ "dir": "07_艾德勒书单/050_斯宾塞_祝婚歌·仙后",
+ "texts": [
+  {
+   "id": "01",
+   "title": "斯宾塞：仙后 卷一至三（Spenser's Faerie Queene, Vol. 1 of 2: Books I-III）",
+   "status": "已获取",
+   "file": "text/01_斯宾塞：仙后_卷一至三（Spenser's_Faerie_Queene,_Vol._1_of_2__Books_I-III）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/70717",
+   "note": "英诗",
+   "cjk": 0,
+   "words": 154390
+  },
+  {
+   "id": "02",
+   "title": "斯宾塞：仙后 卷四至七（Spenser's Faerie Queene, Vol. 2 of 2: Books IV-VII）",
+   "status": "已获取",
+   "file": "text/02_斯宾塞：仙后_卷四至七（Spenser's_Faerie_Queene,_Vol._2_of_2__Books_IV-VII）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/72698",
+   "note": "英诗",
+   "cjk": 0,
+   "words": 153100
+  },
+  {
+   "id": "03",
+   "title": "斯宾塞 《祝婚歌》《仙后》（未获取部分）",
+   "status": "未获取（《祝婚词》Gutenberg 未检出）",
+   "file": "",
+   "source": "Project Gutenberg",
+   "note": "Gutenberg（Epithalamion Spenser 无结果）；已抓《仙后》全七卷",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "50. 斯宾塞 《祝婚歌》《仙后》",
+  "dir": "07_艾德勒书单/050_斯宾塞_祝婚歌·仙后",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 70717,
+    "fm": {
+     "title": "斯宾塞：仙后 卷一至三（Spenser's Faerie Queene, Vol. 1 of 2: Books I-III）",
+     "author": "斯宾塞",
+     "edition": "Project Gutenberg #70717",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #70717；作者 1599 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英诗"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 72698,
+    "fm": {
+     "title": "斯宾塞：仙后 卷四至七（Spenser's Faerie Queene, Vol. 2 of 2: Books IV-VII）",
+     "author": "斯宾塞",
+     "edition": "Project Gutenberg #72698",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #72698；作者 1599 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英诗"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "manual",
+    "status": "未获取（《祝婚词》Gutenberg 未检出）",
+    "fm": {
+     "title": "斯宾塞 《祝婚歌》《仙后》（未获取部分）",
+     "author": "斯宾塞",
+     "source": "Project Gutenberg",
+     "note": "Gutenberg（Epithalamion Spenser 无结果）；已抓《仙后》全七卷"
+    },
+    "note": "Gutenberg（Epithalamion Spenser 无结果）；已抓《仙后》全七卷"
+   }
+  ]
+ }
+}

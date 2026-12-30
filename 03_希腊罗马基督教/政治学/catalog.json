@@ -1,0 +1,86 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "政治学",
+ "dir": "03_希腊罗马基督教/政治学",
+ "texts": [
+  {
+   "id": "01",
+   "title": "政治学（William Ellis 译本）",
+   "status": "已获取",
+   "file": "text/01_政治学（William_Ellis_译本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/6762",
+   "note": "1778 年英译本，8 卷",
+   "cjk": 0,
+   "words": 101676
+  },
+  {
+   "id": "02",
+   "title": "政治学（Benjamin Jowett 译本）",
+   "status": "已获取",
+   "file": "text/02_政治学（Benjamin_Jowett_译本）.md",
+   "source": "Internet Classics Archive（MIT）",
+   "url": "",
+   "note": "8 卷全译，由 8 卷 HTML 合并为纯文本",
+   "cjk": 0,
+   "words": 85904
+  },
+  {
+   "id": "03",
+   "title": "政治学（希腊文原文，Perseus 校本）",
+   "status": "已获取",
+   "file": "text/03_政治学（希腊文原文，Perseus_校本）.md",
+   "source": "Perseus Digital Library",
+   "url": "",
+   "note": "8 卷希腊文原文；TEI XML 转为纯文本",
+   "cjk": 0,
+   "words": 3
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "政治学",
+  "dir": "03_希腊罗马基督教/政治学",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 6762,
+    "fm": {
+     "title": "政治学（William Ellis 译本）",
+     "author": "亚里士多德",
+     "edition": "Project Gutenberg #6762",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #6762，William Ellis 译）",
+     "note": "1778 年英译本，8 卷"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "txt",
+    "path": "03_希腊罗马基督教/政治学/sources/jowett_politics_mit.txt",
+    "fm": {
+     "title": "政治学（Benjamin Jowett 译本）",
+     "author": "亚里士多德",
+     "edition": "Internet Classics Archive（MIT），Jowett 1885 译本",
+     "source": "Internet Classics Archive（MIT）",
+     "license": "公有领域（Benjamin Jowett 译，1885）",
+     "note": "8 卷全译，由 8 卷 HTML 合并为纯文本"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "txt",
+    "path": "03_希腊罗马基督教/政治学/sources/perseus_politics_grc.txt",
+    "fm": {
+     "title": "政治学（希腊文原文，Perseus 校本）",
+     "author": "亚里士多德",
+     "edition": "Perseus Digital Library（canonical-greekLit: tlg0086.tlg035）",
+     "source": "Perseus Digital Library",
+     "license": "CC BY-SA 3.0（Perseus Digital Library，古希腊文校本）",
+     "note": "8 卷希腊文原文；TEI XML 转为纯文本"
+    }
+   }
+  ]
+ }
+}

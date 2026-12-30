@@ -1,0 +1,62 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "90. 柯勒律治 诗（《忽必烈汗》《古舟子咏》）《文学传记》",
+ "dir": "07_艾德勒书单/090_柯勒律治_诗忽必烈汗·古舟子咏文学传记",
+ "texts": [
+  {
+   "id": "01",
+   "title": "柯勒律治诗全集（The Complete Poetical Works of Samuel Taylor Coleridge, Vol 1 and 2）",
+   "status": "已获取",
+   "file": "text/01_柯勒律治诗全集（The_Complete_Poetical_Works_of_Samuel_Taylor_Coleridge,_Vol_1_and_2）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/29090",
+   "note": "含《忽必烈汗》《古舟子咏》",
+   "cjk": 0,
+   "words": 380551
+  },
+  {
+   "id": "02",
+   "title": "柯勒律治：文学传记（Biographia Literaria）",
+   "status": "已获取",
+   "file": "text/02_柯勒律治：文学传记（Biographia_Literaria）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/6081",
+   "note": "英文",
+   "cjk": 0,
+   "words": 139191
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "90. 柯勒律治 诗（《忽必烈汗》《古舟子咏》）《文学传记》",
+  "dir": "07_艾德勒书单/090_柯勒律治_诗忽必烈汗·古舟子咏文学传记",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 29090,
+    "fm": {
+     "title": "柯勒律治诗全集（The Complete Poetical Works of Samuel Taylor Coleridge, Vol 1 and 2）",
+     "author": "柯勒律治",
+     "edition": "Project Gutenberg #29090",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #29090；作者 1834 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "含《忽必烈汗》《古舟子咏》"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 6081,
+    "fm": {
+     "title": "柯勒律治：文学传记（Biographia Literaria）",
+     "author": "柯勒律治",
+     "edition": "Project Gutenberg #6081",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #6081；作者 1834 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   }
+  ]
+ }
+}

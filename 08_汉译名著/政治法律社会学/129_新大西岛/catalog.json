@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "129_新大西岛",
+ "dir": "08_汉译名著/政治法律社会学/129_新大西岛",
+ "texts": [
+  {
+   "id": "01",
+   "title": "培根：新大西岛（New Atlantis，英文原文）",
+   "status": "已获取",
+   "file": "text/01_培根：新大西岛（New_Atlantis，英文原文）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/2434",
+   "note": "",
+   "cjk": 0,
+   "words": 15706
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "129_新大西岛",
+  "dir": "08_汉译名著/政治法律社会学/129_新大西岛",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 2434,
+    "fm": {
+     "title": "培根：新大西岛（New Atlantis，英文原文）",
+     "author": "[英] 弗·培根",
+     "edition": "1627 年英文原刊本",
+     "source": "Project Gutenberg",
+     "license": "公有领域：作者逝世逾 70 年（英/欧/日），出版满 95 年（美国），逝世逾 50 年（中国口径）；Project Gutenberg 公有领域电子书",
+     "note": ""
+    }
+   }
+  ]
+ }
+}

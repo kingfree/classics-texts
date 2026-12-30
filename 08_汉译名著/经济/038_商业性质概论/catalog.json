@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "38. [爱尔兰] 坎蒂隆 商业性质概论",
+ "dir": "08_汉译名著/经济/038_商业性质概论",
+ "texts": [
+  {
+   "id": "01",
+   "title": "坎蒂隆：商业性质概论（Essai sur la nature du commerce en général，法文原文）",
+   "status": "已获取",
+   "file": "text/01_坎蒂隆：商业性质概论（Essai_sur_la_nature_du_commerce_en_général，法文原文）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/62318",
+   "note": "法文原文",
+   "cjk": 0,
+   "words": 57544
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "38. [爱尔兰] 坎蒂隆 商业性质概论",
+  "dir": "08_汉译名著/经济/038_商业性质概论",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 62318,
+    "fm": {
+     "title": "坎蒂隆：商业性质概论（Essai sur la nature du commerce en général，法文原文）",
+     "author": "理查德·坎蒂隆",
+     "edition": "法文原著（Higgs 编校本，Project Gutenberg）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（作者 1734 年卒；法文原著 1755 年出版，美国出版满 95 年）",
+     "note": "法文原文"
+    }
+   }
+  ]
+ }
+}

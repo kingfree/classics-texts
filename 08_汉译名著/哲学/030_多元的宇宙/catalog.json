@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "30. [美] 威廉·詹姆士 多元的宇宙",
+ "dir": "08_汉译名著/哲学/030_多元的宇宙",
+ "texts": [
+  {
+   "id": "01",
+   "title": "威廉·詹姆斯：多元的宇宙（A Pluralistic Universe，英译）",
+   "status": "已获取",
+   "file": "text/01_威廉·詹姆斯：多元的宇宙（A_Pluralistic_Universe，英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/11984",
+   "note": "英文原著（1909）",
+   "cjk": 0,
+   "words": 74146
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "30. [美] 威廉·詹姆士 多元的宇宙",
+  "dir": "08_汉译名著/哲学/030_多元的宇宙",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 11984,
+    "fm": {
+     "title": "威廉·詹姆斯：多元的宇宙（A Pluralistic Universe，英译）",
+     "author": "威廉·詹姆斯",
+     "edition": "Project Gutenberg #11984",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #11984；作者 1910 年卒，逝世满 70 年（英/欧/日）；原著/初版 1909 年，美国出版满 95 年）",
+     "note": "英文原著（1909）"
+    }
+   }
+  ]
+ }
+}

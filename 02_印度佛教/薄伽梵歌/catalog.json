@@ -1,0 +1,162 @@
+{
+ "stream": "02_印度佛教",
+ "book": "薄伽梵歌",
+ "dir": "02_印度佛教/薄伽梵歌",
+ "texts": [
+  {
+   "id": "01",
+   "title": "The Song Celestial; or, Bhagavad-Gîtâ（Edwin Arnold 英译）",
+   "status": "已获取",
+   "file": "text/01_The_Song_Celestial;_or,_Bhagavad-Gîtâ（Edwin_Arnold_英译）.md",
+   "source": "Project Gutenberg #2388",
+   "url": "https://www.gutenberg.org/ebooks/2388",
+   "note": "18 章诗体英译；另见《摩诃婆罗多》第 2 卷（#15475）Bhishma Parva 内嵌入的 Ganguli 散文译本",
+   "cjk": 0,
+   "words": 20221
+  },
+  {
+   "id": "02",
+   "title": "薄伽梵歌中文译本（徐梵澄《薄伽梵歌论》、黄宝生译等）",
+   "status": "未下载（现代译本，版权保护）",
+   "file": "",
+   "source": "商务印书馆 / 中国社会科学出版社",
+   "note": "现代中文译本受版权保护，仅登记",
+   "cjk": 0,
+   "words": 0
+  },
+  {
+   "id": "03",
+   "title": "Bhagavadgītā（薄伽梵歌，BORI 精校本梵文）",
+   "status": "已获取",
+   "file": "text/03_Bhagavadgītā（薄伽梵歌，BORI_精校本梵文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhgce__u.htm",
+   "note": "GRETIL 文件：1_sanskr/2_epic/mbh/ext/bhgce__u.htm；依 BORI 精校本之《薄伽梵歌》原文 700 頌",
+   "cjk": 0,
+   "words": 19592
+  },
+  {
+   "id": "04",
+   "title": "Bhagavadgītā with the commentary ascribed to Śaṃkara（薄伽梵歌·商羯羅注，第 1–17 章，梵文）",
+   "status": "已获取",
+   "file": "text/04_Bhagavadgītā_with_the_commentary_ascribed_to_Śaṃkara（薄伽梵歌·商羯羅注，第_1–17_章，梵文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_bhagavadgItA-comm.txt",
+   "note": "GRETIL 文件：sa_bhagavadgItA-comm.txt；註疏本（1–17 章）",
+   "cjk": 0,
+   "words": 77442
+  },
+  {
+   "id": "05",
+   "title": "Bhagavadgītā with the commentaries of Śrīdhara, Madhusūdana, Viśvanātha and Baladeva（薄伽梵歌四家注，梵文）",
+   "status": "已获取",
+   "file": "text/05_Bhagavadgītā_with_the_commentaries_of_Śrīdhara,_Madhusūdana,_Viśvanātha_and_Baladeva（薄伽梵歌四家注，梵文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_bhagavadgItA-4comm.txt",
+   "note": "GRETIL 文件：sa_bhagavadgItA-4comm.txt；四家註疏合本",
+   "cjk": 0,
+   "words": 305528
+  },
+  {
+   "id": "06",
+   "title": "Rāmānuja: Bhagavadgītābhāṣya（薄伽梵歌註，羅摩奴闍，梵文）",
+   "status": "已获取",
+   "file": "text/06_Rāmānuja__Bhagavadgītābhāṣya（薄伽梵歌註，羅摩奴闍，梵文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_rAmAnuja-bhagavadgItAbhASya.txt",
+   "note": "GRETIL 文件：sa_rAmAnuja-bhagavadgItAbhASya.txt；羅摩奴闍《薄伽梵歌註》（ANALYTIC TEXT VERSION，BHELA conventions）",
+   "cjk": 0,
+   "words": 70276
+  }
+ ],
+ "manifest": {
+  "stream": "02_印度佛教",
+  "book": "薄伽梵歌",
+  "dir": "02_印度佛教/薄伽梵歌",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 2388,
+    "fm": {
+     "title": "The Song Celestial; or, Bhagavad-Gîtâ（Edwin Arnold 英译）",
+     "author": "Sir Edwin Arnold 译",
+     "edition": "Truslove, Hanson & Comba, 1900",
+     "source": "Project Gutenberg #2388",
+     "license": "公有领域（Project Gutenberg）",
+     "note": "18 章诗体英译；另见《摩诃婆罗多》第 2 卷（#15475）Bhishma Parva 内嵌入的 Ganguli 散文译本"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "manual",
+    "status": "未下载（现代译本，版权保护）",
+    "fm": {
+     "title": "薄伽梵歌中文译本（徐梵澄《薄伽梵歌论》、黄宝生译等）",
+     "source": "商务印书馆 / 中国社会科学出版社"
+    },
+    "note": "现代中文译本受版权保护，仅登记"
+   },
+   {
+    "id": "03",
+    "kind": "url",
+    "url": "http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhgce__u.htm",
+    "fmt": "html",
+    "name": "gretil_bhagavadgita_ce",
+    "fm": {
+     "title": "Bhagavadgītā（薄伽梵歌，BORI 精校本梵文）",
+     "author": "佚名（《摩訶婆羅多》第六篇 Bhīṣmaparvan 之 23–40 章）",
+     "edition": "BORI 精校本《摩訶婆羅多》；Muneo Tokunaga 錄入、John Smith 校訂，GRETIL 修訂版（UTF-8）",
+     "source": "GRETIL",
+     "license": "GRETIL 收录；文件声明「COPYRIGHT AND TERMS OF USAGE AS FOR SOURCE FILE」（底本：BORI 精校本《摩訶婆羅多》，Tokunaga 录入、Smith 校订），仅供学术参考，需注明出处",
+     "note": "GRETIL 文件：1_sanskr/2_epic/mbh/ext/bhgce__u.htm；依 BORI 精校本之《薄伽梵歌》原文 700 頌"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "url",
+    "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_bhagavadgItA-comm.txt",
+    "fmt": "txt",
+    "name": "gretil_bhagavadgita_shankara",
+    "fm": {
+     "title": "Bhagavadgītā with the commentary ascribed to Śaṃkara（薄伽梵歌·商羯羅注，第 1–17 章，梵文）",
+     "author": "商羯羅（Śaṃkara，傳）",
+     "edition": "Gaudiya Grantha Mandira 錄入（legacy: bhgsbh_u.htm）",
+     "note": "GRETIL 文件：sa_bhagavadgItA-comm.txt；註疏本（1–17 章）",
+     "source": "GRETIL",
+     "license": "CC BY-NC-SA 4.0（Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International；GRETIL 纯文本文件头部 Licence 声明）"
+    }
+   },
+   {
+    "id": "05",
+    "kind": "url",
+    "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_bhagavadgItA-4comm.txt",
+    "fmt": "txt",
+    "name": "gretil_bhagavadgita_4comm",
+    "fm": {
+     "title": "Bhagavadgītā with the commentaries of Śrīdhara, Madhusūdana, Viśvanātha and Baladeva（薄伽梵歌四家注，梵文）",
+     "author": "Śrīdhara、Madhusūdana、Viśvanātha、Baladeva",
+     "edition": "Gaudiya Grantha Mandira 錄入（legacy: bhg4c__u.htm）",
+     "note": "GRETIL 文件：sa_bhagavadgItA-4comm.txt；四家註疏合本",
+     "source": "GRETIL",
+     "license": "CC BY-NC-SA 4.0（Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International；GRETIL 纯文本文件头部 Licence 声明）"
+    }
+   },
+   {
+    "id": "06",
+    "kind": "url",
+    "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_rAmAnuja-bhagavadgItAbhASya.txt",
+    "fmt": "txt",
+    "name": "gretil_bhagavadgita_ramanuja",
+    "fm": {
+     "title": "Rāmānuja: Bhagavadgītābhāṣya（薄伽梵歌註，羅摩奴闍，梵文）",
+     "author": "Rāmānuja（羅摩奴闍）",
+     "edition": "Sadanori Ishitobi 校錄（legacy: ramgbhau.htm）",
+     "note": "GRETIL 文件：sa_rAmAnuja-bhagavadgItAbhASya.txt；羅摩奴闍《薄伽梵歌註》（ANALYTIC TEXT VERSION，BHELA conventions）",
+     "source": "GRETIL",
+     "license": "CC BY-NC-SA 4.0（Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International；GRETIL 纯文本文件头部 Licence 声明）"
+    }
+   }
+  ]
+ }
+}

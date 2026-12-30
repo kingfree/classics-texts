@@ -1,0 +1,62 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "115. 马克·吐温 《哈克贝利·费恩历险记》《神秘的陌生人》",
+ "dir": "07_艾德勒书单/115_马克·吐温_哈克贝利·费恩历险记·神秘的陌生人",
+ "texts": [
+  {
+   "id": "01",
+   "title": "马克·吐温：哈克贝利·费恩历险记（Adventures of Huckleberry Finn）",
+   "status": "已获取",
+   "file": "text/01_马克·吐温：哈克贝利·费恩历险记（Adventures_of_Huckleberry_Finn）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/76",
+   "note": "英文",
+   "cjk": 0,
+   "words": 116563
+  },
+  {
+   "id": "02",
+   "title": "马克·吐温：神秘的陌生人及其他故事（The Mysterious Stranger, and Other Stories）",
+   "status": "已获取",
+   "file": "text/02_马克·吐温：神秘的陌生人及其他故事（The_Mysterious_Stranger,_and_Other_Stories）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/3186",
+   "note": "英文",
+   "cjk": 0,
+   "words": 41365
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "115. 马克·吐温 《哈克贝利·费恩历险记》《神秘的陌生人》",
+  "dir": "07_艾德勒书单/115_马克·吐温_哈克贝利·费恩历险记·神秘的陌生人",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 76,
+    "fm": {
+     "title": "马克·吐温：哈克贝利·费恩历险记（Adventures of Huckleberry Finn）",
+     "author": "马克·吐温",
+     "edition": "Project Gutenberg #76",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #76；作者 1910 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 3186,
+    "fm": {
+     "title": "马克·吐温：神秘的陌生人及其他故事（The Mysterious Stranger, and Other Stories）",
+     "author": "马克·吐温",
+     "edition": "Project Gutenberg #3186",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #3186；作者 1910 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   }
+  ]
+ }
+}

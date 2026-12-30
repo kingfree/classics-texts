@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "15. [英] 马歇尔 经济学原理（上下卷）",
+ "dir": "08_汉译名著/经济/015_经济学原理（上下卷）",
+ "texts": [
+  {
+   "id": "01",
+   "title": "马歇尔：经济学原理（Principles of Economics，第 8 版，英文原著）",
+   "status": "已获取",
+   "file": "text/01_马歇尔：经济学原理（Principles_of_Economics，第_8_版，英文原著）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/in.ernet.dli.2015.149776/2015.149776.Principles-Of-Economics-Ed-8th_djvu.txt",
+   "note": "英文原著",
+   "cjk": 0,
+   "words": 392133
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "15. [英] 马歇尔 经济学原理（上下卷）",
+  "dir": "08_汉译名著/经济/015_经济学原理（上下卷）",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/in.ernet.dli.2015.149776/2015.149776.Principles-Of-Economics-Ed-8th_djvu.txt",
+    "fmt": "txt",
+    "name": "in.ernet.dli.2015.149776",
+    "fm": {
+     "title": "马歇尔：经济学原理（Principles of Economics，第 8 版，英文原著）",
+     "author": "马歇尔",
+     "edition": "第 8 版（1920 年；archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（作者 1924 年卒，逝世满 70 年（英/欧/日）；1920 年第 8 版，美国出版满 95 年）",
+     "note": "英文原著"
+    },
+    "path": "（本地源件，未随库发布）（上下卷）\\sources\\url\\in.ernet.dli.2015.149776.txt"
+   }
+  ]
+ }
+}

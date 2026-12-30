@@ -1,0 +1,60 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "117. 亨利·詹姆斯 《美国人》《使节》",
+ "dir": "07_艾德勒书单/117_亨利·詹姆斯_美国人·使节",
+ "texts": [
+  {
+   "id": "01",
+   "title": "亨利·詹姆斯：使节（The Ambassadors）",
+   "status": "已获取",
+   "file": "text/01_亨利·詹姆斯：使节（The_Ambassadors）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/432",
+   "note": "英文",
+   "cjk": 0,
+   "words": 168822
+  },
+  {
+   "id": "02",
+   "title": "亨利·詹姆斯 《美国人》《使节》（未获取部分）",
+   "status": "未获取（《美国人》Gutenberg 未检出）",
+   "file": "",
+   "source": "Project Gutenberg",
+   "note": "Gutenberg（The American Henry James 检索无此书）；已抓《使节》",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "117. 亨利·詹姆斯 《美国人》《使节》",
+  "dir": "07_艾德勒书单/117_亨利·詹姆斯_美国人·使节",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 432,
+    "fm": {
+     "title": "亨利·詹姆斯：使节（The Ambassadors）",
+     "author": "亨利·詹姆斯",
+     "edition": "Project Gutenberg #432",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #432；作者 1916 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "manual",
+    "status": "未获取（《美国人》Gutenberg 未检出）",
+    "fm": {
+     "title": "亨利·詹姆斯 《美国人》《使节》（未获取部分）",
+     "author": "亨利·詹姆斯",
+     "source": "Project Gutenberg",
+     "note": "Gutenberg（The American Henry James 检索无此书）；已抓《使节》"
+    },
+    "note": "Gutenberg（The American Henry James 检索无此书）；已抓《使节》"
+   }
+  ]
+ }
+}

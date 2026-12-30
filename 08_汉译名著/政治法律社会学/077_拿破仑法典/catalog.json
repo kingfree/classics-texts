@@ -1,0 +1,42 @@
+{
+ "stream": "08_汉译名著",
+ "book": "077_拿破仑法典",
+ "dir": "08_汉译名著/政治法律社会学/077_拿破仑法典",
+ "texts": [
+  {
+   "id": "01",
+   "title": "拿破仑法典（Code civil des Français 1804，法文原文）",
+   "status": "已获取",
+   "file": "text/01_拿破仑法典（Code_civil_des_Français_1804，法文原文）.md",
+   "source": "维基文库",
+   "url": "https://fr.wikisource.org/wiki/Code%20civil%20des%20Fran%C3%A7ais%201804",
+   "note": "原文语种照录",
+   "cjk": 0,
+   "words": 120141
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "077_拿破仑法典",
+  "dir": "08_汉译名著/政治法律社会学/077_拿破仑法典",
+  "texts": [
+   {
+    "kind": "wikisource",
+    "site": "fr.wikisource.org",
+    "title": "Code civil des Français 1804",
+    "pages": [
+     "Code civil des Français 1804/Texte entier"
+    ],
+    "fm": {
+     "author": "—",
+     "source": "维基文库",
+     "license": "公有领域（作者逝世逾 70 年；维基文库开放校对文本）",
+     "edition": "1804 年法国《民法典》原刊本（维基文库校本）",
+     "note": "原文语种照录",
+     "title": "拿破仑法典（Code civil des Français 1804，法文原文）"
+    },
+    "id": "01"
+   }
+  ]
+ }
+}

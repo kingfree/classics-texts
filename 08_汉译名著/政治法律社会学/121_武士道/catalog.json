@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "121_武士道",
+ "dir": "08_汉译名著/政治法律社会学/121_武士道",
+ "texts": [
+  {
+   "id": "01",
+   "title": "新渡户稻造：武士道（Bushido: The Soul of Japan，英文原文）",
+   "status": "已获取",
+   "file": "text/01_新渡户稻造：武士道（Bushido__The_Soul_of_Japan，英文原文）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/12096",
+   "note": "",
+   "cjk": 231,
+   "words": 33780
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "121_武士道",
+  "dir": "08_汉译名著/政治法律社会学/121_武士道",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 12096,
+    "fm": {
+     "title": "新渡户稻造：武士道（Bushido: The Soul of Japan，英文原文）",
+     "author": "[日] 新渡户稻造",
+     "edition": "1900 年英文初版",
+     "source": "Project Gutenberg",
+     "license": "公有领域：作者逝世逾 70 年（英/欧/日），出版满 95 年（美国），逝世逾 50 年（中国口径）；Project Gutenberg 公有领域电子书",
+     "note": ""
+    }
+   }
+  ]
+ }
+}

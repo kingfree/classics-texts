@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "66. [德] 希法亭 金融资本",
+ "dir": "08_汉译名著/经济/066_金融资本",
+ "texts": [
+  {
+   "id": "01",
+   "title": "希法亭：金融资本（Das Finanzkapital，德文原文）",
+   "status": "已获取",
+   "file": "text/01_希法亭：金融资本（Das_Finanzkapital，德文原文）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/rudolf-hilferding-das-finanzkapital-1910/Rudolf%20Hilferding%2C%20%20Das%20Finanzkapital%20%201910_djvu.txt",
+   "note": "德文原文",
+   "cjk": 0,
+   "words": 210270
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "66. [德] 希法亭 金融资本",
+  "dir": "08_汉译名著/经济/066_金融资本",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/rudolf-hilferding-das-finanzkapital-1910/Rudolf%20Hilferding%2C%20%20Das%20Finanzkapital%20%201910_djvu.txt",
+    "fmt": "txt",
+    "name": "rudolf-hilferding-das-finanzkapital-1910",
+    "fm": {
+     "title": "希法亭：金融资本（Das Finanzkapital，德文原文）",
+     "author": "鲁道夫·希法亭",
+     "edition": "1910 年德文初版（archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（作者 1941 年卒，逝世满 70 年（英/欧）；1910 年德文初版，美国出版满 95 年）",
+     "note": "德文原文"
+    },
+    "path": "（本地源件，未随库发布）"
+   }
+  ]
+ }
+}

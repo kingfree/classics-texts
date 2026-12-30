@@ -1,0 +1,136 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "论法的精神",
+ "dir": "03_希腊罗马基督教/论法的精神",
+ "texts": [
+  {
+   "id": "01",
+   "title": "论法的精神 第一至五卷（Esprit des lois，法文，Paul Janet 编）",
+   "status": "已获取",
+   "file": "text/01_论法的精神_第一至五卷（Esprit_des_lois，法文，Paul_Janet_编）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/27573",
+   "note": "法文原著第一至五卷（Gutenberg 仅收前五卷）",
+   "cjk": 0,
+   "words": 125514
+  },
+  {
+   "id": "02",
+   "title": "论法的精神（Esprit des lois，法文全本，1849）",
+   "status": "已获取",
+   "file": "text/02_论法的精神（Esprit_des_lois，法文全本，1849）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/espritdeslois00montuoft/espritdeslois00montuoft_djvu.txt",
+   "note": "三十一卷法文全本 OCR 纯文本",
+   "cjk": 0,
+   "words": 303202
+  },
+  {
+   "id": "03",
+   "title": "论法的精神 卷一（The Spirit of Laws，18 世纪英译，1770）",
+   "status": "已获取",
+   "file": "text/03_论法的精神_卷一（The_Spirit_of_Laws，18_世纪英译，1770）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/bim_eighteenth-century_the-spirit-of-laws-tran_montesquieu-charles-de-_1770_1/bim_eighteenth-century_the-spirit-of-laws-tran_montesquieu-charles-de-_1770_1_djvu.txt",
+   "note": "18 世纪英译（Thomas Nugent 译本系统）卷一 OCR 纯文本",
+   "cjk": 0,
+   "words": 99775
+  },
+  {
+   "id": "04",
+   "title": "论法的精神 卷二（The Spirit of Laws，18 世纪英译，1770）",
+   "status": "已获取",
+   "file": "text/04_论法的精神_卷二（The_Spirit_of_Laws，18_世纪英译，1770）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/bim_eighteenth-century_the-spirit-of-laws-tran_montesquieu-charles-de-_1770_2/bim_eighteenth-century_the-spirit-of-laws-tran_montesquieu-charles-de-_1770_2_djvu.txt",
+   "note": "18 世纪英译卷二 OCR 纯文本",
+   "cjk": 0,
+   "words": 109125
+  },
+  {
+   "id": "05",
+   "title": "论法的精神现代中译本（张雁深译，商务印书馆；许明龙译，商务印书馆等）",
+   "status": "未下载（现代中译本，版权保护）",
+   "file": "",
+   "source": "商务印书馆等",
+   "note": "现代版权中译本，仅登记未下载",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "论法的精神",
+  "dir": "03_希腊罗马基督教/论法的精神",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 27573,
+    "fm": {
+     "title": "论法的精神 第一至五卷（Esprit des lois，法文，Paul Janet 编）",
+     "author": "孟德斯鸠",
+     "edition": "Project Gutenberg #27573（livres I à V，附 Janet 导论）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #27573，1748 年原著；Paul Janet 编，1887）",
+     "note": "法文原著第一至五卷（Gutenberg 仅收前五卷）"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "url",
+    "url": "https://archive.org/download/espritdeslois00montuoft/espritdeslois00montuoft_djvu.txt",
+    "fmt": "txt",
+    "name": "montesquieu_esprit_des_lois_1849",
+    "fm": {
+     "title": "论法的精神（Esprit des lois，法文全本，1849）",
+     "author": "孟德斯鸠",
+     "edition": "1849 年法文版（巴黎印本）",
+     "source": "archive.org",
+     "license": "公有领域（archive.org 扫描本，1849 年法文版）",
+     "note": "三十一卷法文全本 OCR 纯文本"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "url",
+    "url": "https://archive.org/download/bim_eighteenth-century_the-spirit-of-laws-tran_montesquieu-charles-de-_1770_1/bim_eighteenth-century_the-spirit-of-laws-tran_montesquieu-charles-de-_1770_1_djvu.txt",
+    "fmt": "txt",
+    "name": "montesquieu_spirit_of_laws_1770_vol1",
+    "fm": {
+     "title": "论法的精神 卷一（The Spirit of Laws，18 世纪英译，1770）",
+     "author": "孟德斯鸠",
+     "edition": "1770 年伦敦英译本（2 卷本）",
+     "source": "archive.org",
+     "license": "公有领域（archive.org 扫描本，1770 年伦敦版）",
+     "note": "18 世纪英译（Thomas Nugent 译本系统）卷一 OCR 纯文本"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "url",
+    "url": "https://archive.org/download/bim_eighteenth-century_the-spirit-of-laws-tran_montesquieu-charles-de-_1770_2/bim_eighteenth-century_the-spirit-of-laws-tran_montesquieu-charles-de-_1770_2_djvu.txt",
+    "fmt": "txt",
+    "name": "montesquieu_spirit_of_laws_1770_vol2",
+    "fm": {
+     "title": "论法的精神 卷二（The Spirit of Laws，18 世纪英译，1770）",
+     "author": "孟德斯鸠",
+     "edition": "1770 年伦敦英译本 卷二",
+     "source": "archive.org",
+     "license": "公有领域（archive.org 扫描本，1770 年伦敦版）",
+     "note": "18 世纪英译卷二 OCR 纯文本"
+    }
+   },
+   {
+    "id": "05",
+    "kind": "manual",
+    "status": "未下载（现代中译本，版权保护）",
+    "fm": {
+     "title": "论法的精神现代中译本（张雁深译，商务印书馆；许明龙译，商务印书馆等）",
+     "source": "商务印书馆等"
+    },
+    "note": "现代版权中译本，仅登记未下载"
+   }
+  ]
+ }
+}

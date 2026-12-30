@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "72. [德] 莱辛 拉奥孔",
+ "dir": "08_汉译名著/哲学/072_拉奥孔",
+ "texts": [
+  {
+   "id": "01",
+   "title": "莱辛：拉奥孔（Laocoon，英译）",
+   "status": "已获取",
+   "file": "text/01_莱辛：拉奥孔（Laocoon，英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/73078",
+   "note": "英译（Beasley 译本）",
+   "cjk": 0,
+   "words": 63047
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "72. [德] 莱辛 拉奥孔",
+  "dir": "08_汉译名著/哲学/072_拉奥孔",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 73078,
+    "fm": {
+     "title": "莱辛：拉奥孔（Laocoon，英译）",
+     "author": "莱辛",
+     "edition": "Project Gutenberg #73078",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #73078；作者 1781 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 30 年代及以前出版），美国出版满 95 年）",
+     "note": "英译（Beasley 译本）"
+    }
+   }
+  ]
+ }
+}

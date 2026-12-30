@@ -1,0 +1,4 @@
+﻿id,书目条目,获取状态,文本文件,来源,汉字数,英文词数,备注
+"01","托马斯·曼：魔山 上册 德文（Der Zauberberg. Erster Band）","已获取","text/01_托马斯·曼：魔山_上册_德文（Der_Zauberberg._Erster_Band）.md","Project Gutenberg","0","158500","德文原文"
+"02","托马斯·曼：魔山 下册 德文（Der Zauberberg. Zweiter Band）","已获取","text/02_托马斯·曼：魔山_下册_德文（Der_Zauberberg._Zweiter_Band）.md","Project Gutenberg","0","172257","德文原文"
+"03","托马斯·曼 《魔山》《约瑟和他的兄弟们》（未获取部分）","未获取（《约瑟和他的兄弟们》Gutenberg 未检出）","","Project Gutenberg","0","0","Gutenberg（Joseph und seine Brüder 无结果）；已抓《魔山》德文上下册"

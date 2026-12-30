@@ -1,0 +1,39 @@
+{
+ "stream": "08_汉译名著",
+ "book": "35. [意] 尼科洛·马基雅维里 佛罗伦萨史",
+ "dir": "08_汉译名著/历史地理/035_佛罗伦萨史",
+ "texts": [
+  {
+   "id": "01",
+   "title": "佛罗伦萨史（History of Florence and of the Affairs of Italy）",
+   "status": "已获取",
+   "file": "text/01_佛罗伦萨史（History_of_Florence_and_of_the_Affairs_of_Italy）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/2464",
+   "note": "英译全本",
+   "cjk": 0,
+   "words": 158607
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "35. [意] 尼科洛·马基雅维里 佛罗伦萨史",
+  "dir": "08_汉译名著/历史地理/035_佛罗伦萨史",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 2464,
+    "fm": {
+     "title": "佛罗伦萨史（History of Florence and of the Affairs of Italy）",
+     "author": "[意] 尼科洛·马基雅维里",
+     "edition": "英译，Project Gutenberg #2464",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg 电子本，开放获取；作者 1527 年卒，逝世满 70 年（英/欧/日）；译本/版本为 20 世纪 20 年代及以前出版，美国出版满 95 年）",
+     "note": "英译全本"
+    },
+    "note": "英译全本"
+   }
+  ]
+ }
+}

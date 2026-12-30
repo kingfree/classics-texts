@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "60. [英] 托马斯·图克 通货原理研究",
+ "dir": "08_汉译名著/经济/060_通货原理研究",
+ "texts": [
+  {
+   "id": "01",
+   "title": "图克：通货原理研究（An Inquiry into the Currency Principle，英文原著）",
+   "status": "已获取",
+   "file": "text/01_图克：通货原理研究（An_Inquiry_into_the_Currency_Principle，英文原著）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/inquiryintocurre00tookuoft/inquiryintocurre00tookuoft_djvu.txt",
+   "note": "英文原著",
+   "cjk": 0,
+   "words": 50069
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "60. [英] 托马斯·图克 通货原理研究",
+  "dir": "08_汉译名著/经济/060_通货原理研究",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/inquiryintocurre00tookuoft/inquiryintocurre00tookuoft_djvu.txt",
+    "fmt": "txt",
+    "name": "inquiryintocurre00tookuoft",
+    "fm": {
+     "title": "图克：通货原理研究（An Inquiry into the Currency Principle，英文原著）",
+     "author": "托马斯·图克",
+     "edition": "1844 年初版（archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（作者 1858 年卒；1844 年出版，美国出版满 95 年）",
+     "note": "英文原著"
+    },
+    "path": "（本地源件，未随库发布）"
+   }
+  ]
+ }
+}

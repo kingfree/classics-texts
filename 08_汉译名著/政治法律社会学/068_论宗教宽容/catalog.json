@@ -1,0 +1,39 @@
+{
+ "stream": "08_汉译名著",
+ "book": "068_论宗教宽容",
+ "dir": "08_汉译名著/政治法律社会学/068_论宗教宽容",
+ "texts": [
+  {
+   "id": "01",
+   "title": "洛克：论宗教宽容（A Letter Concerning Toleration，英译）",
+   "status": "已获取",
+   "file": "text/01_洛克：论宗教宽容（A_Letter_Concerning_Toleration，英译）.md",
+   "source": "维基文库",
+   "url": "https://en.wikisource.org/wiki/A%20Letter%20Concerning%20Toleration",
+   "note": "原文为拉丁文",
+   "cjk": 0,
+   "words": 19887
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "068_论宗教宽容",
+  "dir": "08_汉译名著/政治法律社会学/068_论宗教宽容",
+  "texts": [
+   {
+    "kind": "wikisource",
+    "site": "en.wikisource.org",
+    "title": "A Letter Concerning Toleration",
+    "fm": {
+     "author": "[英] 洛克",
+     "source": "维基文库",
+     "license": "公有领域（作者逝世逾 70 年；维基文库开放校对文本）",
+     "edition": "英译 William Popple（1689/1690）",
+     "note": "原文为拉丁文",
+     "title": "洛克：论宗教宽容（A Letter Concerning Toleration，英译）"
+    },
+    "id": "01"
+   }
+  ]
+ }
+}

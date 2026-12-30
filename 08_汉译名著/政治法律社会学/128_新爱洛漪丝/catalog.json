@@ -1,0 +1,44 @@
+{
+ "stream": "08_汉译名著",
+ "book": "128_新爱洛漪丝",
+ "dir": "08_汉译名著/政治法律社会学/128_新爱洛漪丝",
+ "texts": [
+  {
+   "id": "01",
+   "title": "卢梭：新爱洛漪丝（Julie ou la Nouvelle Héloïse，法文原文）",
+   "status": "已获取",
+   "file": "text/01_卢梭：新爱洛漪丝（Julie_ou_la_Nouvelle_Héloïse，法文原文）.md",
+   "source": "维基文库",
+   "url": "https://fr.wikisource.org/wiki/Julie%20ou%20la%20Nouvelle%20H%C3%A9lo%C3%AFse",
+   "note": "原文语种照录",
+   "cjk": 0,
+   "words": 324813
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "128_新爱洛漪丝",
+  "dir": "08_汉译名著/政治法律社会学/128_新爱洛漪丝",
+  "texts": [
+   {
+    "kind": "wikisource-batch",
+    "site": "fr.wikisource.org",
+    "title": "Julie ou la Nouvelle Héloïse",
+    "index": "Julie ou la Nouvelle Héloïse",
+    "prefix": "Julie ou la Nouvelle Héloïse/",
+    "exclude": [
+     "Texte entier"
+    ],
+    "fm": {
+     "author": "[法] 卢梭",
+     "source": "维基文库",
+     "license": "公有领域（作者逝世逾 70 年；维基文库开放校对文本）",
+     "edition": "法文原文，维基文库校本",
+     "note": "原文语种照录",
+     "title": "卢梭：新爱洛漪丝（Julie ou la Nouvelle Héloïse，法文原文）"
+    },
+    "id": "01"
+   }
+  ]
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "76. [俄] 布哈林 食利者政治经济学",
+ "dir": "08_汉译名著/经济/076_食利者政治经济学",
+ "texts": [
+  {
+   "id": "01",
+   "title": "布哈林：食利者政治经济学（The Economic Theory of the Leisure Class，英译）",
+   "status": "已获取",
+   "file": "text/01_布哈林：食利者政治经济学（The_Economic_Theory_of_the_Leisure_Class，英译）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/in.ernet.dli.2015.46429/2015.46429.Economic-Theory-Of-The-Leisure-Class_djvu.txt",
+   "note": "原文为俄文；此据 1927 年英译",
+   "cjk": 0,
+   "words": 74178
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "76. [俄] 布哈林 食利者政治经济学",
+  "dir": "08_汉译名著/经济/076_食利者政治经济学",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/in.ernet.dli.2015.46429/2015.46429.Economic-Theory-Of-The-Leisure-Class_djvu.txt",
+    "fmt": "txt",
+    "name": "in.ernet.dli.2015.46429",
+    "fm": {
+     "title": "布哈林：食利者政治经济学（The Economic Theory of the Leisure Class，英译）",
+     "author": "布哈林",
+     "edition": "英译（1927 年；archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（作者 1938 年卒，逝世满 70 年（英/欧）；1927 年英译初版，美国出版满 95 年（2023 年起））",
+     "note": "原文为俄文；此据 1927 年英译"
+    },
+    "path": "（本地源件，未随库发布）"
+   }
+  ]
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "梦的解析",
+ "dir": "03_希腊罗马基督教/梦的解析",
+ "texts": [
+  {
+   "id": "01",
+   "title": "梦的解析（Die Traumdeutung，德文原著）",
+   "status": "已获取",
+   "file": "text/01_梦的解析（Die_Traumdeutung，德文原著）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/40739",
+   "note": "德文全本",
+   "cjk": 0,
+   "words": 229966
+  },
+  {
+   "id": "02",
+   "title": "梦的解析（Die Traumdeutung，德文，第 3 版增订本，1911）",
+   "status": "已获取",
+   "file": "text/02_梦的解析（Die_Traumdeutung，德文，第_3_版增订本，1911）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/Traumdeutung3.VermehrteAuflage/Freud_1911_Traumdeutung_3te_djvu.txt",
+   "note": "德文第 3 版 OCR 纯文本",
+   "cjk": 0,
+   "words": 197600
+  },
+  {
+   "id": "03",
+   "title": "梦的解析（The Interpretation of Dreams，A. A. Brill 英译，1913）",
+   "status": "已获取",
+   "file": "text/03_梦的解析（The_Interpretation_of_Dreams，A._A._Brill_英译，1913）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/66048",
+   "note": "英文全译",
+   "cjk": 0,
+   "words": 205612
+  },
+  {
+   "id": "04",
+   "title": "梦的解析（The Interpretation of Dreams，A. A. Brill 英译，1913 年 Macmillan 版 OCR）",
+   "status": "已获取",
+   "file": "text/04_梦的解析（The_Interpretation_of_Dreams，A._A._Brill_英译，1913_年_Macmillan_版_OCR）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/interpretationof0000prof/interpretationof0000prof_djvu.txt",
+   "note": "1913 年英译本 OCR 纯文本",
+   "cjk": 0,
+   "words": 207997
+  },
+  {
+   "id": "05",
+   "title": "梦的解析现代中译本（孙名之译，商务印书馆；高觉敷译等）",
+   "status": "未下载（现代中译本，版权保护）",
+   "file": "",
+   "source": "商务印书馆等",
+   "note": "现代版权中译本，仅登记未下载",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "梦的解析",
+  "dir": "03_希腊罗马基督教/梦的解析",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 40739,
+    "fm": {
+     "title": "梦的解析（Die Traumdeutung，德文原著）",
+     "author": "弗洛伊德",
+     "edition": "Project Gutenberg #40739（德文本，含 Otto Rank 增补）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #40739，1900 年初版；Freud 1939 年去世，中国满 50 年/欧美满 70 年，美国 1900 年出版已满 95 年）",
+     "note": "德文全本"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "url",
+    "url": "https://archive.org/download/Traumdeutung3.VermehrteAuflage/Freud_1911_Traumdeutung_3te_djvu.txt",
+    "fmt": "txt",
+    "name": "freud_traumdeutung_1911",
+    "fm": {
+     "title": "梦的解析（Die Traumdeutung，德文，第 3 版增订本，1911）",
+     "author": "弗洛伊德",
+     "edition": "Leipzig / Wien: Franz Deuticke, 1911（3. vermehrte Auflage）",
+     "source": "archive.org",
+     "license": "公有领域（archive.org 扫描本，1911 年版；Freud 1939 年去世）",
+     "note": "德文第 3 版 OCR 纯文本"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "gutenberg",
+    "ebook": 66048,
+    "fm": {
+     "title": "梦的解析（The Interpretation of Dreams，A. A. Brill 英译，1913）",
+     "author": "弗洛伊德",
+     "edition": "Project Gutenberg #66048（据 1913 年 Macmillan 英译本）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #66048，A. A. Brill 译，1913；Brill 1948 年去世，美国 1913 年出版已满 95 年）",
+     "note": "英文全译"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "url",
+    "url": "https://archive.org/download/interpretationof0000prof/interpretationof0000prof_djvu.txt",
+    "fmt": "txt",
+    "name": "freud_interpretation_dreams_1913",
+    "fm": {
+     "title": "梦的解析（The Interpretation of Dreams，A. A. Brill 英译，1913 年 Macmillan 版 OCR）",
+     "author": "弗洛伊德",
+     "edition": "London: George Allen & Co. / New York: Macmillan, 1913",
+     "source": "archive.org",
+     "license": "公有领域（archive.org 扫描本，1913 年英译本；Brill 1948 年去世，美国已满 95 年）",
+     "note": "1913 年英译本 OCR 纯文本"
+    }
+   },
+   {
+    "id": "05",
+    "kind": "manual",
+    "status": "未下载（现代中译本，版权保护）",
+    "fm": {
+     "title": "梦的解析现代中译本（孙名之译，商务印书馆；高觉敷译等）",
+     "source": "商务印书馆等"
+    },
+    "note": "现代版权中译本，仅登记未下载"
+   }
+  ]
+ }
+}

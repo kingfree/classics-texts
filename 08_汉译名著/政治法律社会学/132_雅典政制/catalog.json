@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "132_雅典政制",
+ "dir": "08_汉译名著/政治法律社会学/132_雅典政制",
+ "texts": [
+  {
+   "id": "01",
+   "title": "亚里士多德：雅典政制（The Athenian Constitution，英译）",
+   "status": "已获取",
+   "file": "text/01_亚里士多德：雅典政制（The_Athenian_Constitution，英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/26095",
+   "note": "原文为希腊文",
+   "cjk": 0,
+   "words": 24631
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "132_雅典政制",
+  "dir": "08_汉译名著/政治法律社会学/132_雅典政制",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 26095,
+    "fm": {
+     "title": "亚里士多德：雅典政制（The Athenian Constitution，英译）",
+     "author": "[古希腊] 亚里士多德",
+     "edition": "英译 Frederic G. Kenyon, 1891",
+     "source": "Project Gutenberg",
+     "license": "公有领域：作者逝世逾 70 年（英/欧/日），出版满 95 年（美国），逝世逾 50 年（中国口径）；Project Gutenberg 公有领域电子书",
+     "note": "原文为希腊文"
+    }
+   }
+  ]
+ }
+}

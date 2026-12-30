@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "028_法学总论",
+ "dir": "08_汉译名著/政治法律社会学/028_法学总论",
+ "texts": [
+  {
+   "id": "01",
+   "title": "查士丁尼：法学总论（The Institutes of Justinian，拉丁文-英译对照本）",
+   "status": "已获取",
+   "file": "text/01_查士丁尼：法学总论（The_Institutes_of_Justinian，拉丁文-英译对照本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/5983",
+   "note": "",
+   "cjk": 0,
+   "words": 81786
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "028_法学总论",
+  "dir": "08_汉译名著/政治法律社会学/028_法学总论",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 5983,
+    "fm": {
+     "title": "查士丁尼：法学总论（The Institutes of Justinian，拉丁文-英译对照本）",
+     "author": "[古罗马] 查士丁尼",
+     "edition": "英译 J. B. Moyle, 1913（第 5 版）",
+     "source": "Project Gutenberg",
+     "license": "公有领域：作者逝世逾 70 年（英/欧/日），出版满 95 年（美国），逝世逾 50 年（中国口径）；Project Gutenberg 公有领域电子书",
+     "note": ""
+    }
+   }
+  ]
+ }
+}

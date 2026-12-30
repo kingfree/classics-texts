@@ -1,0 +1,178 @@
+{
+ "stream": "02_印度佛教",
+ "book": "解深密经",
+ "dir": "02_印度佛教/解深密经",
+ "texts": [
+  {
+   "id": "01",
+   "title": "解深密經（玄奘譯）",
+   "status": "已获取",
+   "file": "text/01_解深密經（玄奘譯）.md",
+   "source": "CBETA（大正藏 T16n0676）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T16/T16n0676.xml",
+   "note": "T16n0676，5卷，约34425字；底本，唐玄奘译，5卷",
+   "cjk": 34141,
+   "words": 111
+  },
+  {
+   "id": "02",
+   "title": "深密解脫經（菩提流支譯）",
+   "status": "已获取",
+   "file": "text/02_深密解脫經（菩提流支譯）.md",
+   "source": "CBETA（大正藏 T16n0675）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T16/T16n0675.xml",
+   "note": "T16n0675，5卷，约40219字；元魏菩提流支译，异译，5卷",
+   "cjk": 39402,
+   "words": 84
+  },
+  {
+   "id": "03",
+   "title": "佛說解節經（真諦譯）",
+   "status": "已获取",
+   "file": "text/03_佛說解節經（真諦譯）.md",
+   "source": "CBETA（大正藏 T16n0677）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T16/T16n0677.xml",
+   "note": "T16n0677，1卷，约4938字；陈真谛译，异译",
+   "cjk": 4891,
+   "words": 5
+  },
+  {
+   "id": "04",
+   "title": "相續解脫地波羅蜜了義經（求那跋陀羅譯）",
+   "status": "已获取",
+   "file": "text/04_相續解脫地波羅蜜了義經（求那跋陀羅譯）.md",
+   "source": "CBETA（大正藏 T16n0678）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T16/T16n0678.xml",
+   "note": "T16n0678，1卷，约5124字；刘宋求那跋陀罗译，异译",
+   "cjk": 5094,
+   "words": 3
+  },
+  {
+   "id": "05",
+   "title": "相續解脫如來所作隨順處了義經（求那跋陀羅譯）",
+   "status": "已获取",
+   "file": "text/05_相續解脫如來所作隨順處了義經（求那跋陀羅譯）.md",
+   "source": "CBETA（大正藏 T16n0679）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T16/T16n0679.xml",
+   "note": "T16n0679，1卷，约3624字；刘宋求那跋陀罗译，异译",
+   "cjk": 3562,
+   "words": 3
+  },
+  {
+   "id": "06",
+   "title": "佛說佛地經（玄奘譯）",
+   "status": "已获取",
+   "file": "text/06_佛說佛地經（玄奘譯）.md",
+   "source": "CBETA（大正藏 T16n0680）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T16/T16n0680.xml",
+   "note": "T16n0680，1卷，约4277字；玄奘译，与《解深密经》如来成所作事品为同本异译",
+   "cjk": 4242,
+   "words": 2
+  },
+  {
+   "id": "07",
+   "title": "圓測《解深密經疏》（卍續藏 X 部）",
+   "status": "未下载（CBETA X 部未在本次抓取范围）",
+   "file": "",
+   "source": "CBETA 卍新纂续藏经",
+   "note": "重要注疏，见 CBETA X21 等；本次仅抓大正藏 T 部，X 部待补",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "02_印度佛教",
+  "book": "解深密经",
+  "dir": "02_印度佛教/解深密经",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "cbeta",
+    "cbeta": "T16n0676",
+    "fm": {
+     "title": "解深密經（玄奘譯）",
+     "author": "唐 玄奘譯",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T16n0676）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T16n0676，5卷，约34425字；底本，唐玄奘译，5卷"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "cbeta",
+    "cbeta": "T16n0675",
+    "fm": {
+     "title": "深密解脫經（菩提流支譯）",
+     "author": "元魏 菩提流支譯",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T16n0675）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T16n0675，5卷，约40219字；元魏菩提流支译，异译，5卷"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "cbeta",
+    "cbeta": "T16n0677",
+    "fm": {
+     "title": "佛說解節經（真諦譯）",
+     "author": "陳 真諦譯",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T16n0677）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T16n0677，1卷，约4938字；陈真谛译，异译"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "cbeta",
+    "cbeta": "T16n0678",
+    "fm": {
+     "title": "相續解脫地波羅蜜了義經（求那跋陀羅譯）",
+     "author": "劉宋 求那跋陀羅譯",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T16n0678）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T16n0678，1卷，约5124字；刘宋求那跋陀罗译，异译"
+    }
+   },
+   {
+    "id": "05",
+    "kind": "cbeta",
+    "cbeta": "T16n0679",
+    "fm": {
+     "title": "相續解脫如來所作隨順處了義經（求那跋陀羅譯）",
+     "author": "劉宋 求那跋陀羅譯",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T16n0679）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T16n0679，1卷，约3624字；刘宋求那跋陀罗译，异译"
+    }
+   },
+   {
+    "id": "06",
+    "kind": "cbeta",
+    "cbeta": "T16n0680",
+    "fm": {
+     "title": "佛說佛地經（玄奘譯）",
+     "author": "唐 玄奘譯",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T16n0680）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T16n0680，1卷，约4277字；玄奘译，与《解深密经》如来成所作事品为同本异译"
+    }
+   },
+   {
+    "id": "07",
+    "kind": "manual",
+    "status": "未下载（CBETA X 部未在本次抓取范围）",
+    "fm": {
+     "title": "圓測《解深密經疏》（卍續藏 X 部）",
+     "source": "CBETA 卍新纂续藏经"
+    },
+    "note": "重要注疏，见 CBETA X21 等；本次仅抓大正藏 T 部，X 部待补"
+   }
+  ]
+ }
+}

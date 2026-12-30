@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "11. [奥] 庞巴维克 资本实证论",
+ "dir": "08_汉译名著/经济/011_资本实证论",
+ "texts": [
+  {
+   "id": "01",
+   "title": "庞巴维克：资本实证论（The Positive Theory of Capital，Smart 英译）",
+   "status": "已获取",
+   "file": "text/01_庞巴维克：资本实证论（The_Positive_Theory_of_Capital，Smart_英译）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/positivetheoryof01bohm/positivetheoryof01bohm_djvu.txt",
+   "note": "原文为德文；此据 1891 年英译",
+   "cjk": 0,
+   "words": 176415
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "11. [奥] 庞巴维克 资本实证论",
+  "dir": "08_汉译名著/经济/011_资本实证论",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/positivetheoryof01bohm/positivetheoryof01bohm_djvu.txt",
+    "fmt": "txt",
+    "name": "positivetheoryof01bohm",
+    "fm": {
+     "title": "庞巴维克：资本实证论（The Positive Theory of Capital，Smart 英译）",
+     "author": "庞巴维克",
+     "edition": "英译 William Smart（1891 年初版；archive.org 扫描本）",
+     "source": "archive.org",
+     "license": "公有领域（作者 1914 年卒，逝世满 70 年；Smart 英译 1891 年出版，美国出版满 95 年）",
+     "note": "原文为德文；此据 1891 年英译"
+    },
+    "path": "（本地源件，未随库发布）"
+   }
+  ]
+ }
+}

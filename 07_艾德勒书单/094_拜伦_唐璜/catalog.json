@@ -1,0 +1,38 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "94. 拜伦 《唐璜》",
+ "dir": "07_艾德勒书单/094_拜伦_唐璜",
+ "texts": [
+  {
+   "id": "01",
+   "title": "拜伦：唐璜（Don Juan）",
+   "status": "已获取",
+   "file": "text/01_拜伦：唐璜（Don_Juan）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/21700",
+   "note": "英诗全本",
+   "cjk": 0,
+   "words": 130204
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "94. 拜伦 《唐璜》",
+  "dir": "07_艾德勒书单/094_拜伦_唐璜",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 21700,
+    "fm": {
+     "title": "拜伦：唐璜（Don Juan）",
+     "author": "拜伦",
+     "edition": "Project Gutenberg #21700",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #21700；作者 1824 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英诗全本"
+    }
+   }
+  ]
+ }
+}

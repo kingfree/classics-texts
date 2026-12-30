@@ -1,0 +1,111 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "旧约",
+ "dir": "03_希腊罗马基督教/旧约",
+ "texts": [
+  {
+   "id": "01",
+   "title": "旧约（King James Version，全本圣经）",
+   "status": "已获取",
+   "file": "text/01_旧约（King_James_Version，全本圣经）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/10",
+   "note": "KJV 全本圣经；旧约 39 卷，另含新约 27 卷",
+   "cjk": 0,
+   "words": 792161
+  },
+  {
+   "id": "02",
+   "title": "旧约（Douay-Rheims 译本，全本圣经）",
+   "status": "已获取",
+   "file": "text/02_旧约（Douay-Rheims_译本，全本圣经）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/1581",
+   "note": "天主教英译本，含次经；全本圣经亦含新约",
+   "cjk": 0,
+   "words": 1029733
+  },
+  {
+   "id": "03",
+   "title": "旧约（和合本圣经）",
+   "status": "已获取",
+   "file": "text/03_旧约（和合本圣经）.md",
+   "source": "维基文库",
+   "url": "https://zh.wikisource.org/wiki/%E8%81%96%E7%B6%93%20(%E5%92%8C%E5%90%88%E6%9C%AC)",
+   "note": "旧约 39 卷，繁体中文；和合本 1919 年出版，属公有领域",
+   "cjk": 699244,
+   "words": 43
+  },
+  {
+   "id": "04",
+   "title": "旧约现代译本（NRSV、NIV、新译本等）",
+   "status": "未下载（现代版权译本，版权保护）",
+   "file": "",
+   "source": "各出版社",
+   "note": "现代版权译本，仅登记未下载",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "旧约",
+  "dir": "03_希腊罗马基督教/旧约",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 10,
+    "fm": {
+     "title": "旧约（King James Version，全本圣经）",
+     "author": "希伯来圣经",
+     "edition": "Project Gutenberg #10（King James Version, 1611）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #10，King James Version 1611）",
+     "note": "KJV 全本圣经；旧约 39 卷，另含新约 27 卷"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 1581,
+    "fm": {
+     "title": "旧约（Douay-Rheims 译本，全本圣经）",
+     "author": "希伯来圣经",
+     "edition": "Project Gutenberg #1581（Douay-Rheims, 1899）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #1581，Douay-Rheims 译本）",
+     "note": "天主教英译本，含次经；全本圣经亦含新约"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "wikisource-batch",
+    "site": "zh.wikisource.org",
+    "title": "聖經 (和合本)",
+    "index": "聖經 (和合本)",
+    "prefix": "聖經 (和合本)/",
+    "include": "^聖經 \\(和合本\\)/(創世記|出埃及記|利未記|民數記|申命記|約書亞記|士師記|路得記|撒母耳記上|撒母耳記下|列王紀上|列王紀下|歷代志上|歷代志下|以斯拉記|尼希米記|以斯帖記|約伯記|詩篇|箴言|傳道書|雅歌|以賽亞書|耶利米書|耶利米哀歌|以西結書|但以理書|何西阿書|約珥書|阿摩司書|俄巴底亞書|約拿書|彌迦書|那鴻書|哈巴谷書|西番雅書|哈該書|撒迦利亞書|瑪拉基書)$",
+    "rateMs": 2000,
+    "fm": {
+     "title": "旧约（和合本圣经）",
+     "author": "希伯来圣经",
+     "edition": "和合本圣经（1919）",
+     "source": "维基文库",
+     "license": "公有领域（维基文库，和合本圣经 1919）",
+     "note": "旧约 39 卷，繁体中文；和合本 1919 年出版，属公有领域"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "manual",
+    "status": "未下载（现代版权译本，版权保护）",
+    "fm": {
+     "title": "旧约现代译本（NRSV、NIV、新译本等）",
+     "source": "各出版社"
+    },
+    "note": "现代版权译本，仅登记未下载"
+   }
+  ]
+ }
+}

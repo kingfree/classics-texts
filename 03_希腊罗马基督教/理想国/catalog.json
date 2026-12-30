@@ -1,0 +1,130 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "理想国",
+ "dir": "03_希腊罗马基督教/理想国",
+ "texts": [
+  {
+   "id": "01",
+   "title": "理想国（Benjamin Jowett 译本，修订版）",
+   "status": "已获取",
+   "file": "text/01_理想国（Benjamin_Jowett_译本，修订版）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/55201",
+   "note": "Jowett 权威英译修订版，10 卷",
+   "cjk": 0,
+   "words": 246101
+  },
+  {
+   "id": "02",
+   "title": "理想国（Henry Davis 直译本，据 Stallbaum 希腊文本）",
+   "status": "已获取",
+   "file": "text/02_理想国（Henry_Davis_直译本，据_Stallbaum_希腊文本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/79398",
+   "note": "19 世纪直译本；本卷含《理想国》《蒂迈欧》《克里提亚》",
+   "cjk": 0,
+   "words": 189591
+  },
+  {
+   "id": "03",
+   "title": "理想国（Benjamin Jowett 译本，旧版）",
+   "status": "已获取",
+   "file": "text/03_理想国（Benjamin_Jowett_译本，旧版）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/1497",
+   "note": "Jowett 早期版本，供与修订版对照",
+   "cjk": 0,
+   "words": 217012
+  },
+  {
+   "id": "04",
+   "title": "理想国（希腊文原文，Perseus 校本）",
+   "status": "已获取",
+   "file": "text/04_理想国（希腊文原文，Perseus_校本）.md",
+   "source": "Perseus Digital Library",
+   "url": "",
+   "note": "10 卷希腊文原文；TEI XML 转为纯文本",
+   "cjk": 0,
+   "words": 1
+  },
+  {
+   "id": "05",
+   "title": "理想国（Loeb / Penguin / 剑桥等现代译本）",
+   "status": "未下载（现代版权译本，版权保护）",
+   "file": "",
+   "source": "Harvard University Press / Penguin / Cambridge University Press",
+   "note": "现代版权译本，仅登记未下载",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "理想国",
+  "dir": "03_希腊罗马基督教/理想国",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 55201,
+    "fm": {
+     "title": "理想国（Benjamin Jowett 译本，修订版）",
+     "author": "柏拉图",
+     "edition": "Project Gutenberg #55201",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #55201，Benjamin Jowett 译）",
+     "note": "Jowett 权威英译修订版，10 卷"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 79398,
+    "fm": {
+     "title": "理想国（Henry Davis 直译本，据 Stallbaum 希腊文本）",
+     "author": "柏拉图",
+     "edition": "Project Gutenberg #79398（《柏拉图全集》卷二）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #79398，Henry Davis 译；Gottfried Stallbaum 希腊文本）",
+     "note": "19 世纪直译本；本卷含《理想国》《蒂迈欧》《克里提亚》"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "gutenberg",
+    "ebook": 1497,
+    "fm": {
+     "title": "理想国（Benjamin Jowett 译本，旧版）",
+     "author": "柏拉图",
+     "edition": "Project Gutenberg #1497",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #1497，Benjamin Jowett 译）",
+     "note": "Jowett 早期版本，供与修订版对照"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "txt",
+    "path": "03_希腊罗马基督教/理想国/sources/perseus_republic_grc.txt",
+    "fm": {
+     "title": "理想国（希腊文原文，Perseus 校本）",
+     "author": "柏拉图",
+     "edition": "Perseus Digital Library（canonical-greekLit: tlg0059.tlg030）",
+     "source": "Perseus Digital Library",
+     "license": "CC BY-SA 3.0（Perseus Digital Library，古希腊文校本）",
+     "note": "10 卷希腊文原文；TEI XML 转为纯文本"
+    }
+   },
+   {
+    "id": "05",
+    "kind": "manual",
+    "status": "未下载（现代版权译本，版权保护）",
+    "fm": {
+     "title": "理想国（Loeb / Penguin / 剑桥等现代译本）",
+     "source": "Harvard University Press / Penguin / Cambridge University Press"
+    },
+    "note": "现代版权译本，仅登记未下载"
+   }
+  ]
+ }
+}

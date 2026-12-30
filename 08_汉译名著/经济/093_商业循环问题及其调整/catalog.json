@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "93. [美] 韦斯利·米契尔 商业循环问题及其调整",
+ "dir": "08_汉译名著/经济/093_商业循环问题及其调整",
+ "texts": [
+  {
+   "id": "01",
+   "title": "米契尔：商业循环问题及其调整（Business Cycles: The Problem and Its Setting，英文原著）",
+   "status": "已获取",
+   "file": "text/01_米契尔：商业循环问题及其调整（Business_Cycles__The_Problem_and_Its_Setting，英文原著）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/businesscyclespr00mitc/businesscyclespr00mitc_djvu.txt",
+   "note": "英文原著",
+   "cjk": 0,
+   "words": 181174
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "93. [美] 韦斯利·米契尔 商业循环问题及其调整",
+  "dir": "08_汉译名著/经济/093_商业循环问题及其调整",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/businesscyclespr00mitc/businesscyclespr00mitc_djvu.txt",
+    "fmt": "txt",
+    "name": "businesscyclespr00mitc",
+    "fm": {
+     "title": "米契尔：商业循环问题及其调整（Business Cycles: The Problem and Its Setting，英文原著）",
+     "author": "韦斯利·米契尔",
+     "edition": "1927 年初版（archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（作者 1948 年卒，逝世满 70 年（英/欧）；1927 年初版，美国出版满 95 年（2023 年起））",
+     "note": "英文原著"
+    },
+    "path": "（本地源件，未随库发布）"
+   }
+  ]
+ }
+}

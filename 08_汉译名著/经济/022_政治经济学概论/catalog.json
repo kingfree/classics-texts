@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "22. [法] 萨伊 政治经济学概论",
+ "dir": "08_汉译名著/经济/022_政治经济学概论",
+ "texts": [
+  {
+   "id": "01",
+   "title": "萨伊：政治经济学概论（Traité d'économie politique，法文原文）",
+   "status": "已获取",
+   "file": "text/01_萨伊：政治经济学概论（Traité_d'économie_politique，法文原文）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/bub_gb_3Yi0mNWijGQC/bub_gb_3Yi0mNWijGQC_djvu.txt",
+   "note": "法文原著",
+   "cjk": 0,
+   "words": 130371
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "22. [法] 萨伊 政治经济学概论",
+  "dir": "08_汉译名著/经济/022_政治经济学概论",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/bub_gb_3Yi0mNWijGQC/bub_gb_3Yi0mNWijGQC_djvu.txt",
+    "fmt": "txt",
+    "name": "bub_gb_3Yi0mNWijGQC",
+    "fm": {
+     "title": "萨伊：政治经济学概论（Traité d'économie politique，法文原文）",
+     "author": "让-巴蒂斯特·萨伊",
+     "edition": "1817 年法文本（archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（作者 1832 年卒；1803 年初版，此据 1817 年法文本，美国出版满 95 年）",
+     "note": "法文原著"
+    },
+    "path": "（本地源件，未随库发布）"
+   }
+  ]
+ }
+}

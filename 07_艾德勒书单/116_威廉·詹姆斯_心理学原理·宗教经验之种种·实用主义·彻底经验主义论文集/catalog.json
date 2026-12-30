@@ -1,0 +1,134 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "116. 威廉·詹姆斯 《心理学原理》《宗教经验之种种》《实用主义》《彻底经验主义论文集》",
+ "dir": "07_艾德勒书单/116_威廉·詹姆斯_心理学原理·宗教经验之种种·实用主义·彻底经验主义论文集",
+ "texts": [
+  {
+   "id": "01",
+   "title": "威廉·詹姆斯：心理学原理 卷一（The Principles of Psychology, Volume 1 of 2）",
+   "status": "已获取",
+   "file": "text/01_威廉·詹姆斯：心理学原理_卷一（The_Principles_of_Psychology,_Volume_1_of_2）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/57628",
+   "note": "英文",
+   "cjk": 0,
+   "words": 276001
+  },
+  {
+   "id": "02",
+   "title": "威廉·詹姆斯：心理学原理 卷二（The Principles of Psychology, Volume 2 of 2）",
+   "status": "已获取",
+   "file": "text/02_威廉·詹姆斯：心理学原理_卷二（The_Principles_of_Psychology,_Volume_2_of_2）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/57634",
+   "note": "英文",
+   "cjk": 0,
+   "words": 278470
+  },
+  {
+   "id": "03",
+   "title": "威廉·詹姆斯：宗教经验之种种（The Varieties of Religious Experience）",
+   "status": "已获取",
+   "file": "text/03_威廉·詹姆斯：宗教经验之种种（The_Varieties_of_Religious_Experience）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/621",
+   "note": "英文",
+   "cjk": 0,
+   "words": 186714
+  },
+  {
+   "id": "04",
+   "title": "威廉·詹姆斯：实用主义（Pragmatism）",
+   "status": "已获取",
+   "file": "text/04_威廉·詹姆斯：实用主义（Pragmatism）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/5116",
+   "note": "英文",
+   "cjk": 0,
+   "words": 51927
+  },
+  {
+   "id": "05",
+   "title": "威廉·詹姆斯：彻底经验主义论文集（Essays in Radical Empiricism）",
+   "status": "已获取",
+   "file": "text/05_威廉·詹姆斯：彻底经验主义论文集（Essays_in_Radical_Empiricism）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/32547",
+   "note": "英文",
+   "cjk": 0,
+   "words": 53849
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "116. 威廉·詹姆斯 《心理学原理》《宗教经验之种种》《实用主义》《彻底经验主义论文集》",
+  "dir": "07_艾德勒书单/116_威廉·詹姆斯_心理学原理·宗教经验之种种·实用主义·彻底经验主义论文集",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 57628,
+    "fm": {
+     "title": "威廉·詹姆斯：心理学原理 卷一（The Principles of Psychology, Volume 1 of 2）",
+     "author": "威廉·詹姆斯",
+     "edition": "Project Gutenberg #57628",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #57628；作者 1910 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 57634,
+    "fm": {
+     "title": "威廉·詹姆斯：心理学原理 卷二（The Principles of Psychology, Volume 2 of 2）",
+     "author": "威廉·詹姆斯",
+     "edition": "Project Gutenberg #57634",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #57634；作者 1910 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "gutenberg",
+    "ebook": 621,
+    "fm": {
+     "title": "威廉·詹姆斯：宗教经验之种种（The Varieties of Religious Experience）",
+     "author": "威廉·詹姆斯",
+     "edition": "Project Gutenberg #621",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #621；作者 1910 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "gutenberg",
+    "ebook": 5116,
+    "fm": {
+     "title": "威廉·詹姆斯：实用主义（Pragmatism）",
+     "author": "威廉·詹姆斯",
+     "edition": "Project Gutenberg #5116",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #5116；作者 1910 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   },
+   {
+    "id": "05",
+    "kind": "gutenberg",
+    "ebook": 32547,
+    "fm": {
+     "title": "威廉·詹姆斯：彻底经验主义论文集（Essays in Radical Empiricism）",
+     "author": "威廉·詹姆斯",
+     "edition": "Project Gutenberg #32547",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #32547；作者 1910 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   }
+  ]
+ }
+}

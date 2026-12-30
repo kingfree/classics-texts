@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "87. [英]G. E. 摩尔 伦理学原理",
+ "dir": "08_汉译名著/哲学/087_伦理学原理",
+ "texts": [
+  {
+   "id": "01",
+   "title": "摩尔：伦理学原理（Principia Ethica，英文原著）",
+   "status": "已获取",
+   "file": "text/01_摩尔：伦理学原理（Principia_Ethica，英文原著）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/53430",
+   "note": "英文原著（1903）",
+   "cjk": 0,
+   "words": 98334
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "87. [英]G. E. 摩尔 伦理学原理",
+  "dir": "08_汉译名著/哲学/087_伦理学原理",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 53430,
+    "fm": {
+     "title": "摩尔：伦理学原理（Principia Ethica，英文原著）",
+     "author": "G. E. 摩尔",
+     "edition": "Project Gutenberg #53430",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #53430；作者 1958 年卒，逝世满 50 年（中国口径，本地自用；英/欧/日未满 70 年）；原著/初版 1903 年，美国出版满 95 年）",
+     "note": "英文原著（1903）"
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "26. [古希腊] 亚里士多德 动物志",
+ "dir": "08_汉译名著/哲学/026_动物志",
+ "texts": [
+  {
+   "id": "01",
+   "title": "亚里士多德：动物志（Aristotle's History of Animals，英译）",
+   "status": "已获取",
+   "file": "text/01_亚里士多德：动物志（Aristotle's_History_of_Animals，英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/59058",
+   "note": "英译（Cresswell 译本）",
+   "cjk": 0,
+   "words": 129765
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "26. [古希腊] 亚里士多德 动物志",
+  "dir": "08_汉译名著/哲学/026_动物志",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 59058,
+    "fm": {
+     "title": "亚里士多德：动物志（Aristotle's History of Animals，英译）",
+     "author": "亚里士多德",
+     "edition": "Project Gutenberg #59058",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #59058；古代作品，作者逝世逾两千年，各法域均属公有领域）",
+     "note": "英译（Cresswell 译本）"
+    }
+   }
+  ]
+ }
+}

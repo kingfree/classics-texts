@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "95. [阿拉伯] 伊本·西那 论灵魂",
+ "dir": "08_汉译名著/哲学/095_论灵魂",
+ "texts": [
+  {
+   "id": "01",
+   "title": "伊本·西那：论灵魂（A Compendium on the Soul，英译）",
+   "status": "已获取",
+   "file": "text/01_伊本·西那：论灵魂（A_Compendium_on_the_Soul，英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/58186",
+   "note": "英译",
+   "cjk": 0,
+   "words": 18107
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "95. [阿拉伯] 伊本·西那 论灵魂",
+  "dir": "08_汉译名著/哲学/095_论灵魂",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 58186,
+    "fm": {
+     "title": "伊本·西那：论灵魂（A Compendium on the Soul，英译）",
+     "author": "伊本·西那",
+     "edition": "Project Gutenberg #58186",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #58186；作者 1037 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 30 年代及以前出版），美国出版满 95 年）",
+     "note": "英译"
+    }
+   }
+  ]
+ }
+}

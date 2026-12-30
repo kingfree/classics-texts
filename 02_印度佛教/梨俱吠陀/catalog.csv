@@ -1,0 +1,6 @@
+﻿id,书目条目,获取状态,文本文件,来源,汉字数,英文词数,备注
+"01","The Hymns of the Rigveda（Griffith 英译，全二卷）","已获取","text/01_The_Hymns_of_the_Rigveda（Griffith_英译，全二卷）.md","Internet Archive（扫描本 OCR 全文）","0","665701","10 曼陀罗 1028 首颂诗全译；OCR 文本存在识别噪声，个别字符需对照纸本"
+"02","梨俱吠陀中文选译（巫白慧《梨俱吠陀神曲选》、金克木选译等）","未下载（现代译本，版权保护）","","商务印书馆 / 中国社会科学出版社等","0","0","现代中文全译或选译本均受版权保护，仅登记"
+"03","Ṛgveda（梨俱吠陀，Aufrecht 校本，梵文）","已获取","text/03_Ṛgveda（梨俱吠陀，Aufrecht_校本，梵文）.md","GRETIL","0","242397","GRETIL 文件：sa_Rgveda-edAufrecht.txt；10 曼陀羅 1028 頌，頌後附 RV_ 編號"
+"04","Ṛgveda Saṃhitā – Padapāṭha（梨俱吠陀集·逐詞本，梵文）","已获取","text/04_Ṛgveda_Saṃhitā_–_Padapāṭha（梨俱吠陀集·逐詞本，梵文）.md","GRETIL","0","250174","GRETIL 文件：sa_RgvedasaMhitApadapATha.txt；逐詞本（Padapāṭha）"
+"05","Ṛgveda Khilāni（梨俱吠陀附錄，梵文）","已获取","text/05_Ṛgveda_Khilāni（梨俱吠陀附錄，梵文）.md","GRETIL","0","20182","GRETIL 文件：sa_RgvedakhilAni.txt；附錄（Khila）文本"

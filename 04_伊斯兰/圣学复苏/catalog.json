@@ -1,0 +1,88 @@
+{
+ "stream": "04_伊斯兰",
+ "book": "圣学复苏",
+ "dir": "04_伊斯兰/圣学复苏",
+ "texts": [
+  {
+   "id": "01",
+   "title": "إحياء علوم الدين（圣学复苏，阿拉伯文）",
+   "status": "已获取",
+   "file": "text/01_إحياء_علوم_الدين（圣学复苏，阿拉伯文）.md",
+   "source": "archive.org（identifier: 83936_201908）",
+   "url": "https://archive.org/download/83936_201908/83936_djvu.txt",
+   "note": "含四部分（أرباع）全书，OCR 偶有错讹",
+   "cjk": 0,
+   "words": 0
+  },
+  {
+   "id": "02",
+   "title": "The Alchemy of Happiness（Claud Field 英译）",
+   "status": "已获取",
+   "file": "text/02_The_Alchemy_of_Happiness（Claud_Field_英译）.md",
+   "source": "archive.org（Digital Library of India / IGNCA 扫描，in.ernet.dli.2015.106793）",
+   "url": "https://archive.org/download/in.ernet.dli.2015.106793/2015.106793.Wisdom-Of-The-East-The-Alchemy-Of-Happiness_djvu.txt",
+   "note": "《圣学复苏》波斯文自著节本 Kimiyā-yi Saʿādat 的英译，仅摘译全书若干章节，非全译本",
+   "cjk": 0,
+   "words": 26969
+  },
+  {
+   "id": "03",
+   "title": "Ihya Ulum-id-din（Fazl-ul-Karim 英译，四卷）",
+   "status": "未下载（译者卒年不详，版权状态不明）",
+   "file": "",
+   "source": "Darul Ishaat, Karachi（1993 年重印本；archive.org GAZALIIhyaUlumAlDin1–4）",
+   "note": "archive.org 有 Darul Ishaat 1993 年重印四卷 OCR（GAZALIIhyaUlumAlDin1–4，文本可读）；译者 Fazl-ul-Karim 生卒年与初版年份未能确证，是否已入公有领域不明，按保守口径仅登记",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "04_伊斯兰",
+  "book": "圣学复苏",
+  "dir": "04_伊斯兰/圣学复苏",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "url",
+    "url": "https://archive.org/download/83936_201908/83936_djvu.txt",
+    "fmt": "txt",
+    "name": "ihya_arabic_83936",
+    "fm": {
+     "title": "إحياء علوم الدين（圣学复苏，阿拉伯文）",
+     "author": "أبو حامد الغزالي（安萨里）",
+     "edition": "دار ابن حزم，贝鲁特排印本（archive.org OCR 文本，未校）",
+     "source": "archive.org（identifier: 83936_201908）",
+     "license": "原作公有领域（作者卒于 1111 年）；扫描底本为现代排印本，仅作本地研究自用；OCR 未经校对",
+     "note": "含四部分（أرباع）全书，OCR 偶有错讹"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "url",
+    "url": "https://archive.org/download/in.ernet.dli.2015.106793/2015.106793.Wisdom-Of-The-East-The-Alchemy-Of-Happiness_djvu.txt",
+    "fmt": "txt",
+    "name": "alchemy_of_happiness_1910",
+    "fm": {
+     "title": "The Alchemy of Happiness（Claud Field 英译）",
+     "author": "Abū Ḥāmid al-Ghazālī 著／Claud Field 译",
+     "edition": "Wisdom of the East series, London: John Murray, 1910",
+     "source": "archive.org（Digital Library of India / IGNCA 扫描，in.ernet.dli.2015.106793）",
+     "license": "公有领域（1910 年出版，美国出版已满 95 年；译者 Claud Field 卒于 1941 年，欧日已满 70 年）",
+     "note": "《圣学复苏》波斯文自著节本 Kimiyā-yi Saʿādat 的英译，仅摘译全书若干章节，非全译本"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "manual",
+    "status": "未下载（译者卒年不详，版权状态不明）",
+    "fm": {
+     "title": "Ihya Ulum-id-din（Fazl-ul-Karim 英译，四卷）",
+     "author": "al-Ghazālī 著／Maulana Fazl-ul-Karim 译",
+     "source": "Darul Ishaat, Karachi（1993 年重印本；archive.org GAZALIIhyaUlumAlDin1–4）",
+     "license": "状态待定"
+    },
+    "note": "archive.org 有 Darul Ishaat 1993 年重印四卷 OCR（GAZALIIhyaUlumAlDin1–4，文本可读）；译者 Fazl-ul-Karim 生卒年与初版年份未能确证，是否已入公有领域不明，按保守口径仅登记"
+   }
+  ]
+ }
+}

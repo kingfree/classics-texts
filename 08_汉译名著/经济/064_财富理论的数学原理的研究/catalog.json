@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "64. [法] 奥古斯丹·古诺 财富理论的数学原理的研究",
+ "dir": "08_汉译名著/经济/064_财富理论的数学原理的研究",
+ "texts": [
+  {
+   "id": "01",
+   "title": "古诺：财富理论的数学原理的研究（Recherches sur les principes mathématiques de la théorie des richesses，法文原著）",
+   "status": "已获取",
+   "file": "text/01_古诺：财富理论的数学原理的研究（Recherches_sur_les_principes_mathématiques_de_la_théorie_des_richesses，法文原著）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/AugustinCournotRecherches/Augustin%20Cournot%20Recherches_djvu.txt",
+   "note": "法文原著",
+   "cjk": 0,
+   "words": 49965
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "64. [法] 奥古斯丹·古诺 财富理论的数学原理的研究",
+  "dir": "08_汉译名著/经济/064_财富理论的数学原理的研究",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/AugustinCournotRecherches/Augustin%20Cournot%20Recherches_djvu.txt",
+    "fmt": "txt",
+    "name": "AugustinCournotRecherches",
+    "fm": {
+     "title": "古诺：财富理论的数学原理的研究（Recherches sur les principes mathématiques de la théorie des richesses，法文原著）",
+     "author": "奥古斯丹·古诺",
+     "edition": "1838 年初版（archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（作者 1877 年卒；1838 年初版，美国出版满 95 年）",
+     "note": "法文原著"
+    },
+    "path": "（本地源件，未随库发布）"
+   }
+  ]
+ }
+}

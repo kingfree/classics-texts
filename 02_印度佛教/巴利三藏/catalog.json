@@ -1,0 +1,968 @@
+{
+ "stream": "02_印度佛教",
+ "book": "巴利三藏",
+ "dir": "02_印度佛教/巴利三藏",
+ "texts": [
+  {
+   "id": "01",
+   "title": "長部經典（第1卷-第14卷）",
+   "status": "已获取",
+   "file": "text/01_長部經典（第1卷-第14卷）.md",
+   "source": "CBETA（南傳 N06n0004）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/N/N06/N06n0004.xml",
+   "note": "漢譯南傳大藏經，長部經典（第1卷-第14卷），通妙譯",
+   "cjk": 104644,
+   "words": 234
+  },
+  {
+   "id": "02",
+   "title": "長部經典（第15卷-第23卷）",
+   "status": "已获取",
+   "file": "text/02_長部經典（第15卷-第23卷）.md",
+   "source": "CBETA（南傳 N07n0004）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/N/N07/N07n0004.xml",
+   "note": "漢譯南傳大藏經，長部經典（第15卷-第23卷），通妙譯",
+   "cjk": 89359,
+   "words": 267
+  },
+  {
+   "id": "03",
+   "title": "長部經典（第24卷-第34卷）",
+   "status": "已获取",
+   "file": "text/03_長部經典（第24卷-第34卷）.md",
+   "source": "CBETA（南傳 N08n0004）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/N/N08/N08n0004.xml",
+   "note": "漢譯南傳大藏經，長部經典（第24卷-第34卷），通妙譯",
+   "cjk": 85000,
+   "words": 604
+  },
+  {
+   "id": "04",
+   "title": "中部經典（第1卷-第4卷）",
+   "status": "已获取",
+   "file": "text/04_中部經典（第1卷-第4卷）.md",
+   "source": "CBETA（南傳 N09n0005）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/N/N09/N09n0005.xml",
+   "note": "漢譯南傳大藏經，中部經典（第1卷-第4卷），通妙譯",
+   "cjk": 141113,
+   "words": 385
+  },
+  {
+   "id": "05",
+   "title": "中部經典（第5卷-第8卷）",
+   "status": "已获取",
+   "file": "text/05_中部經典（第5卷-第8卷）.md",
+   "source": "CBETA（南傳 N10n0005）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/N/N10/N10n0005.xml",
+   "note": "漢譯南傳大藏經，中部經典（第5卷-第8卷），通妙譯",
+   "cjk": 114428,
+   "words": 497
+  },
+  {
+   "id": "06",
+   "title": "中部經典（第9卷-第12卷）",
+   "status": "已获取",
+   "file": "text/06_中部經典（第9卷-第12卷）.md",
+   "source": "CBETA（南傳 N11n0005）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/N/N11/N11n0005.xml",
+   "note": "漢譯南傳大藏經，中部經典（第9卷-第12卷），通妙譯",
+   "cjk": 103304,
+   "words": 190
+  },
+  {
+   "id": "07",
+   "title": "中部經典（第13卷-第16卷）",
+   "status": "已获取",
+   "file": "text/07_中部經典（第13卷-第16卷）.md",
+   "source": "CBETA（南傳 N12n0005）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/N/N12/N12n0005.xml",
+   "note": "漢譯南傳大藏經，中部經典（第13卷-第16卷），通妙譯",
+   "cjk": 107403,
+   "words": 499
+  },
+  {
+   "id": "08",
+   "title": "相應部經典（第1卷-第11卷）",
+   "status": "已获取",
+   "file": "text/08_相應部經典（第1卷-第11卷）.md",
+   "source": "CBETA（南傳 N13n0006）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/N/N13/N13n0006.xml",
+   "note": "漢譯南傳大藏經，相應部經典（第1卷-第11卷），通妙譯",
+   "cjk": 82765,
+   "words": 1570
+  },
+  {
+   "id": "09",
+   "title": "相應部經典（第12卷-第21卷）",
+   "status": "已获取",
+   "file": "text/09_相應部經典（第12卷-第21卷）.md",
+   "source": "CBETA（南傳 N14n0006）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/N/N14/N14n0006.xml",
+   "note": "漢譯南傳大藏經，相應部經典（第12卷-第21卷），雲庵譯",
+   "cjk": 89150,
+   "words": 446
+  },
+  {
+   "id": "10",
+   "title": "相應部經典（第22卷-第34卷）",
+   "status": "已获取",
+   "file": "text/10_相應部經典（第22卷-第34卷）.md",
+   "source": "CBETA（南傳 N15n0006）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/N/N15/N15n0006.xml",
+   "note": "漢譯南傳大藏經，相應部經典（第22卷-第34卷），雲庵譯",
+   "cjk": 90761,
+   "words": 440
+  },
+  {
+   "id": "11",
+   "title": "相應部經典（第35卷-第41卷）",
+   "status": "已获取",
+   "file": "text/11_相應部經典（第35卷-第41卷）.md",
+   "source": "CBETA（南傳 N16n0006）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/N/N16/N16n0006.xml",
+   "note": "漢譯南傳大藏經，相應部經典（第35卷-第41卷），雲庵譯",
+   "cjk": 101601,
+   "words": 301
+  },
+  {
+   "id": "12",
+   "title": "相應部經典（第42卷-第47卷）",
+   "status": "已获取",
+   "file": "text/12_相應部經典（第42卷-第47卷）.md",
+   "source": "CBETA（南傳 N17n0006）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/N/N17/N17n0006.xml",
+   "note": "漢譯南傳大藏經，相應部經典（第42卷-第47卷），雲庵譯",
+   "cjk": 95799,
+   "words": 378
+  },
+  {
+   "id": "13",
+   "title": "相應部經典（第48卷-第56卷）",
+   "status": "已获取",
+   "file": "text/13_相應部經典（第48卷-第56卷）.md",
+   "source": "CBETA（南傳 N18n0006）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/N/N18/N18n0006.xml",
+   "note": "漢譯南傳大藏經，相應部經典（第48卷-第56卷），雲庵譯",
+   "cjk": 91675,
+   "words": 178
+  },
+  {
+   "id": "14",
+   "title": "增支部經典（第1卷-第3卷）",
+   "status": "已获取",
+   "file": "text/14_增支部經典（第1卷-第3卷）.md",
+   "source": "CBETA（南傳 N19n0007）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/N/N19/N19n0007.xml",
+   "note": "漢譯南傳大藏經，增支部經典（第1卷-第3卷），葉慶春譯",
+   "cjk": 117360,
+   "words": 1144
+  },
+  {
+   "id": "15",
+   "title": "增支部經典（第4卷）",
+   "status": "已获取",
+   "file": "text/15_增支部經典（第4卷）.md",
+   "source": "CBETA（南傳 N20n0007）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/N/N20/N20n0007.xml",
+   "note": "漢譯南傳大藏經，增支部經典（第4卷），關世謙譯",
+   "cjk": 100116,
+   "words": 1573
+  },
+  {
+   "id": "16",
+   "title": "增支部經典（第5卷）",
+   "status": "已获取",
+   "file": "text/16_增支部經典（第5卷）.md",
+   "source": "CBETA（南傳 N21n0007）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/N/N21/N21n0007.xml",
+   "note": "漢譯南傳大藏經，增支部經典（第5卷），郭哲彰譯",
+   "cjk": 94595,
+   "words": 263
+  },
+  {
+   "id": "17",
+   "title": "增支部經典（第6卷-第7卷）",
+   "status": "已获取",
+   "file": "text/17_增支部經典（第6卷-第7卷）.md",
+   "source": "CBETA（南傳 N22n0007）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/N/N22/N22n0007.xml",
+   "note": "漢譯南傳大藏經，增支部經典（第6卷-第7卷），郭哲彰譯",
+   "cjk": 102966,
+   "words": 325
+  },
+  {
+   "id": "18",
+   "title": "增支部經典（第8卷）",
+   "status": "已获取",
+   "file": "text/18_增支部經典（第8卷）.md",
+   "source": "CBETA（南傳 N23n0007）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/N/N23/N23n0007.xml",
+   "note": "漢譯南傳大藏經，增支部經典（第8卷），郭哲彰譯",
+   "cjk": 78600,
+   "words": 118
+  },
+  {
+   "id": "19",
+   "title": "增支部經典（第9卷-第10卷）",
+   "status": "已获取",
+   "file": "text/19_增支部經典（第9卷-第10卷）.md",
+   "source": "CBETA（南傳 N24n0007）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/N/N24/N24n0007.xml",
+   "note": "漢譯南傳大藏經，增支部經典（第9卷-第10卷），郭哲彰譯",
+   "cjk": 88804,
+   "words": 174
+  },
+  {
+   "id": "20",
+   "title": "增支部經典（第11卷-第12卷）",
+   "status": "已获取",
+   "file": "text/20_增支部經典（第11卷-第12卷）.md",
+   "source": "CBETA（南傳 N25n0007）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/N/N25/N25n0007.xml",
+   "note": "漢譯南傳大藏經，增支部經典（第11卷-第12卷），郭哲彰譯",
+   "cjk": 87597,
+   "words": 123
+  },
+  {
+   "id": "21",
+   "title": "小誦經",
+   "status": "已获取",
+   "file": "text/21_小誦經.md",
+   "source": "CBETA（南傳 N26n0008）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/N/N26/N26n0008.xml",
+   "note": "漢譯南傳大藏經，小誦經，悟醒譯",
+   "cjk": 2740,
+   "words": 13
+  },
+  {
+   "id": "22",
+   "title": "法句經",
+   "status": "已获取",
+   "file": "text/22_法句經.md",
+   "source": "CBETA（南傳 N26n0009）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/N/N26/N26n0009.xml",
+   "note": "漢譯南傳大藏經，法句經，悟醒譯",
+   "cjk": 11880,
+   "words": 190
+  },
+  {
+   "id": "23",
+   "title": "自說經",
+   "status": "已获取",
+   "file": "text/23_自說經.md",
+   "source": "CBETA（南傳 N26n0010）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/N/N26/N26n0010.xml",
+   "note": "漢譯南傳大藏經，自說經，悟醒譯",
+   "cjk": 37023,
+   "words": 421
+  },
+  {
+   "id": "24",
+   "title": "如是語經",
+   "status": "已获取",
+   "file": "text/24_如是語經.md",
+   "source": "CBETA（南傳 N26n0011）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/N/N26/N26n0011.xml",
+   "note": "漢譯南傳大藏經，如是語經，悟醒譯",
+   "cjk": 25959,
+   "words": 247
+  },
+  {
+   "id": "25",
+   "title": "The Dhammapada（Max Müller 英译，SBE 第十卷）",
+   "status": "已获取",
+   "file": "text/25_The_Dhammapada（Max_Müller_英译，SBE_第十卷）.md",
+   "source": "Project Gutenberg #2017",
+   "url": "https://www.gutenberg.org/ebooks/2017",
+   "note": "巴利《法句经》英译，与汉译《法句经》对照",
+   "cjk": 0,
+   "words": 11729
+  },
+  {
+   "id": "26",
+   "title": "The Buddha's Path of Virtue: A Translation of the Dhammapada（Woodward 英译）",
+   "status": "已获取",
+   "file": "text/26_The_Buddha's_Path_of_Virtue__A_Translation_of_the_Dhammapada（Woodward_英译）.md",
+   "source": "Project Gutenberg #35185",
+   "url": "https://www.gutenberg.org/ebooks/35185",
+   "note": "巴利《法句经》英译",
+   "cjk": 0,
+   "words": 15576
+  },
+  {
+   "id": "27",
+   "title": "巴利三藏原典与全译（PTS 校订本 / Chaṭṭha Saṅgāyana 缅文第六次结集 / SuttaCentral）",
+   "status": "未下载（仅登记入口，未抓取）",
+   "file": "",
+   "source": "Pali Text Society / SuttaCentral",
+   "note": "巴利原典规模约 3000 万字，本目录只选汉译南传大藏经代表经卷；未全量抓取",
+   "cjk": 0,
+   "words": 0
+  },
+  {
+   "id": "28",
+   "title": "Dīgha Nikāya（長部，巴利原文）",
+   "status": "已获取",
+   "file": "text/28_Dīgha_Nikāya（長部，巴利原文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/1_digh/dighan1u.htm",
+   "note": "GRETIL 文件：dighan1u.htm、dighan2u.htm、dighan3u.htm；保留 PTS 卷页／BJT 页码与巴利文校勘注",
+   "cjk": 9,
+   "words": 343551
+  },
+  {
+   "id": "29",
+   "title": "Majjhima Nikāya（中部，巴利原文）",
+   "status": "已获取",
+   "file": "text/29_Majjhima_Nikāya（中部，巴利原文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/2_majjh/majjhi1u.htm",
+   "note": "GRETIL 文件：majjhi1u.htm、majjhi2u.htm、majjhi3u.htm；保留 PTS 卷页／BJT 页码与巴利文校勘注",
+   "cjk": 9,
+   "words": 467243
+  },
+  {
+   "id": "30",
+   "title": "Saṃyutta Nikāya（相應部，巴利原文）",
+   "status": "已获取",
+   "file": "text/30_Saṃyutta_Nikāya（相應部，巴利原文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/3_samyu/samyut1u.htm",
+   "note": "GRETIL 文件：samyut1u.htm…samyut5u.htm；保留 PTS 卷页／BJT 页码与巴利文校勘注",
+   "cjk": 20,
+   "words": 868063
+  },
+  {
+   "id": "31",
+   "title": "Aṅguttara Nikāya（增支部，巴利原文）",
+   "status": "已获取",
+   "file": "text/31_Aṅguttara_Nikāya（增支部，巴利原文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/4_angu/angutt1u.htm",
+   "note": "GRETIL 文件：angutt1u.htm…angutt5u.htm；保留 PTS 卷页／BJT 页码与巴利文校勘注",
+   "cjk": 20,
+   "words": 710925
+  },
+  {
+   "id": "32",
+   "title": "Khuddaka Nikāya（一）：小誦經・法句經・自說經・如是語經・經集・天宮事・餓鬼事（巴利原文）",
+   "status": "已获取",
+   "file": "text/32_Khuddaka_Nikāya（一）：小誦經・法句經・自說經・如是語經・經集・天宮事・餓鬼事（巴利原文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/5_khudd/khuddaku.htm",
+   "note": "GRETIL 文件：khuddaku.htm、dhamma1u.htm、dhamma2u.htm、udana_u.htm、itivuttu.htm、suttaniu.htm、vimanavu.htm、petavatu.htm；保留 PTS 卷页／BJT 页码与巴利文校勘注",
+   "cjk": 26,
+   "words": 145166
+  },
+  {
+   "id": "33",
+   "title": "Khuddaka Nikāya（二）：長老偈・長老尼偈・譬喻・佛種姓・所行藏（巴利原文）",
+   "status": "已获取",
+   "file": "text/33_Khuddaka_Nikāya（二）：長老偈・長老尼偈・譬喻・佛種姓・所行藏（巴利原文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/5_khudd/theragau.htm",
+   "note": "GRETIL 文件：theragau.htm、therigau.htm、apadanau.htm、buddhavu.htm、cariyapu.htm；保留 PTS 卷页／BJT 页码与巴利文校勘注",
+   "cjk": 15,
+   "words": 212895
+  },
+  {
+   "id": "34",
+   "title": "Jātaka（本生經，巴利原文）",
+   "status": "已获取",
+   "file": "text/34_Jātaka（本生經，巴利原文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/5_khudd/jataka1u.htm",
+   "note": "GRETIL 文件：jataka1u.htm…jataka6u.htm；保留 PTS 卷页／BJT 页码与巴利文校勘注",
+   "cjk": 24,
+   "words": 150337
+  },
+  {
+   "id": "35",
+   "title": "Khuddaka Nikāya（四）：大義釋・小義釋・無礙解道（巴利原文）",
+   "status": "已获取",
+   "file": "text/35_Khuddaka_Nikāya（四）：大義釋・小義釋・無礙解道（巴利原文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/5_khudd/mahanidu.htm",
+   "note": "GRETIL 文件：mahanidu.htm、cullaniu.htm、patisa1u.htm、patisa2u.htm；保留 PTS 卷页／BJT 页码与巴利文校勘注",
+   "cjk": 16,
+   "words": 561917
+  }
+ ],
+ "manifest": {
+  "stream": "02_印度佛教",
+  "book": "巴利三藏",
+  "dir": "02_印度佛教/巴利三藏",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "cbeta",
+    "cbeta": "N06n0004",
+    "fm": {
+     "title": "長部經典（第1卷-第14卷）",
+     "author": "通妙譯",
+     "edition": "漢譯南傳大藏經（元亨寺版，CBETA N 部）",
+     "source": "CBETA（南傳 N06n0004）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "漢譯南傳大藏經，長部經典（第1卷-第14卷），通妙譯"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "cbeta",
+    "cbeta": "N07n0004",
+    "fm": {
+     "title": "長部經典（第15卷-第23卷）",
+     "author": "通妙譯",
+     "edition": "漢譯南傳大藏經（元亨寺版，CBETA N 部）",
+     "source": "CBETA（南傳 N07n0004）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "漢譯南傳大藏經，長部經典（第15卷-第23卷），通妙譯"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "cbeta",
+    "cbeta": "N08n0004",
+    "fm": {
+     "title": "長部經典（第24卷-第34卷）",
+     "author": "通妙譯",
+     "edition": "漢譯南傳大藏經（元亨寺版，CBETA N 部）",
+     "source": "CBETA（南傳 N08n0004）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "漢譯南傳大藏經，長部經典（第24卷-第34卷），通妙譯"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "cbeta",
+    "cbeta": "N09n0005",
+    "fm": {
+     "title": "中部經典（第1卷-第4卷）",
+     "author": "通妙譯",
+     "edition": "漢譯南傳大藏經（元亨寺版，CBETA N 部）",
+     "source": "CBETA（南傳 N09n0005）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "漢譯南傳大藏經，中部經典（第1卷-第4卷），通妙譯"
+    }
+   },
+   {
+    "id": "05",
+    "kind": "cbeta",
+    "cbeta": "N10n0005",
+    "fm": {
+     "title": "中部經典（第5卷-第8卷）",
+     "author": "通妙譯",
+     "edition": "漢譯南傳大藏經（元亨寺版，CBETA N 部）",
+     "source": "CBETA（南傳 N10n0005）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "漢譯南傳大藏經，中部經典（第5卷-第8卷），通妙譯"
+    }
+   },
+   {
+    "id": "06",
+    "kind": "cbeta",
+    "cbeta": "N11n0005",
+    "fm": {
+     "title": "中部經典（第9卷-第12卷）",
+     "author": "通妙譯",
+     "edition": "漢譯南傳大藏經（元亨寺版，CBETA N 部）",
+     "source": "CBETA（南傳 N11n0005）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "漢譯南傳大藏經，中部經典（第9卷-第12卷），通妙譯"
+    }
+   },
+   {
+    "id": "07",
+    "kind": "cbeta",
+    "cbeta": "N12n0005",
+    "fm": {
+     "title": "中部經典（第13卷-第16卷）",
+     "author": "通妙譯",
+     "edition": "漢譯南傳大藏經（元亨寺版，CBETA N 部）",
+     "source": "CBETA（南傳 N12n0005）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "漢譯南傳大藏經，中部經典（第13卷-第16卷），通妙譯"
+    }
+   },
+   {
+    "id": "08",
+    "kind": "cbeta",
+    "cbeta": "N13n0006",
+    "fm": {
+     "title": "相應部經典（第1卷-第11卷）",
+     "author": "通妙譯",
+     "edition": "漢譯南傳大藏經（元亨寺版，CBETA N 部）",
+     "source": "CBETA（南傳 N13n0006）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "漢譯南傳大藏經，相應部經典（第1卷-第11卷），通妙譯"
+    }
+   },
+   {
+    "id": "09",
+    "kind": "cbeta",
+    "cbeta": "N14n0006",
+    "fm": {
+     "title": "相應部經典（第12卷-第21卷）",
+     "author": "雲庵譯",
+     "edition": "漢譯南傳大藏經（元亨寺版，CBETA N 部）",
+     "source": "CBETA（南傳 N14n0006）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "漢譯南傳大藏經，相應部經典（第12卷-第21卷），雲庵譯"
+    }
+   },
+   {
+    "id": "10",
+    "kind": "cbeta",
+    "cbeta": "N15n0006",
+    "fm": {
+     "title": "相應部經典（第22卷-第34卷）",
+     "author": "雲庵譯",
+     "edition": "漢譯南傳大藏經（元亨寺版，CBETA N 部）",
+     "source": "CBETA（南傳 N15n0006）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "漢譯南傳大藏經，相應部經典（第22卷-第34卷），雲庵譯"
+    }
+   },
+   {
+    "id": "11",
+    "kind": "cbeta",
+    "cbeta": "N16n0006",
+    "fm": {
+     "title": "相應部經典（第35卷-第41卷）",
+     "author": "雲庵譯",
+     "edition": "漢譯南傳大藏經（元亨寺版，CBETA N 部）",
+     "source": "CBETA（南傳 N16n0006）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "漢譯南傳大藏經，相應部經典（第35卷-第41卷），雲庵譯"
+    }
+   },
+   {
+    "id": "12",
+    "kind": "cbeta",
+    "cbeta": "N17n0006",
+    "fm": {
+     "title": "相應部經典（第42卷-第47卷）",
+     "author": "雲庵譯",
+     "edition": "漢譯南傳大藏經（元亨寺版，CBETA N 部）",
+     "source": "CBETA（南傳 N17n0006）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "漢譯南傳大藏經，相應部經典（第42卷-第47卷），雲庵譯"
+    }
+   },
+   {
+    "id": "13",
+    "kind": "cbeta",
+    "cbeta": "N18n0006",
+    "fm": {
+     "title": "相應部經典（第48卷-第56卷）",
+     "author": "雲庵譯",
+     "edition": "漢譯南傳大藏經（元亨寺版，CBETA N 部）",
+     "source": "CBETA（南傳 N18n0006）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "漢譯南傳大藏經，相應部經典（第48卷-第56卷），雲庵譯"
+    }
+   },
+   {
+    "id": "14",
+    "kind": "cbeta",
+    "cbeta": "N19n0007",
+    "fm": {
+     "title": "增支部經典（第1卷-第3卷）",
+     "author": "葉慶春譯",
+     "edition": "漢譯南傳大藏經（元亨寺版，CBETA N 部）",
+     "source": "CBETA（南傳 N19n0007）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "漢譯南傳大藏經，增支部經典（第1卷-第3卷），葉慶春譯"
+    }
+   },
+   {
+    "id": "15",
+    "kind": "cbeta",
+    "cbeta": "N20n0007",
+    "fm": {
+     "title": "增支部經典（第4卷）",
+     "author": "關世謙譯",
+     "edition": "漢譯南傳大藏經（元亨寺版，CBETA N 部）",
+     "source": "CBETA（南傳 N20n0007）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "漢譯南傳大藏經，增支部經典（第4卷），關世謙譯"
+    }
+   },
+   {
+    "id": "16",
+    "kind": "cbeta",
+    "cbeta": "N21n0007",
+    "fm": {
+     "title": "增支部經典（第5卷）",
+     "author": "郭哲彰譯",
+     "edition": "漢譯南傳大藏經（元亨寺版，CBETA N 部）",
+     "source": "CBETA（南傳 N21n0007）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "漢譯南傳大藏經，增支部經典（第5卷），郭哲彰譯"
+    }
+   },
+   {
+    "id": "17",
+    "kind": "cbeta",
+    "cbeta": "N22n0007",
+    "fm": {
+     "title": "增支部經典（第6卷-第7卷）",
+     "author": "郭哲彰譯",
+     "edition": "漢譯南傳大藏經（元亨寺版，CBETA N 部）",
+     "source": "CBETA（南傳 N22n0007）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "漢譯南傳大藏經，增支部經典（第6卷-第7卷），郭哲彰譯"
+    }
+   },
+   {
+    "id": "18",
+    "kind": "cbeta",
+    "cbeta": "N23n0007",
+    "fm": {
+     "title": "增支部經典（第8卷）",
+     "author": "郭哲彰譯",
+     "edition": "漢譯南傳大藏經（元亨寺版，CBETA N 部）",
+     "source": "CBETA（南傳 N23n0007）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "漢譯南傳大藏經，增支部經典（第8卷），郭哲彰譯"
+    }
+   },
+   {
+    "id": "19",
+    "kind": "cbeta",
+    "cbeta": "N24n0007",
+    "fm": {
+     "title": "增支部經典（第9卷-第10卷）",
+     "author": "郭哲彰譯",
+     "edition": "漢譯南傳大藏經（元亨寺版，CBETA N 部）",
+     "source": "CBETA（南傳 N24n0007）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "漢譯南傳大藏經，增支部經典（第9卷-第10卷），郭哲彰譯"
+    }
+   },
+   {
+    "id": "20",
+    "kind": "cbeta",
+    "cbeta": "N25n0007",
+    "fm": {
+     "title": "增支部經典（第11卷-第12卷）",
+     "author": "郭哲彰譯",
+     "edition": "漢譯南傳大藏經（元亨寺版，CBETA N 部）",
+     "source": "CBETA（南傳 N25n0007）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "漢譯南傳大藏經，增支部經典（第11卷-第12卷），郭哲彰譯"
+    }
+   },
+   {
+    "id": "21",
+    "kind": "cbeta",
+    "cbeta": "N26n0008",
+    "fm": {
+     "title": "小誦經",
+     "author": "悟醒譯",
+     "edition": "漢譯南傳大藏經（元亨寺版，CBETA N 部）",
+     "source": "CBETA（南傳 N26n0008）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "漢譯南傳大藏經，小誦經，悟醒譯"
+    }
+   },
+   {
+    "id": "22",
+    "kind": "cbeta",
+    "cbeta": "N26n0009",
+    "fm": {
+     "title": "法句經",
+     "author": "悟醒譯",
+     "edition": "漢譯南傳大藏經（元亨寺版，CBETA N 部）",
+     "source": "CBETA（南傳 N26n0009）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "漢譯南傳大藏經，法句經，悟醒譯"
+    }
+   },
+   {
+    "id": "23",
+    "kind": "cbeta",
+    "cbeta": "N26n0010",
+    "fm": {
+     "title": "自說經",
+     "author": "悟醒譯",
+     "edition": "漢譯南傳大藏經（元亨寺版，CBETA N 部）",
+     "source": "CBETA（南傳 N26n0010）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "漢譯南傳大藏經，自說經，悟醒譯"
+    }
+   },
+   {
+    "id": "24",
+    "kind": "cbeta",
+    "cbeta": "N26n0011",
+    "fm": {
+     "title": "如是語經",
+     "author": "悟醒譯",
+     "edition": "漢譯南傳大藏經（元亨寺版，CBETA N 部）",
+     "source": "CBETA（南傳 N26n0011）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "漢譯南傳大藏經，如是語經，悟醒譯"
+    }
+   },
+   {
+    "id": "25",
+    "kind": "gutenberg",
+    "ebook": 2017,
+    "fm": {
+     "title": "The Dhammapada（Max Müller 英译，SBE 第十卷）",
+     "author": "F. Max Müller 译",
+     "edition": "Sacred Books of the East, Vol. X（1881）",
+     "source": "Project Gutenberg #2017",
+     "license": "公有领域（Project Gutenberg）",
+     "note": "巴利《法句经》英译，与汉译《法句经》对照"
+    }
+   },
+   {
+    "id": "26",
+    "kind": "gutenberg",
+    "ebook": 35185,
+    "fm": {
+     "title": "The Buddha's Path of Virtue: A Translation of the Dhammapada（Woodward 英译）",
+     "author": "F. L. Woodward 译",
+     "edition": "1921",
+     "source": "Project Gutenberg #35185",
+     "license": "公有领域（Project Gutenberg）",
+     "note": "巴利《法句经》英译"
+    }
+   },
+   {
+    "id": "27",
+    "kind": "manual",
+    "status": "未下载（仅登记入口，未抓取）",
+    "fm": {
+     "title": "巴利三藏原典与全译（PTS 校订本 / Chaṭṭha Saṅgāyana 缅文第六次结集 / SuttaCentral）",
+     "source": "Pali Text Society / SuttaCentral"
+    },
+    "note": "巴利原典规模约 3000 万字，本目录只选汉译南传大藏经代表经卷；未全量抓取"
+   },
+   {
+    "id": "28",
+    "name": "gretil_digha",
+    "fmt": "html",
+    "urls": [
+     "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/1_digh/dighan1u.htm",
+     "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/1_digh/dighan2u.htm",
+     "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/1_digh/dighan3u.htm"
+    ],
+    "headings": [
+     "長部（一）",
+     "長部（二）",
+     "長部（三）"
+    ],
+    "fm": {
+     "title": "Dīgha Nikāya（長部，巴利原文）",
+     "author": "佛陀及弟子（巴利三藏）",
+     "edition": "PTS 本（GRETIL 电子文本，据 Sri Lanka Tripitaka Project 录入，UTF-8 转写）",
+     "source": "GRETIL",
+     "license": "GRETIL 收录；文件声明「COPYRIGHT AND TERMS OF USAGE AS FOR SOURCE FILE」（源文件：Sri Lanka Tripitaka Project 巴利三藏电子文本），仅供学术参考，需注明出处",
+     "note": "GRETIL 文件：dighan1u.htm、dighan2u.htm、dighan3u.htm；保留 PTS 卷页／BJT 页码与巴利文校勘注"
+    },
+    "kind": "url"
+   },
+   {
+    "id": "29",
+    "name": "gretil_majjhima",
+    "fmt": "html",
+    "urls": [
+     "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/2_majjh/majjhi1u.htm",
+     "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/2_majjh/majjhi2u.htm",
+     "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/2_majjh/majjhi3u.htm"
+    ],
+    "headings": [
+     "中部（一）",
+     "中部（二）",
+     "中部（三）"
+    ],
+    "fm": {
+     "title": "Majjhima Nikāya（中部，巴利原文）",
+     "author": "佛陀及弟子（巴利三藏）",
+     "edition": "PTS 本（GRETIL 电子文本，据 Sri Lanka Tripitaka Project 录入，UTF-8 转写）",
+     "source": "GRETIL",
+     "license": "GRETIL 收录；文件声明「COPYRIGHT AND TERMS OF USAGE AS FOR SOURCE FILE」（源文件：Sri Lanka Tripitaka Project 巴利三藏电子文本），仅供学术参考，需注明出处",
+     "note": "GRETIL 文件：majjhi1u.htm、majjhi2u.htm、majjhi3u.htm；保留 PTS 卷页／BJT 页码与巴利文校勘注"
+    },
+    "kind": "url"
+   },
+   {
+    "id": "30",
+    "name": "gretil_samyutta",
+    "fmt": "html",
+    "urls": [
+     "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/3_samyu/samyut1u.htm",
+     "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/3_samyu/samyut2u.htm",
+     "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/3_samyu/samyut3u.htm",
+     "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/3_samyu/samyut4u.htm",
+     "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/3_samyu/samyut5u.htm"
+    ],
+    "headings": [
+     "相應部（一）",
+     "相應部（二）",
+     "相應部（三）",
+     "相應部（四）",
+     "相應部（五）"
+    ],
+    "fm": {
+     "title": "Saṃyutta Nikāya（相應部，巴利原文）",
+     "author": "佛陀及弟子（巴利三藏）",
+     "edition": "PTS 本（GRETIL 电子文本，据 Sri Lanka Tripitaka Project 录入，UTF-8 转写）",
+     "source": "GRETIL",
+     "license": "GRETIL 收录；文件声明「COPYRIGHT AND TERMS OF USAGE AS FOR SOURCE FILE」（源文件：Sri Lanka Tripitaka Project 巴利三藏电子文本），仅供学术参考，需注明出处",
+     "note": "GRETIL 文件：samyut1u.htm…samyut5u.htm；保留 PTS 卷页／BJT 页码与巴利文校勘注"
+    },
+    "kind": "url"
+   },
+   {
+    "id": "31",
+    "name": "gretil_anguttara",
+    "fmt": "html",
+    "urls": [
+     "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/4_angu/angutt1u.htm",
+     "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/4_angu/angutt2u.htm",
+     "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/4_angu/angutt3u.htm",
+     "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/4_angu/angutt4u.htm",
+     "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/4_angu/angutt5u.htm"
+    ],
+    "headings": [
+     "增支部（一）",
+     "增支部（二）",
+     "增支部（三）",
+     "增支部（四）",
+     "增支部（五）"
+    ],
+    "fm": {
+     "title": "Aṅguttara Nikāya（增支部，巴利原文）",
+     "author": "佛陀及弟子（巴利三藏）",
+     "edition": "PTS 本（GRETIL 电子文本，据 Sri Lanka Tripitaka Project 录入，UTF-8 转写）",
+     "source": "GRETIL",
+     "license": "GRETIL 收录；文件声明「COPYRIGHT AND TERMS OF USAGE AS FOR SOURCE FILE」（源文件：Sri Lanka Tripitaka Project 巴利三藏电子文本），仅供学术参考，需注明出处",
+     "note": "GRETIL 文件：angutt1u.htm…angutt5u.htm；保留 PTS 卷页／BJT 页码与巴利文校勘注"
+    },
+    "kind": "url"
+   },
+   {
+    "id": "32",
+    "name": "gretil_khuddaka_1",
+    "fmt": "html",
+    "urls": [
+     "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/5_khudd/khuddaku.htm",
+     "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/5_khudd/dhamma1u.htm",
+     "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/5_khudd/dhamma2u.htm",
+     "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/5_khudd/udana_u.htm",
+     "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/5_khudd/itivuttu.htm",
+     "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/5_khudd/suttaniu.htm",
+     "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/5_khudd/vimanavu.htm",
+     "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/5_khudd/petavatu.htm"
+    ],
+    "headings": [
+     "小誦經（Khuddakapāṭha）",
+     "法句經（Dhammapada）上",
+     "法句經（Dhammapada）下",
+     "自說經（Udāna）",
+     "如是語經（Itivuttaka）",
+     "經集（Suttanipāta）",
+     "天宮事（Vimānavatthu）",
+     "餓鬼事（Petavatthu）"
+    ],
+    "fm": {
+     "title": "Khuddaka Nikāya（一）：小誦經・法句經・自說經・如是語經・經集・天宮事・餓鬼事（巴利原文）",
+     "author": "佛陀及弟子（巴利三藏）",
+     "edition": "PTS 本（GRETIL 电子文本，据 Sri Lanka Tripitaka Project 录入，UTF-8 转写）",
+     "source": "GRETIL",
+     "license": "GRETIL 收录；文件声明「COPYRIGHT AND TERMS OF USAGE AS FOR SOURCE FILE」（源文件：Sri Lanka Tripitaka Project 巴利三藏电子文本），仅供学术参考，需注明出处",
+     "note": "GRETIL 文件：khuddaku.htm、dhamma1u.htm、dhamma2u.htm、udana_u.htm、itivuttu.htm、suttaniu.htm、vimanavu.htm、petavatu.htm；保留 PTS 卷页／BJT 页码与巴利文校勘注"
+    },
+    "kind": "url"
+   },
+   {
+    "id": "33",
+    "name": "gretil_khuddaka_2",
+    "fmt": "html",
+    "urls": [
+     "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/5_khudd/theragau.htm",
+     "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/5_khudd/therigau.htm",
+     "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/5_khudd/apadanau.htm",
+     "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/5_khudd/buddhavu.htm",
+     "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/5_khudd/cariyapu.htm"
+    ],
+    "headings": [
+     "長老偈（Theragāthā）",
+     "長老尼偈（Therīgāthā）",
+     "譬喻（Apadāna）",
+     "佛種姓（Buddhavaṃsa）",
+     "所行藏（Cariyāpiṭaka）"
+    ],
+    "fm": {
+     "title": "Khuddaka Nikāya（二）：長老偈・長老尼偈・譬喻・佛種姓・所行藏（巴利原文）",
+     "author": "佛陀及弟子（巴利三藏）",
+     "edition": "PTS 本（GRETIL 电子文本，据 Sri Lanka Tripitaka Project 录入，UTF-8 转写）",
+     "source": "GRETIL",
+     "license": "GRETIL 收录；文件声明「COPYRIGHT AND TERMS OF USAGE AS FOR SOURCE FILE」（源文件：Sri Lanka Tripitaka Project 巴利三藏电子文本），仅供学术参考，需注明出处",
+     "note": "GRETIL 文件：theragau.htm、therigau.htm、apadanau.htm、buddhavu.htm、cariyapu.htm；保留 PTS 卷页／BJT 页码与巴利文校勘注"
+    },
+    "kind": "url"
+   },
+   {
+    "id": "34",
+    "name": "gretil_jataka",
+    "fmt": "html",
+    "urls": [
+     "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/5_khudd/jataka1u.htm",
+     "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/5_khudd/jataka2u.htm",
+     "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/5_khudd/jataka3u.htm",
+     "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/5_khudd/jataka4u.htm",
+     "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/5_khudd/jataka5u.htm",
+     "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/5_khudd/jataka6u.htm"
+    ],
+    "headings": [
+     "本生經（一）",
+     "本生經（二）",
+     "本生經（三）",
+     "本生經（四）",
+     "本生經（五）",
+     "本生經（六）"
+    ],
+    "fm": {
+     "title": "Jātaka（本生經，巴利原文）",
+     "author": "佛陀及弟子（巴利三藏）",
+     "edition": "PTS 本（GRETIL 电子文本，据 Sri Lanka Tripitaka Project 录入，UTF-8 转写）",
+     "source": "GRETIL",
+     "license": "GRETIL 收录；文件声明「COPYRIGHT AND TERMS OF USAGE AS FOR SOURCE FILE」（源文件：Sri Lanka Tripitaka Project 巴利三藏电子文本），仅供学术参考，需注明出处",
+     "note": "GRETIL 文件：jataka1u.htm…jataka6u.htm；保留 PTS 卷页／BJT 页码与巴利文校勘注"
+    },
+    "kind": "url"
+   },
+   {
+    "id": "35",
+    "name": "gretil_khuddaka_4",
+    "fmt": "html",
+    "urls": [
+     "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/5_khudd/mahanidu.htm",
+     "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/5_khudd/cullaniu.htm",
+     "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/5_khudd/patisa1u.htm",
+     "http://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/5_khudd/patisa2u.htm"
+    ],
+    "headings": [
+     "大義釋（Mahāniddesa）",
+     "小義釋（Cullaniddesa）",
+     "無礙解道（一）（Paṭisambhidāmagga）",
+     "無礙解道（二）（Paṭisambhidāmagga）"
+    ],
+    "fm": {
+     "title": "Khuddaka Nikāya（四）：大義釋・小義釋・無礙解道（巴利原文）",
+     "author": "佛陀及弟子（巴利三藏）",
+     "edition": "PTS 本（GRETIL 电子文本，据 Sri Lanka Tripitaka Project 录入，UTF-8 转写）",
+     "source": "GRETIL",
+     "license": "GRETIL 收录；文件声明「COPYRIGHT AND TERMS OF USAGE AS FOR SOURCE FILE」（源文件：Sri Lanka Tripitaka Project 巴利三藏电子文本），仅供学术参考，需注明出处",
+     "note": "GRETIL 文件：mahanidu.htm、cullaniu.htm、patisa1u.htm、patisa2u.htm；保留 PTS 卷页／BJT 页码与巴利文校勘注"
+    },
+    "kind": "url"
+   }
+  ]
+ }
+}

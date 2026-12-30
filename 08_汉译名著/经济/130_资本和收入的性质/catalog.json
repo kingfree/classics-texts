@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "130. [美] 欧文·费雪 资本和收入的性质",
+ "dir": "08_汉译名著/经济/130_资本和收入的性质",
+ "texts": [
+  {
+   "id": "01",
+   "title": "费雪：资本和收入的性质（The Nature of Capital and Income，英文原著）",
+   "status": "已获取",
+   "file": "text/01_费雪：资本和收入的性质（The_Nature_of_Capital_and_Income，英文原著）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/natureofcapitali01fish/natureofcapitali01fish_djvu.txt",
+   "note": "英文原著",
+   "cjk": 0,
+   "words": 127040
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "130. [美] 欧文·费雪 资本和收入的性质",
+  "dir": "08_汉译名著/经济/130_资本和收入的性质",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/natureofcapitali01fish/natureofcapitali01fish_djvu.txt",
+    "fmt": "txt",
+    "name": "natureofcapitali01fish",
+    "fm": {
+     "title": "费雪：资本和收入的性质（The Nature of Capital and Income，英文原著）",
+     "author": "欧文·费雪",
+     "edition": "1906 年初版（archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（作者 1947 年卒，逝世满 70 年（英/欧，2018 年起）；1906 年初版，美国出版满 95 年）",
+     "note": "英文原著"
+    },
+    "path": "（本地源件，未随库发布）"
+   }
+  ]
+ }
+}

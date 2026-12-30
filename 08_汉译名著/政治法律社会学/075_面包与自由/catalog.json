@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "075_面包与自由",
+ "dir": "08_汉译名著/政治法律社会学/075_面包与自由",
+ "texts": [
+  {
+   "id": "01",
+   "title": "克鲁泡特金：面包与自由（The Conquest of Bread，英译）",
+   "status": "已获取",
+   "file": "text/01_克鲁泡特金：面包与自由（The_Conquest_of_Bread，英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/23428",
+   "note": "原文为法文",
+   "cjk": 0,
+   "words": 73162
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "075_面包与自由",
+  "dir": "08_汉译名著/政治法律社会学/075_面包与自由",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 23428,
+    "fm": {
+     "title": "克鲁泡特金：面包与自由（The Conquest of Bread，英译）",
+     "author": "[俄] 克鲁泡特金",
+     "edition": "英译（Gutenberg 校本）",
+     "source": "Project Gutenberg",
+     "license": "公有领域：作者逝世逾 70 年（英/欧/日），出版满 95 年（美国），逝世逾 50 年（中国口径）；Project Gutenberg 公有领域电子书",
+     "note": "原文为法文"
+    }
+   }
+  ]
+ }
+}

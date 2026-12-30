@@ -1,0 +1,39 @@
+{
+ "stream": "08_汉译名著",
+ "book": "066_论特权：第三等级是什么？",
+ "dir": "08_汉译名著/政治法律社会学/066_论特权：第三等级是什么？",
+ "texts": [
+  {
+   "id": "01",
+   "title": "西耶斯：论特权·第三等级是什么？（Qu’est-ce que le tiers état ?，法文原文）",
+   "status": "已获取",
+   "file": "text/01_西耶斯：论特权·第三等级是什么？（Qu’est-ce_que_le_tiers_état__，法文原文）.md",
+   "source": "维基文库",
+   "url": "https://fr.wikisource.org/wiki/Qu%E2%80%99est-ce%20que%20le%20tiers%20%C3%A9tat%20%3F%20(Champion%2C%201888)%2FQu%E2%80%99est-ce%20que%20le%20tiers%20%C3%A9tat%20%3F",
+   "note": "原文语种照录",
+   "cjk": 0,
+   "words": 26720
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "066_论特权：第三等级是什么？",
+  "dir": "08_汉译名著/政治法律社会学/066_论特权：第三等级是什么？",
+  "texts": [
+   {
+    "kind": "wikisource",
+    "site": "fr.wikisource.org",
+    "title": "Qu’est-ce que le tiers état ? (Champion, 1888)/Qu’est-ce que le tiers état ?",
+    "fm": {
+     "author": "[法] 西耶斯",
+     "source": "维基文库",
+     "license": "公有领域（作者逝世逾 70 年；维基文库开放校对文本）",
+     "edition": "法文原文，Société de l’Histoire de la Révolution Française / Champion, 1888",
+     "note": "原文语种照录",
+     "title": "西耶斯：论特权·第三等级是什么？（Qu’est-ce que le tiers état ?，法文原文）"
+    },
+    "id": "01"
+   }
+  ]
+ }
+}

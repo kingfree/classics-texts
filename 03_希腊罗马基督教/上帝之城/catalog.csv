@@ -1,0 +1,4 @@
+﻿id,书目条目,获取状态,文本文件,来源,汉字数,英文词数,备注
+"01","上帝之城 卷一（Marcus Dods 译本）","已获取","text/01_上帝之城_卷一（Marcus_Dods_译本）.md","Project Gutenberg","0","229985","第 1–10 卷（上）"
+"02","上帝之城 卷二（Marcus Dods 译本）","已获取","text/02_上帝之城_卷二（Marcus_Dods_译本）.md","Project Gutenberg","0","237259","第 11–22 卷（下）"
+"03","De Civitate Dei Libri XXII（拉丁文原本）","已获取","text/03_De_Civitate_Dei_Libri_XXII（拉丁文原本）.md","archive.org","0","329281","拉丁文 22 卷原文；OCR 纯文本"

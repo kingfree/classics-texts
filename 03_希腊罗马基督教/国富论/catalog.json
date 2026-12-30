@@ -1,0 +1,134 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "国富论",
+ "dir": "03_希腊罗马基督教/国富论",
+ "texts": [
+  {
+   "id": 3300,
+   "title": "国富论（An Inquiry into the Nature and Causes of the Wealth of Nations，英文全本）",
+   "status": "已获取",
+   "file": "text/3300_国富论（An_Inquiry_into_the_Nature_and_Causes_of_the_Wealth_of_Nations，英文全本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/3300",
+   "note": "五卷全本",
+   "cjk": 0,
+   "words": 378748
+  },
+  {
+   "id": 38194,
+   "title": "国富论（Garnier 编注本）",
+   "status": "已获取",
+   "file": "text/38194_国富论（Garnier_编注本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/38194",
+   "note": "附 Garnier 注释的英文全本",
+   "cjk": 0,
+   "words": 415521
+  },
+  {
+   "id": "03",
+   "title": "国富论 卷一（1776 年初版）",
+   "status": "已获取",
+   "file": "text/03_国富论_卷一（1776_年初版）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/inquiryintonatur01smit_2/inquiryintonatur01smit_2_djvu.txt",
+   "note": "初版 OCR 纯文本（旧式长 s 拼写）",
+   "cjk": 0,
+   "words": 169376
+  },
+  {
+   "id": "04",
+   "title": "国富论 卷二（1776 年初版）",
+   "status": "已获取",
+   "file": "text/04_国富论_卷二（1776_年初版）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/inquiryintonatur02smit_0/inquiryintonatur02smit_0_djvu.txt",
+   "note": "初版 OCR 纯文本（旧式长 s 拼写）",
+   "cjk": 0,
+   "words": 202013
+  },
+  {
+   "id": "05",
+   "title": "国富论现代校勘本与中译本（Glasgow 版、郭大力/王亚南中译等）",
+   "status": "未下载（现代版权译本，版权保护）",
+   "file": "",
+   "source": "Oxford / 中华书局等",
+   "note": "现代版权整理本/译本，仅登记未下载",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "国富论",
+  "dir": "03_希腊罗马基督教/国富论",
+  "texts": [
+   {
+    "id": 3300,
+    "kind": "gutenberg",
+    "ebook": 3300,
+    "fm": {
+     "title": "国富论（An Inquiry into the Nature and Causes of the Wealth of Nations，英文全本）",
+     "author": "亚当·斯密",
+     "edition": "Project Gutenberg #3300",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #3300，1776 年英文原本系统）",
+     "note": "五卷全本"
+    }
+   },
+   {
+    "id": 38194,
+    "kind": "gutenberg",
+    "ebook": 38194,
+    "fm": {
+     "title": "国富论（Garnier 编注本）",
+     "author": "亚当·斯密",
+     "edition": "Project Gutenberg #38194（Garnier 编注，19 世纪法文版英文本）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #38194，M. Garnier 编注）",
+     "note": "附 Garnier 注释的英文全本"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "url",
+    "url": "https://archive.org/download/inquiryintonatur01smit_2/inquiryintonatur01smit_2_djvu.txt",
+    "fmt": "txt",
+    "name": "smith_wealth_1776_vol1",
+    "fm": {
+     "title": "国富论 卷一（1776 年初版）",
+     "author": "亚当·斯密",
+     "edition": "1776 年伦敦初版 卷一",
+     "source": "archive.org",
+     "license": "公有领域（archive.org 扫描本，1776 年初版）",
+     "note": "初版 OCR 纯文本（旧式长 s 拼写）"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "url",
+    "url": "https://archive.org/download/inquiryintonatur02smit_0/inquiryintonatur02smit_0_djvu.txt",
+    "fmt": "txt",
+    "name": "smith_wealth_1776_vol2",
+    "fm": {
+     "title": "国富论 卷二（1776 年初版）",
+     "author": "亚当·斯密",
+     "edition": "1776 年伦敦初版 卷二",
+     "source": "archive.org",
+     "license": "公有领域（archive.org 扫描本，1776 年初版）",
+     "note": "初版 OCR 纯文本（旧式长 s 拼写）"
+    }
+   },
+   {
+    "id": "05",
+    "kind": "manual",
+    "status": "未下载（现代版权译本，版权保护）",
+    "fm": {
+     "title": "国富论现代校勘本与中译本（Glasgow 版、郭大力/王亚南中译等）",
+     "source": "Oxford / 中华书局等"
+    },
+    "note": "现代版权整理本/译本，仅登记未下载"
+   }
+  ]
+ }
+}

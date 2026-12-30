@@ -1,0 +1,60 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "44. 马丁·路德 《三篇论文》《桌边谈》",
+ "dir": "07_艾德勒书单/044_马丁·路德_三篇论文·桌边谈",
+ "texts": [
+  {
+   "id": "01",
+   "title": "路德：桌边谈选（Selections from the Table Talk of Martin Luther）",
+   "status": "已获取",
+   "file": "text/01_路德：桌边谈选（Selections_from_the_Table_Talk_of_Martin_Luther）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/9841",
+   "note": "英译选本",
+   "cjk": 0,
+   "words": 33541
+  },
+  {
+   "id": "02",
+   "title": "马丁·路德 《三篇论文》《桌边谈》（未获取部分）",
+   "status": "未获取（《三篇论文》Gutenberg 未检出）",
+   "file": "",
+   "source": "Project Gutenberg",
+   "note": "Gutenberg（Luther treatise christian liberty 无结果）；仅抓得《桌边谈选》",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "44. 马丁·路德 《三篇论文》《桌边谈》",
+  "dir": "07_艾德勒书单/044_马丁·路德_三篇论文·桌边谈",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 9841,
+    "fm": {
+     "title": "路德：桌边谈选（Selections from the Table Talk of Martin Luther）",
+     "author": "马丁·路德",
+     "edition": "Project Gutenberg #9841",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #9841；作者 1546 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英译选本"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "manual",
+    "status": "未获取（《三篇论文》Gutenberg 未检出）",
+    "fm": {
+     "title": "马丁·路德 《三篇论文》《桌边谈》（未获取部分）",
+     "author": "马丁·路德",
+     "source": "Project Gutenberg",
+     "note": "Gutenberg（Luther treatise christian liberty 无结果）；仅抓得《桌边谈选》"
+    },
+    "note": "Gutenberg（Luther treatise christian liberty 无结果）；仅抓得《桌边谈选》"
+   }
+  ]
+ }
+}

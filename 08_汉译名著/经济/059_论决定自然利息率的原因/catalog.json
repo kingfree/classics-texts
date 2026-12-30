@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "59. [英] 约瑟夫·马西 论决定自然利息率的原因",
+ "dir": "08_汉译名著/经济/059_论决定自然利息率的原因",
+ "texts": [
+  {
+   "id": "01",
+   "title": "马西：论决定自然利息率的原因（An Essay on the Governing Causes of the Natural Rate of Interest，英文原著）",
+   "status": "已获取",
+   "file": "text/01_马西：论决定自然利息率的原因（An_Essay_on_the_Governing_Causes_of_the_Natural_Rate_of_Interest，英文原著）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/bim_eighteenth-century_an-essay-on-the-governin_massie-j-joseph_1750/bim_eighteenth-century_an-essay-on-the-governin_massie-j-joseph_1750_djvu.txt",
+   "note": "英文原著",
+   "cjk": 0,
+   "words": 20283
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "59. [英] 约瑟夫·马西 论决定自然利息率的原因",
+  "dir": "08_汉译名著/经济/059_论决定自然利息率的原因",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/bim_eighteenth-century_an-essay-on-the-governin_massie-j-joseph_1750/bim_eighteenth-century_an-essay-on-the-governin_massie-j-joseph_1750_djvu.txt",
+    "fmt": "txt",
+    "name": "bim_eighteenth-century_an-essay-on-the-governin_massie-j-jos",
+    "fm": {
+     "title": "马西：论决定自然利息率的原因（An Essay on the Governing Causes of the Natural Rate of Interest，英文原著）",
+     "author": "约瑟夫·马西",
+     "edition": "1750 年初版（archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（作者 1784 年卒；1750 年出版，美国出版满 95 年）",
+     "note": "英文原著"
+    },
+    "path": "（本地源件，未随库发布）"
+   }
+  ]
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "历史",
+ "dir": "03_希腊罗马基督教/历史",
+ "texts": [
+  {
+   "id": "01",
+   "title": "历史（G. C. Macaulay 译本，卷一）",
+   "status": "已获取",
+   "file": "text/01_历史（G._C._Macaulay_译本，卷一）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/2707",
+   "note": "卷一至卷四（原书 9 卷），共 2 册",
+   "cjk": 0,
+   "words": 159722
+  },
+  {
+   "id": "02",
+   "title": "历史（G. C. Macaulay 译本，卷二）",
+   "status": "已获取",
+   "file": "text/02_历史（G._C._Macaulay_译本，卷二）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/2456",
+   "note": "卷五至卷九，续册",
+   "cjk": 0,
+   "words": 145600
+  },
+  {
+   "id": "03",
+   "title": "历史（Herodoti Historiarum Libri IX，拉丁文）",
+   "status": "已获取",
+   "file": "text/03_历史（Herodoti_Historiarum_Libri_IX，拉丁文）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/56842",
+   "note": "拉丁文九卷本，附拉丁注疏",
+   "cjk": 0,
+   "words": 187176
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "历史",
+  "dir": "03_希腊罗马基督教/历史",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 2707,
+    "fm": {
+     "title": "历史（G. C. Macaulay 译本，卷一）",
+     "author": "希罗多德",
+     "edition": "Project Gutenberg #2707",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #2707，G. C. Macaulay 译）",
+     "note": "卷一至卷四（原书 9 卷），共 2 册"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 2456,
+    "fm": {
+     "title": "历史（G. C. Macaulay 译本，卷二）",
+     "author": "希罗多德",
+     "edition": "Project Gutenberg #2456",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #2456，G. C. Macaulay 译）",
+     "note": "卷五至卷九，续册"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "gutenberg",
+    "ebook": 56842,
+    "fm": {
+     "title": "历史（Herodoti Historiarum Libri IX，拉丁文）",
+     "author": "希罗多德",
+     "edition": "Project Gutenberg #56842（拉丁文本）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #56842，拉丁文原本（无编译者））",
+     "note": "拉丁文九卷本，附拉丁注疏"
+    }
+   }
+  ]
+ }
+}

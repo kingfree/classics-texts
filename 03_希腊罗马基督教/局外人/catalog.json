@@ -1,0 +1,90 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "局外人",
+ "dir": "03_希腊罗马基督教/局外人",
+ "texts": [
+  {
+   "id": "01",
+   "title": "L'Étranger（法文原文，1942）",
+   "status": "已获取",
+   "file": "text/01_L'Étranger（法文原文，1942）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/camus-l-etranger/Camus-L_Etranger_djvu.txt",
+   "note": "中篇小说法文原文全本（两部）；archive.org 公开文本，无借阅限制",
+   "cjk": 0,
+   "words": 34649
+  },
+  {
+   "id": "02",
+   "title": "The Stranger（Stuart Gilbert 英译本，1946）",
+   "status": "已获取",
+   "file": "text/02_The_Stranger（Stuart_Gilbert_英译本，1946）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/camus-albert-the-stranger_202508/CAMUS%2C%20Albert%20-%20The%20Stranger_djvu.txt",
+   "note": "Stuart Gilbert 经典英译全本（Vintage 版）；archive.org 公开文本，无借阅限制",
+   "cjk": 0,
+   "words": 37261
+  },
+  {
+   "id": "03",
+   "title": "现代中文译本《局外人》",
+   "status": "未下载（版权保护）",
+   "file": "",
+   "source": "—",
+   "note": "现代中文全译本（如柳鸣九、郭宏安等译本，多家出版社）登记未下载",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "局外人",
+  "dir": "03_希腊罗马基督教/局外人",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "path": "03_希腊罗马基督教/局外人/sources/camus_letranger_fr.txt",
+    "url": "https://archive.org/download/camus-l-etranger/Camus-L_Etranger_djvu.txt",
+    "name": "camus_letranger_fr",
+    "fm": {
+     "title": "L'Étranger（法文原文，1942）",
+     "author": "阿尔贝·加缪（Albert Camus, 1913–1960）",
+     "edition": "Paris: Gallimard, 1942；archive.org 公开文本（Ebooks libres et gratuits 2011 版）",
+     "source": "archive.org",
+     "license": "作者 1960 年卒：中国 50 年保护期至 2010 年底（2011 起公有领域）；法国/欧盟 70 年至 2030 年底（2031 起）；美国尚未届满——按用户口径收录并如实标注",
+     "note": "中篇小说法文原文全本（两部）；archive.org 公开文本，无借阅限制"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "txt",
+    "path": "03_希腊罗马基督教/局外人/sources/camus_the_stranger_gilbert_en.txt",
+    "url": "https://archive.org/download/camus-albert-the-stranger_202508/CAMUS%2C%20Albert%20-%20The%20Stranger_djvu.txt",
+    "name": "camus_the_stranger_gilbert_en",
+    "fm": {
+     "title": "The Stranger（Stuart Gilbert 英译本，1946）",
+     "author": "阿尔贝·加缪；Stuart Gilbert 译",
+     "edition": "New York: Alfred A. Knopf, 1946；Vintage Books 版；archive.org 公开文本",
+     "source": "archive.org",
+     "license": "经典旧译（1946）；加缪 1960 年卒、Gilbert 1969 年卒——中国 50 年规则已届满；美国/欧版权页声明保留权利（按用户口径收录并如实标注）",
+     "note": "Stuart Gilbert 经典英译全本（Vintage 版）；archive.org 公开文本，无借阅限制"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "manual",
+    "status": "未下载（版权保护）",
+    "fm": {
+     "title": "现代中文译本《局外人》",
+     "author": "阿尔贝·加缪",
+     "edition": "",
+     "source": "—",
+     "license": "未下载：现代中译本受版权保护",
+     "note": "现代中文全译本（如柳鸣九、郭宏安等译本，多家出版社）登记未下载"
+    },
+    "note": "现代中文全译本（如柳鸣九、郭宏安等译本，多家出版社）登记未下载"
+   }
+  ]
+ }
+}

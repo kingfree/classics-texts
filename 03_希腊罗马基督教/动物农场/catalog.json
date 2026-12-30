@@ -1,0 +1,64 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "动物农场",
+ "dir": "03_希腊罗马基督教/动物农场",
+ "texts": [
+  {
+   "id": "01",
+   "title": "Animal Farm（英文原文，1945）",
+   "status": "已获取",
+   "file": "text/01_Animal_Farm（英文原文，1945）.md",
+   "source": "Project Gutenberg Australia",
+   "url": "https://gutenberg.net.au/ebooks01/0100011.txt",
+   "note": "中篇小说英文原文全本（A Fairy Story）；据 PGAU 校对文本",
+   "cjk": 0,
+   "words": 30022
+  },
+  {
+   "id": "02",
+   "title": "现代中文译本《动物农场》",
+   "status": "未下载（版权保护）",
+   "file": "",
+   "source": "—",
+   "note": "现代中文全译本（如傅惟慈、荣如德等译本）登记未下载",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "动物农场",
+  "dir": "03_希腊罗马基督教/动物农场",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "path": "03_希腊罗马基督教/动物农场/sources/orwell_animal_farm_en.txt",
+    "url": "https://gutenberg.net.au/ebooks01/0100011.txt",
+    "name": "orwell_animal_farm_en",
+    "fm": {
+     "title": "Animal Farm（英文原文，1945）",
+     "author": "乔治·奥威尔（George Orwell, 1903–1950）",
+     "edition": "London: Secker & Warburg, 1945；Project Gutenberg Australia eBook #0100011",
+     "source": "Project Gutenberg Australia",
+     "license": "公有领域（作者 1950 年卒；英/欧 70 年至 2020 年底，2021 起 PD；澳/加/中亦届满；美国 1946 年出版 95 年规则至 2041，尚未届满）",
+     "note": "中篇小说英文原文全本（A Fairy Story）；据 PGAU 校对文本"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "manual",
+    "status": "未下载（版权保护）",
+    "fm": {
+     "title": "现代中文译本《动物农场》",
+     "author": "乔治·奥威尔",
+     "edition": "",
+     "source": "—",
+     "license": "未下载：现代中译本受版权保护",
+     "note": "现代中文全译本（如傅惟慈、荣如德等译本）登记未下载"
+    },
+    "note": "现代中文全译本（如傅惟慈、荣如德等译本）登记未下载"
+   }
+  ]
+ }
+}

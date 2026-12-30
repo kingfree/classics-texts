@@ -1,0 +1,80 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "新教伦理与资本主义精神",
+ "dir": "03_希腊罗马基督教/新教伦理与资本主义精神",
+ "texts": [
+  {
+   "id": "01",
+   "title": "新教伦理与资本主义精神（Die protestantische Ethik und der Geist des Kapitalismus，德文，1920）",
+   "status": "已获取",
+   "file": "text/01_新教伦理与资本主义精神（Die_protestantische_Ethik_und_der_Geist_des_Kapitalismus，德文，1920）.md",
+   "source": "archive.org（印度数字图书馆扫描）",
+   "url": "https://archive.org/download/in.ernet.dli.2015.358182/2015.358182.Gesammelte-Autsatze_djvu.txt",
+   "note": "德文通行本（1920 年定本）；OCR 纯文本",
+   "cjk": 0,
+   "words": 237866
+  },
+  {
+   "id": "02",
+   "title": "The Protestant Ethic and the Spirit of Capitalism（Talcott Parsons 英译，1930）",
+   "status": "未下载（英译者 Parsons 1979 年去世，译本仍受版权保护）",
+   "file": "",
+   "source": "Charles Scribner's Sons / Routledge",
+   "note": "Parsons 1930 年英译，译者 1979 年去世（英美版权至 2049 年）；archive.org protestantethics00webe 仅借阅，未下载",
+   "cjk": 0,
+   "words": 0
+  },
+  {
+   "id": "03",
+   "title": "新教伦理与资本主义精神现代中译本（于晓、陈维纲译，三联书店；阎克文译，上海人民出版社等）",
+   "status": "未下载（现代中译本，版权保护）",
+   "file": "",
+   "source": "三联书店 / 上海人民出版社等",
+   "note": "现代版权中译本，仅登记未下载",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "新教伦理与资本主义精神",
+  "dir": "03_希腊罗马基督教/新教伦理与资本主义精神",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "url",
+    "url": "https://archive.org/download/in.ernet.dli.2015.358182/2015.358182.Gesammelte-Autsatze_djvu.txt",
+    "fmt": "txt",
+    "name": "weber_protestantische_ethik_1920",
+    "fm": {
+     "title": "新教伦理与资本主义精神（Die protestantische Ethik und der Geist des Kapitalismus，德文，1920）",
+     "author": "马克斯·韦伯",
+     "edition": "Tübingen: J. C. B. Mohr (Paul Siebeck), 1920（《Gesammelte Aufsätze zur Religionssoziologie》Band I 首篇）",
+     "source": "archive.org（印度数字图书馆扫描）",
+     "license": "公有领域（中国：Weber 1920 年去世满 50 年；欧盟/英国：满 70 年，1991 年起；美国：1920 年出版，2016 年起）",
+     "note": "德文通行本（1920 年定本）；OCR 纯文本"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "manual",
+    "status": "未下载（英译者 Parsons 1979 年去世，译本仍受版权保护）",
+    "fm": {
+     "title": "The Protestant Ethic and the Spirit of Capitalism（Talcott Parsons 英译，1930）",
+     "source": "Charles Scribner's Sons / Routledge"
+    },
+    "note": "Parsons 1930 年英译，译者 1979 年去世（英美版权至 2049 年）；archive.org protestantethics00webe 仅借阅，未下载"
+   },
+   {
+    "id": "03",
+    "kind": "manual",
+    "status": "未下载（现代中译本，版权保护）",
+    "fm": {
+     "title": "新教伦理与资本主义精神现代中译本（于晓、陈维纲译，三联书店；阎克文译，上海人民出版社等）",
+     "source": "三联书店 / 上海人民出版社等"
+    },
+    "note": "现代版权中译本，仅登记未下载"
+   }
+  ]
+ }
+}

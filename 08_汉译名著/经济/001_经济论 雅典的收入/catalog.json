@@ -1,0 +1,62 @@
+{
+ "stream": "08_汉译名著",
+ "book": "1. [古希腊] 色诺芬 经济论 雅典的收入",
+ "dir": "08_汉译名著/经济/001_经济论 雅典的收入",
+ "texts": [
+  {
+   "id": "01",
+   "title": "色诺芬：经济论（Oeconomicus，英译 The Economist）",
+   "status": "已获取",
+   "file": "text/01_色诺芬：经济论（Oeconomicus，英译_The_Economist）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/1173",
+   "note": "《经济论》英译",
+   "cjk": 0,
+   "words": 36392
+  },
+  {
+   "id": "02",
+   "title": "色诺芬：雅典的收入（Poroi，英译 On Revenues）",
+   "status": "已获取",
+   "file": "text/02_色诺芬：雅典的收入（Poroi，英译_On_Revenues）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/1179",
+   "note": "《雅典的收入》英译",
+   "cjk": 0,
+   "words": 9162
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "1. [古希腊] 色诺芬 经济论 雅典的收入",
+  "dir": "08_汉译名著/经济/001_经济论 雅典的收入",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 1173,
+    "fm": {
+     "title": "色诺芬：经济论（Oeconomicus，英译 The Economist）",
+     "author": "色诺芬",
+     "edition": "英译 H. G. Dakyns（19 世纪 90 年代）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（古代作品，作者逝世逾两千年，各法域均属公有领域；Dakyns 英译 19 世纪 90 年代出版，美国出版满 95 年）",
+     "note": "《经济论》英译"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 1179,
+    "fm": {
+     "title": "色诺芬：雅典的收入（Poroi，英译 On Revenues）",
+     "author": "色诺芬",
+     "edition": "英译 H. G. Dakyns（19 世纪 90 年代）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（古代作品，作者逝世逾两千年，各法域均属公有领域；Dakyns 英译 19 世纪 90 年代出版，美国出版满 95 年）",
+     "note": "《雅典的收入》英译"
+    }
+   }
+  ]
+ }
+}

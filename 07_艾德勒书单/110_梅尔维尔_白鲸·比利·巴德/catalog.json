@@ -1,0 +1,62 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "110. 梅尔维尔 《白鲸》《比利·巴德》",
+ "dir": "07_艾德勒书单/110_梅尔维尔_白鲸·比利·巴德",
+ "texts": [
+  {
+   "id": "01",
+   "title": "梅尔维尔：白鲸（Moby Dick; Or, The Whale）",
+   "status": "已获取",
+   "file": "text/01_梅尔维尔：白鲸（Moby_Dick;_Or,_The_Whale）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/2701",
+   "note": "英文",
+   "cjk": 0,
+   "words": 216482
+  },
+  {
+   "id": "02",
+   "title": "梅尔维尔：比利·巴德及其他散文作品（Billy Budd and other prose pieces）",
+   "status": "已获取",
+   "file": "text/02_梅尔维尔：比利·巴德及其他散文作品（Billy_Budd_and_other_prose_pieces）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/76513",
+   "note": "英文",
+   "cjk": 0,
+   "words": 117234
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "110. 梅尔维尔 《白鲸》《比利·巴德》",
+  "dir": "07_艾德勒书单/110_梅尔维尔_白鲸·比利·巴德",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 2701,
+    "fm": {
+     "title": "梅尔维尔：白鲸（Moby Dick; Or, The Whale）",
+     "author": "梅尔维尔",
+     "edition": "Project Gutenberg #2701",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #2701；作者 1891 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 76513,
+    "fm": {
+     "title": "梅尔维尔：比利·巴德及其他散文作品（Billy Budd and other prose pieces）",
+     "author": "梅尔维尔",
+     "edition": "Project Gutenberg #76513",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #76513；作者 1891 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   }
+  ]
+ }
+}

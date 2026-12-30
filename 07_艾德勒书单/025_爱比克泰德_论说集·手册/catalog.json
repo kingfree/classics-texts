@@ -1,0 +1,62 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "25. 爱比克泰德 《论说集》《手册》",
+ "dir": "07_艾德勒书单/025_爱比克泰德_论说集·手册",
+ "texts": [
+  {
+   "id": "01",
+   "title": "爱比克泰德：手册（The Enchiridion）",
+   "status": "已获取",
+   "file": "text/01_爱比克泰德：手册（The_Enchiridion）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/45109",
+   "note": "英译",
+   "cjk": 0,
+   "words": 10793
+  },
+  {
+   "id": "02",
+   "title": "爱比克泰德：论说集选与手册（A Selection from the Discourses of Epictetus with the Encheiridion）",
+   "status": "已获取",
+   "file": "text/02_爱比克泰德：论说集选与手册（A_Selection_from_the_Discourses_of_Epictetus_with_the_Encheiridion）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/10661",
+   "note": "论说集选译",
+   "cjk": 0,
+   "words": 62058
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "25. 爱比克泰德 《论说集》《手册》",
+  "dir": "07_艾德勒书单/025_爱比克泰德_论说集·手册",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 45109,
+    "fm": {
+     "title": "爱比克泰德：手册（The Enchiridion）",
+     "author": "爱比克泰德",
+     "edition": "Project Gutenberg #45109",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #45109；作者 135 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英译"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 10661,
+    "fm": {
+     "title": "爱比克泰德：论说集选与手册（A Selection from the Discourses of Epictetus with the Encheiridion）",
+     "author": "爱比克泰德",
+     "edition": "Project Gutenberg #10661",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #10661；作者 135 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "论说集选译"
+    }
+   }
+  ]
+ }
+}

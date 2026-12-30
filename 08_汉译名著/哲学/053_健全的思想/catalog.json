@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "53. [法] 霍尔巴赫 健全的思想",
+ "dir": "08_汉译名著/哲学/053_健全的思想",
+ "texts": [
+  {
+   "id": "01",
+   "title": "霍尔巴赫：健全的思想（Good Sense，英译）",
+   "status": "已获取",
+   "file": "text/01_霍尔巴赫：健全的思想（Good_Sense，英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/7319",
+   "note": "英译",
+   "cjk": 0,
+   "words": 58633
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "53. [法] 霍尔巴赫 健全的思想",
+  "dir": "08_汉译名著/哲学/053_健全的思想",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 7319,
+    "fm": {
+     "title": "霍尔巴赫：健全的思想（Good Sense，英译）",
+     "author": "霍尔巴赫",
+     "edition": "Project Gutenberg #7319",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #7319；作者 1789 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 30 年代及以前出版），美国出版满 95 年）",
+     "note": "英译"
+    }
+   }
+  ]
+ }
+}

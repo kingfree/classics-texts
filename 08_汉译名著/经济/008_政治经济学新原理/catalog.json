@@ -1,0 +1,68 @@
+{
+ "stream": "08_汉译名著",
+ "book": "8. [瑞士] 西斯蒙第 政治经济学新原理",
+ "dir": "08_汉译名著/经济/008_政治经济学新原理",
+ "texts": [
+  {
+   "id": "01",
+   "title": "西斯蒙第：政治经济学新原理 卷一（Nouveaux principes d'économie politique，法文原文）",
+   "status": "已获取",
+   "file": "text/01_西斯蒙第：政治经济学新原理_卷一（Nouveaux_principes_d'économie_politique，法文原文）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/nouveauxprincipe01sismuoft/nouveauxprincipe01sismuoft_djvu.txt",
+   "note": "法文原著，卷一",
+   "cjk": 0,
+   "words": 124221
+  },
+  {
+   "id": "02",
+   "title": "西斯蒙第：政治经济学新原理 卷二（Nouveaux principes d'économie politique，法文原文）",
+   "status": "已获取",
+   "file": "text/02_西斯蒙第：政治经济学新原理_卷二（Nouveaux_principes_d'économie_politique，法文原文）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/nouveauxprincipe02sismuoft/nouveauxprincipe02sismuoft_djvu.txt",
+   "note": "法文原著，卷二",
+   "cjk": 0,
+   "words": 119802
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "8. [瑞士] 西斯蒙第 政治经济学新原理",
+  "dir": "08_汉译名著/经济/008_政治经济学新原理",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/nouveauxprincipe01sismuoft/nouveauxprincipe01sismuoft_djvu.txt",
+    "fmt": "txt",
+    "name": "nouveauxprincipe01sismuoft",
+    "fm": {
+     "title": "西斯蒙第：政治经济学新原理 卷一（Nouveaux principes d'économie politique，法文原文）",
+     "author": "西斯蒙第",
+     "edition": "1827 年法文版 卷一（archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（作者 1842 年卒；1819 年初版，此据 1827 年法文本，美国出版满 95 年）",
+     "note": "法文原著，卷一"
+    },
+    "path": "（本地源件，未随库发布）"
+   },
+   {
+    "id": "02",
+    "kind": "txt",
+    "url": "https://archive.org/download/nouveauxprincipe02sismuoft/nouveauxprincipe02sismuoft_djvu.txt",
+    "fmt": "txt",
+    "name": "nouveauxprincipe02sismuoft",
+    "fm": {
+     "title": "西斯蒙第：政治经济学新原理 卷二（Nouveaux principes d'économie politique，法文原文）",
+     "author": "西斯蒙第",
+     "edition": "1827 年法文版 卷二（archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（作者 1842 年卒；1819 年初版，此据 1827 年法文本，美国出版满 95 年）",
+     "note": "法文原著，卷二"
+    },
+    "path": "（本地源件，未随库发布）"
+   }
+  ]
+ }
+}

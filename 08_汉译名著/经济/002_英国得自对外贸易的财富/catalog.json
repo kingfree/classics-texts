@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "2. [英] 托马斯·孟 的研究 英国得自对外贸易的财富",
+ "dir": "08_汉译名著/经济/002_英国得自对外贸易的财富",
+ "texts": [
+  {
+   "id": "01",
+   "title": "托马斯·孟：英国得自对外贸易的财富（England's Treasure by Forraign Trade，英文原著）",
+   "status": "已获取",
+   "file": "text/01_托马斯·孟：英国得自对外贸易的财富（England's_Treasure_by_Forraign_Trade，英文原著）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/englandstreasur00mungoog/englandstreasur00mungoog_djvu.txt",
+   "note": "英文原著",
+   "cjk": 0,
+   "words": 30819
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "2. [英] 托马斯·孟 的研究 英国得自对外贸易的财富",
+  "dir": "08_汉译名著/经济/002_英国得自对外贸易的财富",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/englandstreasur00mungoog/englandstreasur00mungoog_djvu.txt",
+    "fmt": "txt",
+    "name": "englandstreasur00mungoog",
+    "fm": {
+     "title": "托马斯·孟：英国得自对外贸易的财富（England's Treasure by Forraign Trade，英文原著）",
+     "author": "托马斯·孟",
+     "edition": "1664 年初版；此据 1895 年重印本（archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（作者 1641 年卒，逝世逾 70 年；原著 1664 年出版，美国出版满 95 年；1895 年重印本亦满 95 年）",
+     "note": "英文原著"
+    },
+    "path": "（本地源件，未随库发布）"
+   }
+  ]
+ }
+}

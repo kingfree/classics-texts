@@ -1,0 +1,112 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "战争与和平",
+ "dir": "03_希腊罗马基督教/战争与和平",
+ "texts": [
+  {
+   "id": 2600,
+   "title": "战争与和平（War and Peace，Louise & Aylmer Maude 英译）",
+   "status": "已获取",
+   "file": "text/2600_战争与和平（War_and_Peace，Louise_&_Aylmer_Maude_英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/2600",
+   "note": "全 15 部及尾声英译全本",
+   "cjk": 0,
+   "words": 581639
+  },
+  {
+   "id": "02",
+   "title": "战争与和平（War and Peace，Constance Garnett 英译）",
+   "status": "已获取",
+   "file": "text/02_战争与和平（War_and_Peace，Constance_Garnett_英译）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/warpeace0000coun_j1c8/warpeace0000coun_j1c8_djvu.txt",
+   "note": "英译全本；OCR 纯文本",
+   "cjk": 0,
+   "words": 610326
+  },
+  {
+   "id": "03",
+   "title": "战争与和平（Война и мир，俄文原文）",
+   "status": "已获取",
+   "file": "text/03_战争与和平（Война_и_мир，俄文原文）.md",
+   "source": "俄文维基文库",
+   "url": "https://ru.wikisource.org/wiki/%D0%92%D0%BE%D0%B9%D0%BD%D0%B0%20%D0%B8%20%D0%BC%D0%B8%D1%80%20(%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B9)",
+   "note": "俄文原文，逐章抓取（4 卷 + 尾声）",
+   "cjk": 0,
+   "words": 17586
+  },
+  {
+   "id": "04",
+   "title": "战争与和平现代译本与中译本（Pevear/Volokhonsky 2007、董秋斯/草婴中译等）",
+   "status": "未下载（现代版权译本，版权保护）",
+   "file": "",
+   "source": "Vintage / 人民文学出版社等",
+   "note": "现代版权译本，仅登记未下载",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "战争与和平",
+  "dir": "03_希腊罗马基督教/战争与和平",
+  "texts": [
+   {
+    "id": 2600,
+    "kind": "gutenberg",
+    "ebook": 2600,
+    "fm": {
+     "title": "战争与和平（War and Peace，Louise & Aylmer Maude 英译）",
+     "author": "托尔斯泰",
+     "edition": "Project Gutenberg #2600（Maude 夫妇译）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #2600，Louise & Aylmer Maude 译）",
+     "note": "全 15 部及尾声英译全本"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "url",
+    "url": "https://archive.org/download/warpeace0000coun_j1c8/warpeace0000coun_j1c8_djvu.txt",
+    "fmt": "txt",
+    "name": "tolstoy_war_peace_garnett",
+    "fm": {
+     "title": "战争与和平（War and Peace，Constance Garnett 英译）",
+     "author": "托尔斯泰",
+     "edition": "The Modern Library（Giant）单卷本（Garnett 译）",
+     "source": "archive.org",
+     "license": "公有领域（archive.org 扫描本，Constance Garnett 译，20 世纪初）",
+     "note": "英译全本；OCR 纯文本"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "wikisource",
+    "site": "ru.wikisource.org",
+    "title": "Война и мир (Толстой)",
+    "index": "Война и мир (Толстой)",
+    "prefix": "Война и мир (Толстой)/",
+    "rateMs": 2000,
+    "fm": {
+     "title": "战争与和平（Война и мир，俄文原文）",
+     "author": "托尔斯泰",
+     "edition": "维基文库俄文校本（1873 年定本系统）",
+     "source": "俄文维基文库",
+     "license": "公有领域（作者 1910 年去世；维基文库俄文校本）",
+     "note": "俄文原文，逐章抓取（4 卷 + 尾声）"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "manual",
+    "status": "未下载（现代版权译本，版权保护）",
+    "fm": {
+     "title": "战争与和平现代译本与中译本（Pevear/Volokhonsky 2007、董秋斯/草婴中译等）",
+     "source": "Vintage / 人民文学出版社等"
+    },
+    "note": "现代版权译本，仅登记未下载"
+   }
+  ]
+ }
+}

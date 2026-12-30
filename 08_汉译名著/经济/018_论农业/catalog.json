@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "18. [古罗马] 瓦罗 论农业",
+ "dir": "08_汉译名著/经济/018_论农业",
+ "texts": [
+  {
+   "id": "01",
+   "title": "瓦罗：论农业（On Farming / Rerum Rusticarum Libri Tres，英译）",
+   "status": "已获取",
+   "file": "text/01_瓦罗：论农业（On_Farming___Rerum_Rusticarum_Libri_Tres，英译）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/onfarmingmterent00varruoft/onfarmingmterent00varruoft_djvu.txt",
+   "note": "原文为拉丁文；此据 1912 年英译",
+   "cjk": 0,
+   "words": 109049
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "18. [古罗马] 瓦罗 论农业",
+  "dir": "08_汉译名著/经济/018_论农业",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/onfarmingmterent00varruoft/onfarmingmterent00varruoft_djvu.txt",
+    "fmt": "txt",
+    "name": "onfarmingmterent00varruoft",
+    "fm": {
+     "title": "瓦罗：论农业（On Farming / Rerum Rusticarum Libri Tres，英译）",
+     "author": "瓦罗",
+     "edition": "英译 Lloyd Storr-Best，1912 年（archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（古代作品，作者逝世逾两千年，各法域均属公有领域；1912 年英译出版，美国出版满 95 年）",
+     "note": "原文为拉丁文；此据 1912 年英译"
+    },
+    "path": "（本地源件，未随库发布）"
+   }
+  ]
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "124. 杜威 《我们怎样思维》《民主与教育》《经验与自然》《逻辑：探究的理论》",
+ "dir": "07_艾德勒书单/124_杜威_我们怎样思维·民主与教育·经验与自然·逻辑：探究的理论",
+ "texts": [
+  {
+   "id": "01",
+   "title": "杜威：民主与教育（Democracy and Education）",
+   "status": "已获取",
+   "file": "text/01_杜威：民主与教育（Democracy_and_Education）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/852",
+   "note": "英文",
+   "cjk": 0,
+   "words": 135735
+  },
+  {
+   "id": "02",
+   "title": "杜威：我们怎样思维（How We Think）",
+   "status": "已获取",
+   "file": "text/02_杜威：我们怎样思维（How_We_Think）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/37423",
+   "note": "英文",
+   "cjk": 0,
+   "words": 64519
+  },
+  {
+   "id": "03",
+   "title": "杜威 《我们怎样思维》《民主与教育》《经验与自然》《逻辑：探究的理论》（未获取部分）",
+   "status": "未获取（《经验与自然》《逻辑：探究的理论》Gutenberg 未检出）",
+   "file": "",
+   "source": "Project Gutenberg",
+   "note": "Gutenberg（Dewey 检索仅见民主与教育、我们怎样思维等）",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "124. 杜威 《我们怎样思维》《民主与教育》《经验与自然》《逻辑：探究的理论》",
+  "dir": "07_艾德勒书单/124_杜威_我们怎样思维·民主与教育·经验与自然·逻辑：探究的理论",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 852,
+    "fm": {
+     "title": "杜威：民主与教育（Democracy and Education）",
+     "author": "杜威",
+     "edition": "Project Gutenberg #852",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #852；作者 1952 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 37423,
+    "fm": {
+     "title": "杜威：我们怎样思维（How We Think）",
+     "author": "杜威",
+     "edition": "Project Gutenberg #37423",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #37423；作者 1952 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "manual",
+    "status": "未获取（《经验与自然》《逻辑：探究的理论》Gutenberg 未检出）",
+    "fm": {
+     "title": "杜威 《我们怎样思维》《民主与教育》《经验与自然》《逻辑：探究的理论》（未获取部分）",
+     "author": "杜威",
+     "source": "Project Gutenberg",
+     "note": "Gutenberg（Dewey 检索仅见民主与教育、我们怎样思维等）"
+    },
+    "note": "Gutenberg（Dewey 检索仅见民主与教育、我们怎样思维等）"
+   }
+  ]
+ }
+}

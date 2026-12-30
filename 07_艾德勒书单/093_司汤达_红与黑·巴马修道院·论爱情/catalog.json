@@ -1,0 +1,86 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "93. 司汤达 《红与黑》《巴马修道院》《论爱情》",
+ "dir": "07_艾德勒书单/093_司汤达_红与黑·巴马修道院·论爱情",
+ "texts": [
+  {
+   "id": "01",
+   "title": "司汤达：红与黑 法文（Le rouge et le noir）",
+   "status": "已获取",
+   "file": "text/01_司汤达：红与黑_法文（Le_rouge_et_le_noir）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/798",
+   "note": "法文原文",
+   "cjk": 0,
+   "words": 183809
+  },
+  {
+   "id": "02",
+   "title": "司汤达：巴马修道院 法文（La Chartreuse De Parme）",
+   "status": "已获取",
+   "file": "text/02_司汤达：巴马修道院_法文（La_Chartreuse_De_Parme）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/796",
+   "note": "法文原文",
+   "cjk": 0,
+   "words": 202227
+  },
+  {
+   "id": "03",
+   "title": "司汤达：论爱情（On Love）",
+   "status": "已获取",
+   "file": "text/03_司汤达：论爱情（On_Love）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/53720",
+   "note": "英译",
+   "cjk": 0,
+   "words": 108702
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "93. 司汤达 《红与黑》《巴马修道院》《论爱情》",
+  "dir": "07_艾德勒书单/093_司汤达_红与黑·巴马修道院·论爱情",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 798,
+    "fm": {
+     "title": "司汤达：红与黑 法文（Le rouge et le noir）",
+     "author": "司汤达",
+     "edition": "Project Gutenberg #798",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #798；作者 1842 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "法文原文"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 796,
+    "fm": {
+     "title": "司汤达：巴马修道院 法文（La Chartreuse De Parme）",
+     "author": "司汤达",
+     "edition": "Project Gutenberg #796",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #796；作者 1842 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "法文原文"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "gutenberg",
+    "ebook": 53720,
+    "fm": {
+     "title": "司汤达：论爱情（On Love）",
+     "author": "司汤达",
+     "edition": "Project Gutenberg #53720",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #53720；作者 1842 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英译"
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "007_兵法",
+ "dir": "08_汉译名著/政治法律社会学/007_兵法",
+ "texts": [
+  {
+   "id": "01",
+   "title": "马基雅维利：兵法（The Art of War，英译 Farneworth 1775）",
+   "status": "已获取",
+   "file": "text/01_马基雅维利：兵法（The_Art_of_War，英译_Farneworth_1775）.md",
+   "source": "维基文库",
+   "url": "https://en.wikisource.org/wiki/The%20Works%20of%20Nicholas%20Machiavel%2FVolume%204%2FThe%20Art%20of%20War",
+   "note": "原文为意大利文；维基文库扫描本校录（Prefaces + Book 1-7）",
+   "cjk": 0,
+   "words": 79185
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "007_兵法",
+  "dir": "08_汉译名著/政治法律社会学/007_兵法",
+  "texts": [
+   {
+    "kind": "wikisource-batch",
+    "site": "en.wikisource.org",
+    "title": "The Works of Nicholas Machiavel/Volume 4/The Art of War",
+    "index": "The Works of Nicholas Machiavel/Volume 4/The Art of War",
+    "prefix": "The Works of Nicholas Machiavel/Volume 4/The Art of War/",
+    "fm": {
+     "author": "[意] 尼科洛·马基雅维利",
+     "source": "维基文库",
+     "license": "公有领域（作者逝世逾 70 年；维基文库开放校对文本）",
+     "edition": "英译 Ellis Farneworth（The Works of Nicholas Machiavel, Vol. 4, 1775）",
+     "note": "原文为意大利文；维基文库扫描本校录（Prefaces + Book 1-7）",
+     "title": "马基雅维利：兵法（The Art of War，英译 Farneworth 1775）"
+    },
+    "id": "01"
+   }
+  ]
+ }
+}

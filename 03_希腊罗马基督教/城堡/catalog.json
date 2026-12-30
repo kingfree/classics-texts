@@ -1,0 +1,90 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "城堡",
+ "dir": "03_希腊罗马基督教/城堡",
+ "texts": [
+  {
+   "id": "01",
+   "title": "Das Schloß（德文原文，1926）",
+   "status": "已获取",
+   "file": "text/01_Das_Schloß（德文原文，1926）.md",
+   "source": "维基文库（de.wikisource.org）",
+   "url": "https://de.wikisource.org/wiki/Das_Schloß",
+   "note": "长篇小说德文原文，十八章（未完成）；据德语维基文库 1926 年初版校对本逐章 HTML 汇编（已去除校对模板行），原始 HTML 存 sources/wikisource/",
+   "cjk": 0,
+   "words": 93387
+  },
+  {
+   "id": "02",
+   "title": "The Castle（Willa & Edwin Muir 英译本，1930）",
+   "status": "已获取",
+   "file": "text/02_The_Castle（Willa_&_Edwin_Muir_英译本，1930）.md",
+   "source": "维基文库（en.wikisource.org）",
+   "url": "https://en.wikisource.org/wiki/The_Castle_(Kafka)",
+   "note": "Muir 夫妇经典英译，含 Introductory Note、十八章及 Additional Note（残稿附注）；据英文维基文库 20 页 HTML 汇编，原始 HTML 存 sources/wikisource/",
+   "cjk": 0,
+   "words": 102614
+  },
+  {
+   "id": "03",
+   "title": "现代中文译本《城堡》",
+   "status": "未下载（版权保护）",
+   "file": "",
+   "source": "—",
+   "note": "现代中文全译本（多家出版社）登记未下载",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "城堡",
+  "dir": "03_希腊罗马基督教/城堡",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "path": "03_希腊罗马基督教/城堡/sources/clean/kafka_das_schloss_de.txt",
+    "url": "https://de.wikisource.org/wiki/Das_Schloß",
+    "name": "kafka_das_schloss_de",
+    "fm": {
+     "title": "Das Schloß（德文原文，1926）",
+     "author": "弗兰茨·卡夫卡（Franz Kafka, 1883–1924）",
+     "edition": "München: Kurt Wolff Verlag, 1926（Max Brod 编订）；德语维基文库校对本（Das Schloß (Kafka)）",
+     "source": "维基文库（de.wikisource.org）",
+     "license": "公有领域（作者 1924 年卒，生命+70 年保护期已于 1994 年底届满；1926 年出版）",
+     "note": "长篇小说德文原文，十八章（未完成）；据德语维基文库 1926 年初版校对本逐章 HTML 汇编（已去除校对模板行），原始 HTML 存 sources/wikisource/"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "txt",
+    "path": "03_希腊罗马基督教/城堡/sources/clean/castle_en_muir.txt",
+    "url": "https://en.wikisource.org/wiki/The_Castle_(Kafka)",
+    "name": "castle_en_muir",
+    "fm": {
+     "title": "The Castle（Willa & Edwin Muir 英译本，1930）",
+     "author": "弗兰茨·卡夫卡；Willa Muir、Edwin Muir 译",
+     "edition": "London: Martin Secker, 1930；英文维基文库校对本（The Castle (Kafka).pdf）",
+     "source": "维基文库（en.wikisource.org）",
+     "license": "公有领域（英文维基文库标注 PD-US；美国 1930 年出版满 95 年，2026 年起 PD；中国 50 年规则译者已届满；英/欧 70 年至 2030/2041，已如实标注）",
+     "note": "Muir 夫妇经典英译，含 Introductory Note、十八章及 Additional Note（残稿附注）；据英文维基文库 20 页 HTML 汇编，原始 HTML 存 sources/wikisource/"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "manual",
+    "status": "未下载（版权保护）",
+    "fm": {
+     "title": "现代中文译本《城堡》",
+     "author": "弗兰茨·卡夫卡",
+     "edition": "",
+     "source": "—",
+     "license": "未下载：现代中译本受版权保护",
+     "note": "现代中文全译本（多家出版社）登记未下载"
+    },
+    "note": "现代中文全译本（多家出版社）登记未下载"
+   }
+  ]
+ }
+}

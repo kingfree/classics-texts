@@ -1,0 +1,110 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "20. 李维 《罗马史》",
+ "dir": "07_艾德勒书单/020_李维_罗马史",
+ "texts": [
+  {
+   "id": "01",
+   "title": "李维：罗马史 卷一至八（The History of Rome, Books 01 to 08）",
+   "status": "已获取",
+   "file": "text/01_李维：罗马史_卷一至八（The_History_of_Rome,_Books_01_to_08）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/19725",
+   "note": "英译",
+   "cjk": 0,
+   "words": 232119
+  },
+  {
+   "id": "02",
+   "title": "李维：罗马史 卷九至二十六（The History of Rome, Books 09 to 26）",
+   "status": "已获取",
+   "file": "text/02_李维：罗马史_卷九至二十六（The_History_of_Rome,_Books_09_to_26）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/10907",
+   "note": "英译",
+   "cjk": 0,
+   "words": 217855
+  },
+  {
+   "id": "03",
+   "title": "李维：罗马史 卷二十七至三十六（The History of Rome, Books 27 to 36）",
+   "status": "已获取",
+   "file": "text/03_李维：罗马史_卷二十七至三十六（The_History_of_Rome,_Books_27_to_36）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/12582",
+   "note": "英译",
+   "cjk": 0,
+   "words": 233180
+  },
+  {
+   "id": "04",
+   "title": "李维：罗马史 卷三十七至完（The History of Rome, Books 37 to the End）",
+   "status": "已获取",
+   "file": "text/04_李维：罗马史_卷三十七至完（The_History_of_Rome,_Books_37_to_the_End）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/44318",
+   "note": "英译",
+   "cjk": 0,
+   "words": 274370
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "20. 李维 《罗马史》",
+  "dir": "07_艾德勒书单/020_李维_罗马史",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 19725,
+    "fm": {
+     "title": "李维：罗马史 卷一至八（The History of Rome, Books 01 to 08）",
+     "author": "李维",
+     "edition": "Project Gutenberg #19725",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #19725；古代作品，作者逝世逾两千年，各法域均属公有领域）",
+     "note": "英译"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 10907,
+    "fm": {
+     "title": "李维：罗马史 卷九至二十六（The History of Rome, Books 09 to 26）",
+     "author": "李维",
+     "edition": "Project Gutenberg #10907",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #10907；古代作品，作者逝世逾两千年，各法域均属公有领域）",
+     "note": "英译"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "gutenberg",
+    "ebook": 12582,
+    "fm": {
+     "title": "李维：罗马史 卷二十七至三十六（The History of Rome, Books 27 to 36）",
+     "author": "李维",
+     "edition": "Project Gutenberg #12582",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #12582；古代作品，作者逝世逾两千年，各法域均属公有领域）",
+     "note": "英译"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "gutenberg",
+    "ebook": 44318,
+    "fm": {
+     "title": "李维：罗马史 卷三十七至完（The History of Rome, Books 37 to the End）",
+     "author": "李维",
+     "edition": "Project Gutenberg #44318",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #44318；古代作品，作者逝世逾两千年，各法域均属公有领域）",
+     "note": "英译"
+    }
+   }
+  ]
+ }
+}

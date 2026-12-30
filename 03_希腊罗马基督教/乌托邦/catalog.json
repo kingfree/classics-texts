@@ -1,0 +1,64 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "乌托邦",
+ "dir": "03_希腊罗马基督教/乌托邦",
+ "texts": [
+  {
+   "id": "01",
+   "title": "乌托邦（Ralph Robynson 英译，Henry Morley 编）",
+   "status": "已获取",
+   "file": "text/01_乌托邦（Ralph_Robynson_英译，Henry_Morley_编）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/2130",
+   "note": "文艺复兴时期英译本，含导论",
+   "cjk": 0,
+   "words": 43631
+  },
+  {
+   "id": "02",
+   "title": "Utopia（1518 拉丁文本与 1551 Robynson 英译对勘本）",
+   "status": "已获取",
+   "file": "text/02_Utopia（1518_拉丁文本与_1551_Robynson_英译对勘本）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/utopiaofsirthom00more/utopiaofsirthom00more_djvu.txt",
+   "note": "拉丁原文与 Robynson 英译对照；OCR 纯文本",
+   "cjk": 0,
+   "words": 155632
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "乌托邦",
+  "dir": "03_希腊罗马基督教/乌托邦",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 2130,
+    "fm": {
+     "title": "乌托邦（Ralph Robynson 英译，Henry Morley 编）",
+     "author": "托马斯·莫尔",
+     "edition": "Project Gutenberg #2130（Morley's Universal Library）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #2130，Ralph Robynson 译（1551/1556）；Henry Morley 编）",
+     "note": "文艺复兴时期英译本，含导论"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "url",
+    "url": "https://archive.org/download/utopiaofsirthom00more/utopiaofsirthom00more_djvu.txt",
+    "fmt": "txt",
+    "name": "utopia_latin_english",
+    "fm": {
+     "title": "Utopia（1518 拉丁文本与 1551 Robynson 英译对勘本）",
+     "author": "托马斯·莫尔",
+     "edition": "archive.org 扫描本（1895，拉丁文与英文对照）",
+     "source": "archive.org",
+     "license": "公有领域（archive.org 扫描本，拉丁文 1518 版与 Ralph Robynson 1551 英译）",
+     "note": "拉丁原文与 Robynson 英译对照；OCR 纯文本"
+    }
+   }
+  ]
+ }
+}

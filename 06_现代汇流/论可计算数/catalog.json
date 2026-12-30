@@ -1,0 +1,88 @@
+{
+ "stream": "06_现代汇流",
+ "book": "论可计算数",
+ "dir": "06_现代汇流/论可计算数",
+ "texts": [
+  {
+   "id": "01",
+   "title": "On Computable Numbers, with an Application to the Entscheidungsproblem（原文，1936）",
+   "status": "已获取",
+   "file": "text/01_On_Computable_Numbers_IA_LMS42.md",
+   "source": "archive.org（伦敦数学会会议录扫描本）",
+   "url": "https://archive.org/details/london-mathematical-society-proceedings_1937_42",
+   "note": "OCR 文本，公式、上下标与希腊字母有识别错误；已去除页眉并插入〔p.NNN〕页码标记，原文分页可据以核对",
+   "cjk": 0,
+   "words": 12300
+  },
+  {
+   "id": "02",
+   "title": "On Computable Numbers, with an Application to the Entscheidungsproblem（原文，UVA 扫描本）",
+   "status": "已获取",
+   "file": "text/02_On_Computable_Numbers_UVA_scan.md",
+   "source": "cs.virginia.edu/~robins（扫描 PDF）",
+   "url": "https://www.cs.virginia.edu/~robins/Turing_Paper_1936.pdf",
+   "note": "另一份扫描的 OCR 文字层，可与 01 交叉校对；公式与上下标同样有识别错误",
+   "cjk": 0,
+   "words": 12492
+  },
+  {
+   "id": "03",
+   "title": "中文译本（《论可计算数》，现代译本）",
+   "status": "未下载（版权保护）",
+   "file": "",
+   "source": "现代出版物",
+   "note": "中文译本及注释本均受版权保护，未下载；论文在美国境内仍受保护（1936 年出版，95 年期至 2031 年底），仅按英国/欧盟口径收录原文",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "06_现代汇流",
+  "book": "论可计算数",
+  "dir": "06_现代汇流/论可计算数",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "path": "06_现代汇流/论可计算数/sources/lms42_vol42_p230-265.txt",
+    "url": "https://archive.org/details/london-mathematical-society-proceedings_1937_42",
+    "file": "01_On_Computable_Numbers_IA_LMS42.md",
+    "fm": {
+     "title": "On Computable Numbers, with an Application to the Entscheidungsproblem（原文，1936）",
+     "author": "A. M. Turing（图灵）",
+     "edition": "Proceedings of the London Mathematical Society, Series 2, Vol. 42 (1936–37), pp. 230–265；archive.org 扫描本 OCR",
+     "source": "archive.org（伦敦数学会会议录扫描本）",
+     "license": "公有领域（作者卒于 1954 年；英国/欧盟自 2025-01-01 起进入公有领域；美国 1936 年出版，保护期至 2031 年底）",
+     "converter": "scripts/06_现代汇流/extract_turing.mjs（切页、去页眉、重排段落）",
+     "note": "OCR 文本，公式、上下标与希腊字母有识别错误；已去除页眉并插入〔p.NNN〕页码标记，原文分页可据以核对"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "txt",
+    "path": "06_现代汇流/论可计算数/sources/Turing_Paper_1936_pdftotext.txt",
+    "url": "https://www.cs.virginia.edu/~robins/Turing_Paper_1936.pdf",
+    "file": "02_On_Computable_Numbers_UVA_scan.md",
+    "fm": {
+     "title": "On Computable Numbers, with an Application to the Entscheidungsproblem（原文，UVA 扫描本）",
+     "author": "A. M. Turing（图灵）",
+     "edition": "弗吉尼亚大学 M. Robins 扫描 PDF（同一期刊版），pdftotext -layout 文字层",
+     "source": "cs.virginia.edu/~robins（扫描 PDF）",
+     "license": "公有领域（作者卒于 1954 年；英国/欧盟自 2025-01-01 起进入公有领域；美国 1936 年出版，保护期至 2031 年底）",
+     "converter": "pdftotext -layout + scripts/06_现代汇流/extract_turing.mjs",
+     "note": "另一份扫描的 OCR 文字层，可与 01 交叉校对；公式与上下标同样有识别错误"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "manual",
+    "status": "未下载（版权保护）",
+    "fm": {
+     "title": "中文译本（《论可计算数》，现代译本）",
+     "source": "现代出版物"
+    },
+    "note": "中文译本及注释本均受版权保护，未下载；论文在美国境内仍受保护（1936 年出版，95 年期至 2031 年底），仅按英国/欧盟口径收录原文"
+   }
+  ]
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "尼各马可伦理学",
+ "dir": "03_希腊罗马基督教/尼各马可伦理学",
+ "texts": [
+  {
+   "id": "01",
+   "title": "尼各马可伦理学（D. P. Chase 译本）",
+   "status": "已获取",
+   "file": "text/01_尼各马可伦理学（D._P._Chase_译本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/8438",
+   "note": "10 卷全译，含导论与注释",
+   "cjk": 0,
+   "words": 113027
+  },
+  {
+   "id": "02",
+   "title": "尼各马可伦理学（W. D. Ross 译本）",
+   "status": "已获取",
+   "file": "text/02_尼各马可伦理学（W._D._Ross_译本）.md",
+   "source": "维基文库（英文）",
+   "url": "https://en.wikisource.org/wiki/Nicomachean%20Ethics%20(Ross)",
+   "note": "10 卷全译，牛津亚里士多德全集标准英译",
+   "cjk": 0,
+   "words": 85510
+  },
+  {
+   "id": "03",
+   "title": "尼各马可伦理学（希腊文原文，Perseus 校本）",
+   "status": "已获取",
+   "file": "text/03_尼各马可伦理学（希腊文原文，Perseus_校本）.md",
+   "source": "Perseus Digital Library",
+   "url": "",
+   "note": "10 卷希腊文原文；TEI XML 转为纯文本",
+   "cjk": 0,
+   "words": 2
+  },
+  {
+   "id": "04",
+   "title": "尼各马可伦理学现代译本（Bywater 校勘希腊文本、Rackham/Irwin 等英译）",
+   "status": "未下载（现代版权译本，版权保护）",
+   "file": "",
+   "source": "Oxford / Harvard / Hackett",
+   "note": "现代版权译本/校勘本，仅登记未下载",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "尼各马可伦理学",
+  "dir": "03_希腊罗马基督教/尼各马可伦理学",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 8438,
+    "fm": {
+     "title": "尼各马可伦理学（D. P. Chase 译本）",
+     "author": "亚里士多德",
+     "edition": "Project Gutenberg #8438（Everyman's Library）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #8438，D. P. Chase 译）",
+     "note": "10 卷全译，含导论与注释"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "wikisource-batch",
+    "site": "en.wikisource.org",
+    "title": "Nicomachean Ethics (Ross)",
+    "index": "Nicomachean Ethics (Ross)",
+    "prefix": "Nicomachean Ethics (Ross)/",
+    "rateMs": 2000,
+    "fm": {
+     "title": "尼各马可伦理学（W. D. Ross 译本）",
+     "author": "亚里士多德",
+     "edition": "维基文库（Works of Aristotle v9, Ross 编，1925 修订）",
+     "source": "维基文库（英文）",
+     "license": "公有领域（美国，1925 年版；维基文库，W. D. Ross 译）",
+     "note": "10 卷全译，牛津亚里士多德全集标准英译"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "txt",
+    "path": "03_希腊罗马基督教/尼各马可伦理学/sources/perseus_ne_grc.txt",
+    "fm": {
+     "title": "尼各马可伦理学（希腊文原文，Perseus 校本）",
+     "author": "亚里士多德",
+     "edition": "Perseus Digital Library（canonical-greekLit: tlg0086.tlg010）",
+     "source": "Perseus Digital Library",
+     "license": "CC BY-SA 3.0（Perseus Digital Library，古希腊文校本）",
+     "note": "10 卷希腊文原文；TEI XML 转为纯文本"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "manual",
+    "status": "未下载（现代版权译本，版权保护）",
+    "fm": {
+     "title": "尼各马可伦理学现代译本（Bywater 校勘希腊文本、Rackham/Irwin 等英译）",
+     "source": "Oxford / Harvard / Hackett"
+    },
+    "note": "现代版权译本/校勘本，仅登记未下载"
+   }
+  ]
+ }
+}

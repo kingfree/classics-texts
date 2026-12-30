@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "103_社会学方法的准则",
+ "dir": "08_汉译名著/政治法律社会学/103_社会学方法的准则",
+ "texts": [
+  {
+   "id": "01",
+   "title": "迪尔凯姆：社会学方法的准则（Les Règles de la méthode sociologique，法文原文）",
+   "status": "已获取",
+   "file": "text/01_迪尔凯姆：社会学方法的准则（Les_Règles_de_la_méthode_sociologique，法文原文）.md",
+   "source": "维基文库",
+   "url": "https://fr.wikisource.org/wiki/Les%20R%C3%A8gles%20de%20la%20m%C3%A9thode%20sociologique",
+   "note": "原文语种照录",
+   "cjk": 0,
+   "words": 62575
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "103_社会学方法的准则",
+  "dir": "08_汉译名著/政治法律社会学/103_社会学方法的准则",
+  "texts": [
+   {
+    "kind": "wikisource-batch",
+    "site": "fr.wikisource.org",
+    "title": "Les Règles de la méthode sociologique",
+    "index": "Les Règles de la méthode sociologique",
+    "prefix": "Les Règles de la méthode sociologique/",
+    "fm": {
+     "author": "[法] Ｅ . 迪尔凯姆",
+     "source": "维基文库",
+     "license": "公有领域（作者逝世逾 70 年；维基文库开放校对文本）",
+     "edition": "法文原文，维基文库校本",
+     "note": "原文语种照录",
+     "title": "迪尔凯姆：社会学方法的准则（Les Règles de la méthode sociologique，法文原文）"
+    },
+    "id": "01"
+   }
+  ]
+ }
+}

@@ -1,0 +1,154 @@
+{
+ "stream": "02_印度佛教",
+ "book": "成唯识论10卷",
+ "dir": "02_印度佛教/成唯识论10卷",
+ "texts": [
+  {
+   "id": "01",
+   "title": "成唯識論（護法等造·玄奘譯）",
+   "status": "已获取",
+   "file": "text/01_成唯識論（護法等造·玄奘譯）.md",
+   "source": "CBETA（大正藏 T31n1585）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T31/T31n1585.xml",
+   "note": "T31n1585，10卷，约84757字；底本，10卷",
+   "cjk": 84307,
+   "words": 335
+  },
+  {
+   "id": "02",
+   "title": "成唯識論述記（窺基撰）",
+   "status": "已获取",
+   "file": "text/02_成唯識論述記（窺基撰）.md",
+   "source": "CBETA（大正藏 T43n1830）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T43/T43n1830.xml",
+   "note": "T43n1830，10卷，约500620字；唐窥基撰，最重要注疏，10卷",
+   "cjk": 498764,
+   "words": 104
+  },
+  {
+   "id": "03",
+   "title": "成唯識論掌中樞要（窺基撰）",
+   "status": "已获取",
+   "file": "text/03_成唯識論掌中樞要（窺基撰）.md",
+   "source": "CBETA（大正藏 T43n1831）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T43/T43n1831.xml",
+   "note": "T43n1831，2卷，约70416字；唐窥基撰，2卷",
+   "cjk": 70030,
+   "words": 14
+  },
+  {
+   "id": "04",
+   "title": "成唯識論了義燈（惠沼述）",
+   "status": "已获取",
+   "file": "text/04_成唯識論了義燈（惠沼述）.md",
+   "source": "CBETA（大正藏 T43n1832）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T43/T43n1832.xml",
+   "note": "T43n1832，7卷，约207683字；唐惠沼述，7卷",
+   "cjk": 207217,
+   "words": 20
+  },
+  {
+   "id": "05",
+   "title": "成唯識論演祕（智周撰）",
+   "status": "已获取",
+   "file": "text/05_成唯識論演祕（智周撰）.md",
+   "source": "CBETA（大正藏 T43n1833）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T43/T43n1833.xml",
+   "note": "T43n1833，7卷，约221869字；唐智周撰，7卷",
+   "cjk": 221307,
+   "words": 125
+  },
+  {
+   "id": "06",
+   "title": "《成唯識論》敦煌写本 / 藏译史料（如安慧释相关）",
+   "status": "未下载（仅登记）",
+   "file": "",
+   "source": "TBRC / 敦煌遗书",
+   "note": "相关藏译本与写本未下载",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "02_印度佛教",
+  "book": "成唯识论10卷",
+  "dir": "02_印度佛教/成唯识论10卷",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "cbeta",
+    "cbeta": "T31n1585",
+    "fm": {
+     "title": "成唯識論（護法等造·玄奘譯）",
+     "author": "護法等菩薩造　唐 玄奘譯",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T31n1585）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T31n1585，10卷，约84757字；底本，10卷"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "cbeta",
+    "cbeta": "T43n1830",
+    "fm": {
+     "title": "成唯識論述記（窺基撰）",
+     "author": "唐 窺基撰",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T43n1830）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T43n1830，10卷，约500620字；唐窥基撰，最重要注疏，10卷"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "cbeta",
+    "cbeta": "T43n1831",
+    "fm": {
+     "title": "成唯識論掌中樞要（窺基撰）",
+     "author": "唐 窺基撰",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T43n1831）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T43n1831，2卷，约70416字；唐窥基撰，2卷"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "cbeta",
+    "cbeta": "T43n1832",
+    "fm": {
+     "title": "成唯識論了義燈（惠沼述）",
+     "author": "唐 惠沼述",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T43n1832）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T43n1832，7卷，约207683字；唐惠沼述，7卷"
+    }
+   },
+   {
+    "id": "05",
+    "kind": "cbeta",
+    "cbeta": "T43n1833",
+    "fm": {
+     "title": "成唯識論演祕（智周撰）",
+     "author": "唐 智周撰",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T43n1833）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T43n1833，7卷，约221869字；唐智周撰，7卷"
+    }
+   },
+   {
+    "id": "06",
+    "kind": "manual",
+    "status": "未下载（仅登记）",
+    "fm": {
+     "title": "《成唯識論》敦煌写本 / 藏译史料（如安慧释相关）",
+     "source": "TBRC / 敦煌遗书"
+    },
+    "note": "相关藏译本与写本未下载"
+   }
+  ]
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "stream": "01_华夏",
+ "book": "论语",
+ "dir": "01_华夏/论语",
+ "texts": [
+  {
+   "id": "01",
+   "title": "論語（白文）",
+   "status": "已获取",
+   "file": "text/01_論語（白文）.md",
+   "source": "維基文庫",
+   "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E",
+   "note": "20 篇，按篇次排列",
+   "cjk": 19119,
+   "words": 475
+  },
+  {
+   "id": "02",
+   "title": "論語注疏（何晏集解·邢昺疏）",
+   "status": "已获取",
+   "file": "text/02_論語注疏（何晏集解·邢昺疏）.md",
+   "source": "維基文庫",
+   "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E%E6%B3%A8%E7%96%8F%20(%E9%98%AE%E5%85%83%E6%A0%A1%E5%88%BB%E6%9C%AC)",
+   "note": "魏何晏集解、宋邢昺疏，二十卷",
+   "cjk": 207671,
+   "words": 0
+  },
+  {
+   "id": "03",
+   "title": "論語集註（朱熹）",
+   "status": "已获取",
+   "file": "text/03_論語集註（朱熹）.md",
+   "source": "維基文庫",
+   "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E%E9%9B%86%E8%A8%BB%20(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)",
+   "note": "",
+   "cjk": 80693,
+   "words": 1624
+  },
+  {
+   "id": "04",
+   "title": "杨伯峻《论语译注》",
+   "status": "未下载（现代专著，版权保护）",
+   "file": "",
+   "source": "中华书局",
+   "note": "现代注译本，受版权保护",
+   "cjk": 0,
+   "words": 0
+  },
+  {
+   "id": "05",
+   "title": "論語集解義疏（皇侃義疏）",
+   "status": "已获取",
+   "file": "text/05_論語集解義疏（皇侃義疏）.md",
+   "source": "維基文庫",
+   "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E%E9%9B%86%E8%A7%A3%E7%BE%A9%E7%96%8F%20(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)",
+   "note": "十卷，附提要、序、敘；即皇侃《論語義疏》",
+   "cjk": 190059,
+   "words": 623
+  },
+  {
+   "id": "06",
+   "title": "刘宝楠《论语正义》",
+   "status": "未下载（现代整理本，版权保护）",
+   "file": "",
+   "source": "清·撰；中华书局点校本",
+   "note": "清人注疏，通行点校本受版权保护",
+   "cjk": 0,
+   "words": 0
+  },
+  {
+   "id": "07",
+   "title": "程树德《论语集释》",
+   "status": "未下载（现代整理本，版权保护）",
+   "file": "",
+   "source": "民国·撰；中华书局点校本",
+   "note": "近人集释，通行点校本受版权保护",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "01_华夏",
+  "book": "论语",
+  "dir": "01_华夏/论语",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "wikisource",
+    "title": "論語",
+    "index": "論語",
+    "prefix": "論語/",
+    "exclude": [
+     "全覽",
+     "序說"
+    ],
+    "fm": {
+     "title": "論語（白文）",
+     "author": "孔子及其弟子",
+     "edition": "維基文庫校本",
+     "source": "維基文庫",
+     "license": "公有領域（先秦）",
+     "note": "20 篇，按篇次排列"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "wikisource-batch",
+    "title": "論語注疏 (阮元校刻本)",
+    "index": "論語注疏 (阮元校刻本)",
+    "prefix": "論語注疏 (阮元校刻本)/",
+    "fm": {
+     "title": "論語注疏（何晏集解·邢昺疏）",
+     "author": "何晏 集解；邢昺 疏",
+     "edition": "十三經注疏·阮元校刻本（維基文庫）",
+     "source": "維基文庫",
+     "license": "公有領域",
+     "note": "魏何晏集解、宋邢昺疏，二十卷"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "wikisource-batch",
+    "title": "論語集註 (四庫全書本)",
+    "index": "論語集註 (四庫全書本)",
+    "prefix": "論語集註 (四庫全書本)/",
+    "fm": {
+     "title": "論語集註（朱熹）",
+     "author": "朱熹",
+     "edition": "四庫全書本（維基文庫）",
+     "source": "維基文庫",
+     "license": "公有領域（南宋）"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "manual",
+    "status": "未下载（现代专著，版权保护）",
+    "fm": {
+     "title": "杨伯峻《论语译注》",
+     "source": "中华书局"
+    },
+    "note": "现代注译本，受版权保护"
+   },
+   {
+    "id": "05",
+    "kind": "wikisource-batch",
+    "title": "論語集解義疏 (四庫全書本)",
+    "index": "論語集解義疏 (四庫全書本)",
+    "prefix": "論語集解義疏 (四庫全書本)/",
+    "fm": {
+     "title": "論語集解義疏（皇侃義疏）",
+     "author": "皇侃",
+     "edition": "四庫全書本（維基文庫）",
+     "source": "維基文庫",
+     "license": "公有領域（梁）",
+     "note": "十卷，附提要、序、敘；即皇侃《論語義疏》"
+    }
+   },
+   {
+    "id": "06",
+    "kind": "manual",
+    "status": "未下载（现代整理本，版权保护）",
+    "fm": {
+     "title": "刘宝楠《论语正义》",
+     "source": "清·撰；中华书局点校本"
+    },
+    "note": "清人注疏，通行点校本受版权保护"
+   },
+   {
+    "id": "07",
+    "kind": "manual",
+    "status": "未下载（现代整理本，版权保护）",
+    "fm": {
+     "title": "程树德《论语集释》",
+     "source": "民国·撰；中华书局点校本"
+    },
+    "note": "近人集释，通行点校本受版权保护"
+   }
+  ]
+ }
+}

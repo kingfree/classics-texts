@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "12. [美] 克拉克 财富的分配",
+ "dir": "08_汉译名著/经济/012_财富的分配",
+ "texts": [
+  {
+   "id": "01",
+   "title": "克拉克：财富的分配（The Distribution of Wealth，英文原著）",
+   "status": "已获取",
+   "file": "text/01_克拉克：财富的分配（The_Distribution_of_Wealth，英文原著）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/distributionofwe00clariala/distributionofwe00clariala_djvu.txt",
+   "note": "英文原著",
+   "cjk": 0,
+   "words": 155941
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "12. [美] 克拉克 财富的分配",
+  "dir": "08_汉译名著/经济/012_财富的分配",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/distributionofwe00clariala/distributionofwe00clariala_djvu.txt",
+    "fmt": "txt",
+    "name": "distributionofwe00clariala",
+    "fm": {
+     "title": "克拉克：财富的分配（The Distribution of Wealth，英文原著）",
+     "author": "约翰·贝茨·克拉克",
+     "edition": "1899 年初版（archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（作者 1938 年卒，逝世满 70 年（英/欧）；1899 年初版，美国出版满 95 年）",
+     "note": "英文原著"
+    },
+    "path": "（本地源件，未随库发布）"
+   }
+  ]
+ }
+}

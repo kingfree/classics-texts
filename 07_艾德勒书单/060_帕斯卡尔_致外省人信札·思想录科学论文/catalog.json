@@ -1,0 +1,62 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "60. 帕斯卡尔 《致外省人信札》《思想录》科学论文",
+ "dir": "07_艾德勒书单/060_帕斯卡尔_致外省人信札·思想录科学论文",
+ "texts": [
+  {
+   "id": "01",
+   "title": "帕斯卡尔：思想录（Pascal's Pensées）",
+   "status": "已获取",
+   "file": "text/01_帕斯卡尔：思想录（Pascal's_Pensées）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/18269",
+   "note": "英译",
+   "cjk": 0,
+   "words": 107946
+  },
+  {
+   "id": "02",
+   "title": "帕斯卡尔：致外省人信札（The provincial letters of Blaise Pascal）",
+   "status": "已获取",
+   "file": "text/02_帕斯卡尔：致外省人信札（The_provincial_letters_of_Blaise_Pascal）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/73959",
+   "note": "英译",
+   "cjk": 0,
+   "words": 147388
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "60. 帕斯卡尔 《致外省人信札》《思想录》科学论文",
+  "dir": "07_艾德勒书单/060_帕斯卡尔_致外省人信札·思想录科学论文",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 18269,
+    "fm": {
+     "title": "帕斯卡尔：思想录（Pascal's Pensées）",
+     "author": "帕斯卡尔",
+     "edition": "Project Gutenberg #18269",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #18269；作者 1662 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英译"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 73959,
+    "fm": {
+     "title": "帕斯卡尔：致外省人信札（The provincial letters of Blaise Pascal）",
+     "author": "帕斯卡尔",
+     "edition": "Project Gutenberg #73959",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #73959；作者 1662 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英译"
+    }
+   }
+  ]
+ }
+}

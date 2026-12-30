@@ -1,0 +1,39 @@
+{
+ "stream": "08_汉译名著",
+ "book": "71. [德] 特奥多尔·蒙森 罗马史（全四册）",
+ "dir": "08_汉译名著/历史地理/071_罗马史（全四册）",
+ "texts": [
+  {
+   "id": "01",
+   "title": "罗马史 卷一至五（The History of Rome, Volumes 1-5）",
+   "status": "已获取",
+   "file": "text/01_罗马史_卷一至五（The_History_of_Rome,_Volumes_1-5）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/10706",
+   "note": "英译，蒙森《罗马史》五卷本",
+   "cjk": 0,
+   "words": 872267
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "71. [德] 特奥多尔·蒙森 罗马史（全四册）",
+  "dir": "08_汉译名著/历史地理/071_罗马史（全四册）",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 10706,
+    "fm": {
+     "title": "罗马史 卷一至五（The History of Rome, Volumes 1-5）",
+     "author": "[德] 特奥多尔·蒙森",
+     "edition": "英译（W. P. Dickson 译），Project Gutenberg #10706",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg 电子本，开放获取；作者 1903 年卒，逝世满 70 年（英/欧/日）；译本/版本为 20 世纪 20 年代及以前出版，美国出版满 95 年）",
+     "note": "英译，蒙森《罗马史》五卷本"
+    },
+    "note": "英译，蒙森《罗马史》五卷本"
+   }
+  ]
+ }
+}

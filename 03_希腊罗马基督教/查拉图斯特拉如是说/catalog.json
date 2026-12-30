@@ -1,0 +1,106 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "查拉图斯特拉如是说",
+ "dir": "03_希腊罗马基督教/查拉图斯特拉如是说",
+ "texts": [
+  {
+   "id": 1998,
+   "title": "查拉图斯特拉如是说（Thus Spake Zarathustra，Thomas Common 英译）",
+   "status": "已获取",
+   "file": "text/1998_查拉图斯特拉如是说（Thus_Spake_Zarathustra，Thomas_Common_英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/1998",
+   "note": "四部及序言全译",
+   "cjk": 0,
+   "words": 112325
+  },
+  {
+   "id": 7205,
+   "title": "查拉图斯特拉如是说（Also sprach Zarathustra，德文原文）",
+   "status": "已获取",
+   "file": "text/7205_查拉图斯特拉如是说（Also_sprach_Zarathustra，德文原文）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/7205",
+   "note": "德文原文全本",
+   "cjk": 0,
+   "words": 89627
+  },
+  {
+   "id": 5258,
+   "title": "查拉图斯特拉如是说（Ainsi Parlait Zarathoustra，法文译本）",
+   "status": "已获取",
+   "file": "text/5258_查拉图斯特拉如是说（Ainsi_Parlait_Zarathoustra，法文译本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/5258",
+   "note": "法文译本",
+   "cjk": 0,
+   "words": 108962
+  },
+  {
+   "id": "04",
+   "title": "查拉图斯特拉如是说现代译本与中译本（Kaufmann 1954、Del Caro 2005、徐梵澄中译等）",
+   "status": "未下载（现代版权译本，版权保护）",
+   "file": "",
+   "source": "Penguin / Cambridge / 商务印书馆等",
+   "note": "现代版权译本，仅登记未下载",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "查拉图斯特拉如是说",
+  "dir": "03_希腊罗马基督教/查拉图斯特拉如是说",
+  "texts": [
+   {
+    "id": 1998,
+    "kind": "gutenberg",
+    "ebook": 1998,
+    "fm": {
+     "title": "查拉图斯特拉如是说（Thus Spake Zarathustra，Thomas Common 英译）",
+     "author": "尼采",
+     "edition": "Project Gutenberg #1998（Thomas Common 译，1909）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #1998，Thomas Common 译，1909）",
+     "note": "四部及序言全译"
+    }
+   },
+   {
+    "id": 7205,
+    "kind": "gutenberg",
+    "ebook": 7205,
+    "fm": {
+     "title": "查拉图斯特拉如是说（Also sprach Zarathustra，德文原文）",
+     "author": "尼采",
+     "edition": "Project Gutenberg #7205（1883–1885 年德文版）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #7205，德文原本，1883–1885）",
+     "note": "德文原文全本"
+    }
+   },
+   {
+    "id": 5258,
+    "kind": "gutenberg",
+    "ebook": 5258,
+    "fm": {
+     "title": "查拉图斯特拉如是说（Ainsi Parlait Zarathoustra，法文译本）",
+     "author": "尼采",
+     "edition": "Project Gutenberg #5258（法文译本）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #5258，法文译本）",
+     "note": "法文译本"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "manual",
+    "status": "未下载（现代版权译本，版权保护）",
+    "fm": {
+     "title": "查拉图斯特拉如是说现代译本与中译本（Kaufmann 1954、Del Caro 2005、徐梵澄中译等）",
+     "source": "Penguin / Cambridge / 商务印书馆等"
+    },
+    "note": "现代版权译本，仅登记未下载"
+   }
+  ]
+ }
+}

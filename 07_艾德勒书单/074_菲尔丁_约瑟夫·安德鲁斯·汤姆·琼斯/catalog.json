@@ -1,0 +1,86 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "74. 菲尔丁 《约瑟夫·安德鲁斯》《汤姆·琼斯》",
+ "dir": "07_艾德勒书单/074_菲尔丁_约瑟夫·安德鲁斯·汤姆·琼斯",
+ "texts": [
+  {
+   "id": "01",
+   "title": "菲尔丁：汤姆·琼斯（History of Tom Jones, a Foundling）",
+   "status": "已获取",
+   "file": "text/01_菲尔丁：汤姆·琼斯（History_of_Tom_Jones,_a_Foundling）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/6593",
+   "note": "英文全本",
+   "cjk": 0,
+   "words": 351255
+  },
+  {
+   "id": "02",
+   "title": "菲尔丁：约瑟夫·安德鲁斯 卷一（Joseph Andrews, Vol. 1）",
+   "status": "已获取",
+   "file": "text/02_菲尔丁：约瑟夫·安德鲁斯_卷一（Joseph_Andrews,_Vol._1）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/9611",
+   "note": "英文",
+   "cjk": 0,
+   "words": 64416
+  },
+  {
+   "id": "03",
+   "title": "菲尔丁：约瑟夫·安德鲁斯 卷二（Joseph Andrews, Vol. 2）",
+   "status": "已获取",
+   "file": "text/03_菲尔丁：约瑟夫·安德鲁斯_卷二（Joseph_Andrews,_Vol._2）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/9609",
+   "note": "英文",
+   "cjk": 0,
+   "words": 72366
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "74. 菲尔丁 《约瑟夫·安德鲁斯》《汤姆·琼斯》",
+  "dir": "07_艾德勒书单/074_菲尔丁_约瑟夫·安德鲁斯·汤姆·琼斯",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 6593,
+    "fm": {
+     "title": "菲尔丁：汤姆·琼斯（History of Tom Jones, a Foundling）",
+     "author": "菲尔丁",
+     "edition": "Project Gutenberg #6593",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #6593；作者 1754 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文全本"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 9611,
+    "fm": {
+     "title": "菲尔丁：约瑟夫·安德鲁斯 卷一（Joseph Andrews, Vol. 1）",
+     "author": "菲尔丁",
+     "edition": "Project Gutenberg #9611",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #9611；作者 1754 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "gutenberg",
+    "ebook": 9609,
+    "fm": {
+     "title": "菲尔丁：约瑟夫·安德鲁斯 卷二（Joseph Andrews, Vol. 2）",
+     "author": "菲尔丁",
+     "edition": "Project Gutenberg #9609",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #9609；作者 1754 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "7. [法] 杜阁 关于财富的形成和分配的考察",
+ "dir": "08_汉译名著/经济/007_关于财富的形成和分配的考察",
+ "texts": [
+  {
+   "id": "01",
+   "title": "杜阁：关于财富的形成和分配的考察（Reflections on the Formation and Distribution of Wealth，1793 年英译）",
+   "status": "已获取",
+   "file": "text/01_杜阁：关于财富的形成和分配的考察（Reflections_on_the_Formation_and_Distribution_of_Wealth，1793_年英译）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/bim_eighteenth-century_reflections-on-the-forma_turgot-anne-robert-jacq_1793/bim_eighteenth-century_reflections-on-the-forma_turgot-anne-robert-jacq_1793_djvu.txt",
+   "note": "原文为法文；此据 1793 年英译",
+   "cjk": 0,
+   "words": 26211
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "7. [法] 杜阁 关于财富的形成和分配的考察",
+  "dir": "08_汉译名著/经济/007_关于财富的形成和分配的考察",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/bim_eighteenth-century_reflections-on-the-forma_turgot-anne-robert-jacq_1793/bim_eighteenth-century_reflections-on-the-forma_turgot-anne-robert-jacq_1793_djvu.txt",
+    "fmt": "txt",
+    "name": "bim_eighteenth-century_reflections-on-the-forma_turgot-anne-",
+    "fm": {
+     "title": "杜阁：关于财富的形成和分配的考察（Reflections on the Formation and Distribution of Wealth，1793 年英译）",
+     "author": "杜阁",
+     "edition": "英译（1793 年，archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（作者 1781 年卒；1793 年英译出版，美国出版满 95 年）",
+     "note": "原文为法文；此据 1793 年英译"
+    },
+    "path": "（本地源件，未随库发布）"
+   }
+  ]
+ }
+}

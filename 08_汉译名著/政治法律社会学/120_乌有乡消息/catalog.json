@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "120_乌有乡消息",
+ "dir": "08_汉译名著/政治法律社会学/120_乌有乡消息",
+ "texts": [
+  {
+   "id": "01",
+   "title": "莫里斯：乌有乡消息（News from Nowhere，英文原文）",
+   "status": "已获取",
+   "file": "text/01_莫里斯：乌有乡消息（News_from_Nowhere，英文原文）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/3261",
+   "note": "",
+   "cjk": 0,
+   "words": 77883
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "120_乌有乡消息",
+  "dir": "08_汉译名著/政治法律社会学/120_乌有乡消息",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 3261,
+    "fm": {
+     "title": "莫里斯：乌有乡消息（News from Nowhere，英文原文）",
+     "author": "[英] 威廉·莫里斯",
+     "edition": "1890 年英文原刊本",
+     "source": "Project Gutenberg",
+     "license": "公有领域：作者逝世逾 70 年（英/欧/日），出版满 95 年（美国），逝世逾 50 年（中国口径）；Project Gutenberg 公有领域电子书",
+     "note": ""
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "stream": "08_汉译名著",
+ "book": "10. [古希腊] 色诺芬 长征记",
+ "dir": "08_汉译名著/历史地理/010_长征记",
+ "texts": [
+  {
+   "id": "01",
+   "title": "长征记（Anabasis）",
+   "status": "已获取",
+   "file": "text/01_长征记（Anabasis）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/1170",
+   "note": "英译全本",
+   "cjk": 0,
+   "words": 94219
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "10. [古希腊] 色诺芬 长征记",
+  "dir": "08_汉译名著/历史地理/010_长征记",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 1170,
+    "fm": {
+     "title": "长征记（Anabasis）",
+     "author": "[古希腊] 色诺芬",
+     "edition": "英译（H. G. Dakyns 译，1897），Project Gutenberg #1170",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg 电子本，开放获取；古代作品，作者逝世逾两千年，各法域均属公有领域）",
+     "note": "英译全本"
+    },
+    "note": "英译全本"
+   }
+  ]
+ }
+}

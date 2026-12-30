@@ -1,0 +1,62 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "18. 维吉尔 著作",
+ "dir": "07_艾德勒书单/018_维吉尔_著作",
+ "texts": [
+  {
+   "id": "01",
+   "title": "维吉尔：埃涅阿斯纪（The Aeneid）",
+   "status": "已获取",
+   "file": "text/01_维吉尔：埃涅阿斯纪（The_Aeneid）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/228",
+   "note": "英译诗体全本",
+   "cjk": 0,
+   "words": 113483
+  },
+  {
+   "id": "02",
+   "title": "维吉尔：埃涅阿斯纪 拉丁文原文（Aeneidos）",
+   "status": "已获取",
+   "file": "text/02_维吉尔：埃涅阿斯纪_拉丁文原文（Aeneidos）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/227",
+   "note": "拉丁文原文",
+   "cjk": 0,
+   "words": 63761
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "18. 维吉尔 著作",
+  "dir": "07_艾德勒书单/018_维吉尔_著作",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 228,
+    "fm": {
+     "title": "维吉尔：埃涅阿斯纪（The Aeneid）",
+     "author": "维吉尔",
+     "edition": "Project Gutenberg #228",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #228；古代作品，作者逝世逾两千年，各法域均属公有领域）",
+     "note": "英译诗体全本"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 227,
+    "fm": {
+     "title": "维吉尔：埃涅阿斯纪 拉丁文原文（Aeneidos）",
+     "author": "维吉尔",
+     "edition": "Project Gutenberg #227",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #227；古代作品，作者逝世逾两千年，各法域均属公有领域）",
+     "note": "拉丁文原文"
+    }
+   }
+  ]
+ }
+}

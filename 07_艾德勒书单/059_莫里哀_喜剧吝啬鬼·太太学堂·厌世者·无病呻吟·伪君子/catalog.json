@@ -1,0 +1,108 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "59. 莫里哀 喜剧（《吝啬鬼》《太太学堂》《厌世者》《无病呻吟》《伪君子》）",
+ "dir": "07_艾德勒书单/059_莫里哀_喜剧吝啬鬼·太太学堂·厌世者·无病呻吟·伪君子",
+ "texts": [
+  {
+   "id": "01",
+   "title": "莫里哀：伪君子（Tartuffe; Or, The Hypocrite）",
+   "status": "已获取",
+   "file": "text/01_莫里哀：伪君子（Tartuffe;_Or,_The_Hypocrite）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/2027",
+   "note": "英译",
+   "cjk": 0,
+   "words": 18152
+  },
+  {
+   "id": "02",
+   "title": "莫里哀：吝啬鬼（The Miser）",
+   "status": "已获取",
+   "file": "text/02_莫里哀：吝啬鬼（The_Miser）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/6923",
+   "note": "英译",
+   "cjk": 0,
+   "words": 22565
+  },
+  {
+   "id": "03",
+   "title": "莫里哀：无病呻吟（The Imaginary Invalid）",
+   "status": "已获取",
+   "file": "text/03_莫里哀：无病呻吟（The_Imaginary_Invalid）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/9070",
+   "note": "英译",
+   "cjk": 0,
+   "words": 22147
+  },
+  {
+   "id": "04",
+   "title": "莫里哀 喜剧（《吝啬鬼》《太太学堂》《厌世者》《无病呻吟》《伪君子》）（未获取部分）",
+   "status": "未获取（《太太学堂》《厌世者》Gutenberg 未检出）",
+   "file": "",
+   "source": "Project Gutenberg",
+   "note": "Gutenberg（Moliere 检索仅见伪君子、吝啬鬼、无病呻吟等）",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "59. 莫里哀 喜剧（《吝啬鬼》《太太学堂》《厌世者》《无病呻吟》《伪君子》）",
+  "dir": "07_艾德勒书单/059_莫里哀_喜剧吝啬鬼·太太学堂·厌世者·无病呻吟·伪君子",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 2027,
+    "fm": {
+     "title": "莫里哀：伪君子（Tartuffe; Or, The Hypocrite）",
+     "author": "莫里哀",
+     "edition": "Project Gutenberg #2027",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #2027；作者 1673 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英译"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 6923,
+    "fm": {
+     "title": "莫里哀：吝啬鬼（The Miser）",
+     "author": "莫里哀",
+     "edition": "Project Gutenberg #6923",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #6923；作者 1673 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英译"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "gutenberg",
+    "ebook": 9070,
+    "fm": {
+     "title": "莫里哀：无病呻吟（The Imaginary Invalid）",
+     "author": "莫里哀",
+     "edition": "Project Gutenberg #9070",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #9070；作者 1673 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英译"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "manual",
+    "status": "未获取（《太太学堂》《厌世者》Gutenberg 未检出）",
+    "fm": {
+     "title": "莫里哀 喜剧（《吝啬鬼》《太太学堂》《厌世者》《无病呻吟》《伪君子》）（未获取部分）",
+     "author": "莫里哀",
+     "source": "Project Gutenberg",
+     "note": "Gutenberg（Moliere 检索仅见伪君子、吝啬鬼、无病呻吟等）"
+    },
+    "note": "Gutenberg（Moliere 检索仅见伪君子、吝啬鬼、无病呻吟等）"
+   }
+  ]
+ }
+}

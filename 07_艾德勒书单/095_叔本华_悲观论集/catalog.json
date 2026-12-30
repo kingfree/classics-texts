@@ -1,0 +1,38 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "95. 叔本华 《悲观论集》",
+ "dir": "07_艾德勒书单/095_叔本华_悲观论集",
+ "texts": [
+  {
+   "id": "01",
+   "title": "叔本华：悲观论集（Studies in Pessimism）",
+   "status": "已获取",
+   "file": "text/01_叔本华：悲观论集（Studies_in_Pessimism）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/10732",
+   "note": "英译",
+   "cjk": 0,
+   "words": 30288
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "95. 叔本华 《悲观论集》",
+  "dir": "07_艾德勒书单/095_叔本华_悲观论集",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 10732,
+    "fm": {
+     "title": "叔本华：悲观论集（Studies in Pessimism）",
+     "author": "叔本华",
+     "edition": "Project Gutenberg #10732",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #10732；作者 1860 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英译"
+    }
+   }
+  ]
+ }
+}

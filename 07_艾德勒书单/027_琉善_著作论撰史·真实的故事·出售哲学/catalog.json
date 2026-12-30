@@ -1,0 +1,62 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "27. 琉善 著作（《论撰史》《真实的故事》《出售哲学》）",
+ "dir": "07_艾德勒书单/027_琉善_著作论撰史·真实的故事·出售哲学",
+ "texts": [
+  {
+   "id": "01",
+   "title": "琉善：真实的故事（Lucian's True History）",
+   "status": "已获取",
+   "file": "text/01_琉善：真实的故事（Lucian's_True_History）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/45858",
+   "note": "英译",
+   "cjk": 0,
+   "words": 19710
+  },
+  {
+   "id": "02",
+   "title": "琉善：全集 卷一（The Works of Lucian of Samosata, Volume 01）",
+   "status": "已获取",
+   "file": "text/02_琉善：全集_卷一（The_Works_of_Lucian_of_Samosata,_Volume_01）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/6327",
+   "note": "英译，含《论撰史》等",
+   "cjk": 0,
+   "words": 88315
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "27. 琉善 著作（《论撰史》《真实的故事》《出售哲学》）",
+  "dir": "07_艾德勒书单/027_琉善_著作论撰史·真实的故事·出售哲学",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 45858,
+    "fm": {
+     "title": "琉善：真实的故事（Lucian's True History）",
+     "author": "琉善",
+     "edition": "Project Gutenberg #45858",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #45858；作者 200 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英译"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 6327,
+    "fm": {
+     "title": "琉善：全集 卷一（The Works of Lucian of Samosata, Volume 01）",
+     "author": "琉善",
+     "edition": "Project Gutenberg #6327",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #6327；作者 200 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英译，含《论撰史》等"
+    }
+   }
+  ]
+ }
+}

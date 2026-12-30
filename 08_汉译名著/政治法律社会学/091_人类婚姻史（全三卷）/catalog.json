@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "091_人类婚姻史（全三卷）",
+ "dir": "08_汉译名著/政治法律社会学/091_人类婚姻史（全三卷）",
+ "texts": [
+  {
+   "id": "01",
+   "title": "韦斯特马克：人类婚姻史（The History of Human Marriage，英文原文）",
+   "status": "已获取",
+   "file": "text/01_韦斯特马克：人类婚姻史（The_History_of_Human_Marriage，英文原文）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/59386",
+   "note": "",
+   "cjk": 0,
+   "words": 248575
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "091_人类婚姻史（全三卷）",
+  "dir": "08_汉译名著/政治法律社会学/091_人类婚姻史（全三卷）",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 59386,
+    "fm": {
+     "title": "韦斯特马克：人类婚姻史（The History of Human Marriage，英文原文）",
+     "author": "[芬兰] E.A. 韦斯特马克",
+     "edition": "1891 年英文原刊本",
+     "source": "Project Gutenberg",
+     "license": "公有领域：作者逝世逾 70 年（英/欧/日），出版满 95 年（美国），逝世逾 50 年（中国口径）；Project Gutenberg 公有领域电子书",
+     "note": ""
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "130. 托马斯·曼 《魔山》《约瑟和他的兄弟们》",
+ "dir": "07_艾德勒书单/130_托马斯·曼_魔山·约瑟和他的兄弟们",
+ "texts": [
+  {
+   "id": "01",
+   "title": "托马斯·曼：魔山 上册 德文（Der Zauberberg. Erster Band）",
+   "status": "已获取",
+   "file": "text/01_托马斯·曼：魔山_上册_德文（Der_Zauberberg._Erster_Band）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/65661",
+   "note": "德文原文",
+   "cjk": 0,
+   "words": 158500
+  },
+  {
+   "id": "02",
+   "title": "托马斯·曼：魔山 下册 德文（Der Zauberberg. Zweiter Band）",
+   "status": "已获取",
+   "file": "text/02_托马斯·曼：魔山_下册_德文（Der_Zauberberg._Zweiter_Band）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/65662",
+   "note": "德文原文",
+   "cjk": 0,
+   "words": 172257
+  },
+  {
+   "id": "03",
+   "title": "托马斯·曼 《魔山》《约瑟和他的兄弟们》（未获取部分）",
+   "status": "未获取（《约瑟和他的兄弟们》Gutenberg 未检出）",
+   "file": "",
+   "source": "Project Gutenberg",
+   "note": "Gutenberg（Joseph und seine Brüder 无结果）；已抓《魔山》德文上下册",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "130. 托马斯·曼 《魔山》《约瑟和他的兄弟们》",
+  "dir": "07_艾德勒书单/130_托马斯·曼_魔山·约瑟和他的兄弟们",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 65661,
+    "fm": {
+     "title": "托马斯·曼：魔山 上册 德文（Der Zauberberg. Erster Band）",
+     "author": "托马斯·曼",
+     "edition": "Project Gutenberg #65661",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #65661；作者 1955 年卒，逝世满 70 年（英/欧/日）；原著/初版 1924 年，美国出版满 95 年）",
+     "note": "德文原文"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 65662,
+    "fm": {
+     "title": "托马斯·曼：魔山 下册 德文（Der Zauberberg. Zweiter Band）",
+     "author": "托马斯·曼",
+     "edition": "Project Gutenberg #65662",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #65662；作者 1955 年卒，逝世满 70 年（英/欧/日）；原著/初版 1924 年，美国出版满 95 年）",
+     "note": "德文原文"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "manual",
+    "status": "未获取（《约瑟和他的兄弟们》Gutenberg 未检出）",
+    "fm": {
+     "title": "托马斯·曼 《魔山》《约瑟和他的兄弟们》（未获取部分）",
+     "author": "托马斯·曼",
+     "source": "Project Gutenberg",
+     "note": "Gutenberg（Joseph und seine Brüder 无结果）；已抓《魔山》德文上下册"
+    },
+    "note": "Gutenberg（Joseph und seine Brüder 无结果）；已抓《魔山》德文上下册"
+   }
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "153_自杀论",
+ "dir": "08_汉译名著/政治法律社会学/153_自杀论",
+ "texts": [
+  {
+   "id": "01",
+   "title": "迪尔凯姆：自杀论（Le Suicide: Étude de Sociologie，法文原文）",
+   "status": "已获取",
+   "file": "text/01_迪尔凯姆：自杀论（Le_Suicide__Étude_de_Sociologie，法文原文）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/40489",
+   "note": "原文语种照录",
+   "cjk": 0,
+   "words": 161388
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "153_自杀论",
+  "dir": "08_汉译名著/政治法律社会学/153_自杀论",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 40489,
+    "fm": {
+     "title": "迪尔凯姆：自杀论（Le Suicide: Étude de Sociologie，法文原文）",
+     "author": "[法] 埃米尔·迪尔凯姆",
+     "edition": "1897 年法文原刊本",
+     "source": "Project Gutenberg",
+     "license": "公有领域：作者逝世逾 70 年（英/欧/日），出版满 95 年（美国），逝世逾 50 年（中国口径）；Project Gutenberg 公有领域电子书",
+     "note": "原文语种照录"
+    }
+   }
+  ]
+ }
+}

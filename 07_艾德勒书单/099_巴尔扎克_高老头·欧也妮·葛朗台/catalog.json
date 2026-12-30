@@ -1,0 +1,62 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "99. 巴尔扎克 《高老头》《欧也妮·葛朗台》",
+ "dir": "07_艾德勒书单/099_巴尔扎克_高老头·欧也妮·葛朗台",
+ "texts": [
+  {
+   "id": "01",
+   "title": "巴尔扎克：高老头（Father Goriot）",
+   "status": "已获取",
+   "file": "text/01_巴尔扎克：高老头（Father_Goriot）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/1237",
+   "note": "英译",
+   "cjk": 0,
+   "words": 104556
+  },
+  {
+   "id": "02",
+   "title": "巴尔扎克：欧也妮·葛朗台（Eugenie Grandet）",
+   "status": "已获取",
+   "file": "text/02_巴尔扎克：欧也妮·葛朗台（Eugenie_Grandet）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/1715",
+   "note": "英译",
+   "cjk": 0,
+   "words": 66578
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "99. 巴尔扎克 《高老头》《欧也妮·葛朗台》",
+  "dir": "07_艾德勒书单/099_巴尔扎克_高老头·欧也妮·葛朗台",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 1237,
+    "fm": {
+     "title": "巴尔扎克：高老头（Father Goriot）",
+     "author": "巴尔扎克",
+     "edition": "Project Gutenberg #1237",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #1237；作者 1850 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英译"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 1715,
+    "fm": {
+     "title": "巴尔扎克：欧也妮·葛朗台（Eugenie Grandet）",
+     "author": "巴尔扎克",
+     "edition": "Project Gutenberg #1715",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #1715；作者 1850 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英译"
+    }
+   }
+  ]
+ }
+}

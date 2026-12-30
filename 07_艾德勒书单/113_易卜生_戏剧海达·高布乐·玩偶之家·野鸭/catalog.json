@@ -1,0 +1,86 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "113. 易卜生 戏剧（《海达·高布乐》《玩偶之家》《野鸭》）",
+ "dir": "07_艾德勒书单/113_易卜生_戏剧海达·高布乐·玩偶之家·野鸭",
+ "texts": [
+  {
+   "id": "01",
+   "title": "易卜生：玩偶之家（A Doll's House）",
+   "status": "已获取",
+   "file": "text/01_易卜生：玩偶之家（A_Doll's_House）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/2542",
+   "note": "英译",
+   "cjk": 0,
+   "words": 27198
+  },
+  {
+   "id": "02",
+   "title": "易卜生：海达·高布乐（Hedda Gabler）",
+   "status": "已获取",
+   "file": "text/02_易卜生：海达·高布乐（Hedda_Gabler）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/4093",
+   "note": "英译",
+   "cjk": 0,
+   "words": 29919
+  },
+  {
+   "id": "03",
+   "title": "易卜生：野鸭（The wild duck）",
+   "status": "已获取",
+   "file": "text/03_易卜生：野鸭（The_wild_duck）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/73631",
+   "note": "英译",
+   "cjk": 0,
+   "words": 32775
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "113. 易卜生 戏剧（《海达·高布乐》《玩偶之家》《野鸭》）",
+  "dir": "07_艾德勒书单/113_易卜生_戏剧海达·高布乐·玩偶之家·野鸭",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 2542,
+    "fm": {
+     "title": "易卜生：玩偶之家（A Doll's House）",
+     "author": "易卜生",
+     "edition": "Project Gutenberg #2542",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #2542；作者 1906 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英译"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 4093,
+    "fm": {
+     "title": "易卜生：海达·高布乐（Hedda Gabler）",
+     "author": "易卜生",
+     "edition": "Project Gutenberg #4093",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #4093；作者 1906 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英译"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "gutenberg",
+    "ebook": 73631,
+    "fm": {
+     "title": "易卜生：野鸭（The wild duck）",
+     "author": "易卜生",
+     "edition": "Project Gutenberg #73631",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #73631；作者 1906 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英译"
+    }
+   }
+  ]
+ }
+}

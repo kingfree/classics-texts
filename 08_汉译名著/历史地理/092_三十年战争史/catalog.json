@@ -1,0 +1,39 @@
+{
+ "stream": "08_汉译名著",
+ "book": "92. [德] 席勒 三十年战争史",
+ "dir": "08_汉译名著/历史地理/092_三十年战争史",
+ "texts": [
+  {
+   "id": "01",
+   "title": "三十年战争史（The Thirty Years War — Complete）",
+   "status": "已获取",
+   "file": "text/01_三十年战争史（The_Thirty_Years_War_—_Complete）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/6775",
+   "note": "英译全本",
+   "cjk": 0,
+   "words": 137298
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "92. [德] 席勒 三十年战争史",
+  "dir": "08_汉译名著/历史地理/092_三十年战争史",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 6775,
+    "fm": {
+     "title": "三十年战争史（The Thirty Years War — Complete）",
+     "author": "[德] 席勒",
+     "edition": "英译（A. J. W. Morrison 译），Project Gutenberg #6775",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg 电子本，开放获取；作者 1805 年卒，逝世满 70 年（英/欧/日）；译本/版本为 20 世纪 20 年代及以前出版，美国出版满 95 年）",
+     "note": "英译全本"
+    },
+    "note": "英译全本"
+   }
+  ]
+ }
+}

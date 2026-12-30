@@ -1,0 +1,154 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "浮士德",
+ "dir": "03_希腊罗马基督教/浮士德",
+ "texts": [
+  {
+   "id": 2229,
+   "title": "浮士德 第一部（Faust: Der Tragödie erster Teil，德文原文）",
+   "status": "已获取",
+   "file": "text/2229_浮士德_第一部（Faust__Der_Tragödie_erster_Teil，德文原文）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/2229",
+   "note": "德文原文第一部",
+   "cjk": 0,
+   "words": 33220
+  },
+  {
+   "id": 2230,
+   "title": "浮士德 第二部（Faust: Der Tragödie zweiter Teil，德文原文）",
+   "status": "已获取",
+   "file": "text/2230_浮士德_第二部（Faust__Der_Tragödie_zweiter_Teil，德文原文）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/2230",
+   "note": "德文原文第二部",
+   "cjk": 0,
+   "words": 49353
+  },
+  {
+   "id": 14591,
+   "title": "浮士德 第一部（Bayard Taylor 英诗体译本）",
+   "status": "已获取",
+   "file": "text/14591_浮士德_第一部（Bayard_Taylor_英诗体译本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/14591",
+   "note": "依原诗格律英译第一部",
+   "cjk": 0,
+   "words": 38947
+  },
+  {
+   "id": 63203,
+   "title": "浮士德 第一部（John Stuart Blackie 英诗体译本）",
+   "status": "已获取",
+   "file": "text/63203_浮士德_第一部（John_Stuart_Blackie_英诗体译本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/63203",
+   "note": "第一部英诗体译本，附长篇导言与注",
+   "cjk": 0,
+   "words": 57067
+  },
+  {
+   "id": 14460,
+   "title": "浮士德 第一部（Charles Timothy Brooks 英诗体译本）",
+   "status": "已获取",
+   "file": "text/14460_浮士德_第一部（Charles_Timothy_Brooks_英诗体译本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/14460",
+   "note": "英诗体译本第一部",
+   "cjk": 0,
+   "words": 38317
+  },
+  {
+   "id": "06",
+   "title": "浮士德现代译本（Kaufmann、Greenberg、董问樵/绿原中译等）",
+   "status": "未下载（现代版权译本，版权保护）",
+   "file": "",
+   "source": "Anchor / Yale / 复旦大学出版社等",
+   "note": "现代版权译本，仅登记未下载",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "浮士德",
+  "dir": "03_希腊罗马基督教/浮士德",
+  "texts": [
+   {
+    "id": 2229,
+    "kind": "gutenberg",
+    "ebook": 2229,
+    "fm": {
+     "title": "浮士德 第一部（Faust: Der Tragödie erster Teil，德文原文）",
+     "author": "歌德",
+     "edition": "Project Gutenberg #2229（1808 年德文版）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #2229，德文原本，1808）",
+     "note": "德文原文第一部"
+    }
+   },
+   {
+    "id": 2230,
+    "kind": "gutenberg",
+    "ebook": 2230,
+    "fm": {
+     "title": "浮士德 第二部（Faust: Der Tragödie zweiter Teil，德文原文）",
+     "author": "歌德",
+     "edition": "Project Gutenberg #2230（1832 年德文版）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #2230，德文原本，1832）",
+     "note": "德文原文第二部"
+    }
+   },
+   {
+    "id": 14591,
+    "kind": "gutenberg",
+    "ebook": 14591,
+    "fm": {
+     "title": "浮士德 第一部（Bayard Taylor 英诗体译本）",
+     "author": "歌德",
+     "edition": "Project Gutenberg #14591（Bayard Taylor 译，1870）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #14591，Bayard Taylor 译，1870）",
+     "note": "依原诗格律英译第一部"
+    }
+   },
+   {
+    "id": 63203,
+    "kind": "gutenberg",
+    "ebook": 63203,
+    "fm": {
+     "title": "浮士德 第一部（John Stuart Blackie 英诗体译本）",
+     "author": "歌德",
+     "edition": "Project Gutenberg #63203（Blackie 译，第二版 1880）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #63203，John Stuart Blackie 译，1880）",
+     "note": "第一部英诗体译本，附长篇导言与注"
+    }
+   },
+   {
+    "id": 14460,
+    "kind": "gutenberg",
+    "ebook": 14460,
+    "fm": {
+     "title": "浮士德 第一部（Charles Timothy Brooks 英诗体译本）",
+     "author": "歌德",
+     "edition": "Project Gutenberg #14460（Brooks 译，1856）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #14460，Charles Timothy Brooks 译，1856）",
+     "note": "英诗体译本第一部"
+    }
+   },
+   {
+    "id": "06",
+    "kind": "manual",
+    "status": "未下载（现代版权译本，版权保护）",
+    "fm": {
+     "title": "浮士德现代译本（Kaufmann、Greenberg、董问樵/绿原中译等）",
+     "source": "Anchor / Yale / 复旦大学出版社等"
+    },
+    "note": "现代版权译本，仅登记未下载"
+   }
+  ]
+ }
+}

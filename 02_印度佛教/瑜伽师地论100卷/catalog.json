@@ -1,0 +1,328 @@
+{
+ "stream": "02_印度佛教",
+ "book": "瑜伽师地论100卷",
+ "dir": "02_印度佛教/瑜伽师地论100卷",
+ "texts": [
+  {
+   "id": "01",
+   "title": "瑜伽師地論（彌勒說·玄奘譯）",
+   "status": "已获取",
+   "file": "text/01_瑜伽師地論（彌勒說·玄奘譯）.md",
+   "source": "CBETA（大正藏 T30n1579）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T30/T30n1579.xml",
+   "note": "T30n1579，100卷，约874230字；底本，100卷全",
+   "cjk": 866181,
+   "words": 5151
+  },
+  {
+   "id": "02",
+   "title": "瑜伽師地論（本地文本，Z 盘资料）",
+   "status": "已获取",
+   "file": "text/02_瑜伽師地論（本地文本，Z_盘资料）.md",
+   "source": "Z 盘资料",
+   "url": "",
+   "note": "本地已有全文，与 CBETA 本互为参校",
+   "cjk": 808766,
+   "words": 1367
+  },
+  {
+   "id": "03",
+   "title": "瑜伽師地論釋（最勝子等造·玄奘譯）",
+   "status": "已获取",
+   "file": "text/03_瑜伽師地論釋（最勝子等造·玄奘譯）.md",
+   "source": "CBETA（大正藏 T30n1580）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T30/T30n1580.xml",
+   "note": "T30n1580，1卷，约7401字；异译/释论，1卷",
+   "cjk": 7378,
+   "words": 15
+  },
+  {
+   "id": "04",
+   "title": "菩薩地持經（曇無讖譯）",
+   "status": "已获取",
+   "file": "text/04_菩薩地持經（曇無讖譯）.md",
+   "source": "CBETA（大正藏 T30n1581）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T30/T30n1581.xml",
+   "note": "T30n1581，10卷，约133644字；《本地分·菩萨地》异译，10卷",
+   "cjk": 129835,
+   "words": 269
+  },
+  {
+   "id": "05",
+   "title": "菩薩善戒經（求那跋摩譯，9卷）",
+   "status": "已获取",
+   "file": "text/05_菩薩善戒經（求那跋摩譯，9卷）.md",
+   "source": "CBETA（大正藏 T30n1582）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T30/T30n1582.xml",
+   "note": "T30n1582，9卷，约87728字；异译，9卷",
+   "cjk": 86561,
+   "words": 401
+  },
+  {
+   "id": "06",
+   "title": "菩薩善戒經（求那跋摩譯，1卷）",
+   "status": "已获取",
+   "file": "text/06_菩薩善戒經（求那跋摩譯，1卷）.md",
+   "source": "CBETA（大正藏 T30n1583）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T30/T30n1583.xml",
+   "note": "T30n1583，1卷，约6864字；异译（别本），1卷",
+   "cjk": 6799,
+   "words": 30
+  },
+  {
+   "id": "07",
+   "title": "決定藏論（真諦譯）",
+   "status": "已获取",
+   "file": "text/07_決定藏論（真諦譯）.md",
+   "source": "CBETA（大正藏 T30n1584）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T30/T30n1584.xml",
+   "note": "T30n1584，3卷，约26075字；《摄决择分》异译，3卷",
+   "cjk": 25917,
+   "words": 65
+  },
+  {
+   "id": "08",
+   "title": "瑜伽師地論略纂（窺基撰）",
+   "status": "已获取",
+   "file": "text/08_瑜伽師地論略纂（窺基撰）.md",
+   "source": "CBETA（大正藏 T43n1829）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T43/T43n1829.xml",
+   "note": "T43n1829，16卷，约317845字；唐窥基撰，重要注疏，16卷",
+   "cjk": 317361,
+   "words": 352
+  },
+  {
+   "id": "09",
+   "title": "瑜伽論記（遁倫集撰）",
+   "status": "已获取",
+   "file": "text/09_瑜伽論記（遁倫集撰）.md",
+   "source": "CBETA（大正藏 T42n1828）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T42/T42n1828.xml",
+   "note": "T42n1828，24卷，约874421字；唐遁伦集撰，重要注疏，24卷",
+   "cjk": 866537,
+   "words": 2766
+  },
+  {
+   "id": "10",
+   "title": "藏譯《瑜伽師地論》（rnal 'byor spyod pa'i sa，德格版）",
+   "status": "未下载（仅登记）",
+   "file": "",
+   "source": "TBRC / 德格版丹珠尔",
+   "note": "藏译本未下载",
+   "cjk": 0,
+   "words": 0
+  },
+  {
+   "id": "11",
+   "title": "Śrāvakabhūmi（聲聞地，梵文）",
+   "status": "已获取",
+   "file": "text/11_Śrāvakabhūmi（聲聞地，梵文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_zrAvakabhUmi.txt",
+   "note": "GRETIL 文件：sa_zrAvakabhUmi.txt；《瑜伽師地論》本地分之聲聞地",
+   "cjk": 0,
+   "words": 75561
+  },
+  {
+   "id": "12",
+   "title": "Bodhisattvabhūmi（菩薩地，梵文）",
+   "status": "已获取",
+   "file": "text/12_Bodhisattvabhūmi（菩薩地，梵文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_bodhisattvabhUmi.txt",
+   "note": "GRETIL 文件：sa_bodhisattvabhUmi.txt；《瑜伽師地論》本地分之菩薩地",
+   "cjk": 0,
+   "words": 85978
+  },
+  {
+   "id": "13",
+   "title": "Asaṅga: Śrāvakabhūmi（聲聞地，Karunesha Shukla 校本，梵文）",
+   "status": "已获取",
+   "file": "text/13_Asaṅga__Śrāvakabhūmi（聲聞地，Karunesha_Shukla_校本，梵文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_asaGga-zrAvakabhUmi-edshukla.txt",
+   "note": "GRETIL 文件：sa_asaGga-zrAvakabhUmi-edshukla.txt；聲聞地另一校本",
+   "cjk": 0,
+   "words": 74722
+  }
+ ],
+ "manifest": {
+  "stream": "02_印度佛教",
+  "book": "瑜伽师地论100卷",
+  "dir": "02_印度佛教/瑜伽师地论100卷",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "cbeta",
+    "cbeta": "T30n1579",
+    "fm": {
+     "title": "瑜伽師地論（彌勒說·玄奘譯）",
+     "author": "彌勒菩薩說　唐 玄奘譯",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T30n1579）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T30n1579，100卷，约874230字；底本，100卷全"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "txt",
+    "path": "（本地源件，未随库发布）",
+    "fm": {
+     "title": "瑜伽師地論（本地文本，Z 盘资料）",
+     "author": "彌勒菩薩說　唐 玄奘譯",
+     "edition": "本地已有文本（（本地源件，未随库发布））",
+     "source": "Z 盘资料",
+     "license": "公有领域（古籍原文，本地整理本）",
+     "note": "本地已有全文，与 CBETA 本互为参校"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "cbeta",
+    "cbeta": "T30n1580",
+    "fm": {
+     "title": "瑜伽師地論釋（最勝子等造·玄奘譯）",
+     "author": "最勝子等造　唐 玄奘譯",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T30n1580）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T30n1580，1卷，约7401字；异译/释论，1卷"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "cbeta",
+    "cbeta": "T30n1581",
+    "fm": {
+     "title": "菩薩地持經（曇無讖譯）",
+     "author": "北涼 曇無讖譯",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T30n1581）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T30n1581，10卷，约133644字；《本地分·菩萨地》异译，10卷"
+    }
+   },
+   {
+    "id": "05",
+    "kind": "cbeta",
+    "cbeta": "T30n1582",
+    "fm": {
+     "title": "菩薩善戒經（求那跋摩譯，9卷）",
+     "author": "劉宋 求那跋摩譯",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T30n1582）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T30n1582，9卷，约87728字；异译，9卷"
+    }
+   },
+   {
+    "id": "06",
+    "kind": "cbeta",
+    "cbeta": "T30n1583",
+    "fm": {
+     "title": "菩薩善戒經（求那跋摩譯，1卷）",
+     "author": "劉宋 求那跋摩譯",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T30n1583）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T30n1583，1卷，约6864字；异译（别本），1卷"
+    }
+   },
+   {
+    "id": "07",
+    "kind": "cbeta",
+    "cbeta": "T30n1584",
+    "fm": {
+     "title": "決定藏論（真諦譯）",
+     "author": "梁 真諦譯",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T30n1584）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T30n1584，3卷，约26075字；《摄决择分》异译，3卷"
+    }
+   },
+   {
+    "id": "08",
+    "kind": "cbeta",
+    "cbeta": "T43n1829",
+    "fm": {
+     "title": "瑜伽師地論略纂（窺基撰）",
+     "author": "唐 窺基撰",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T43n1829）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T43n1829，16卷，约317845字；唐窥基撰，重要注疏，16卷"
+    }
+   },
+   {
+    "id": "09",
+    "kind": "cbeta",
+    "cbeta": "T42n1828",
+    "fm": {
+     "title": "瑜伽論記（遁倫集撰）",
+     "author": "唐 遁倫集撰",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T42n1828）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T42n1828，24卷，约874421字；唐遁伦集撰，重要注疏，24卷"
+    }
+   },
+   {
+    "id": "10",
+    "kind": "manual",
+    "status": "未下载（仅登记）",
+    "fm": {
+     "title": "藏譯《瑜伽師地論》（rnal 'byor spyod pa'i sa，德格版）",
+     "source": "TBRC / 德格版丹珠尔"
+    },
+    "note": "藏译本未下载"
+   },
+   {
+    "id": "11",
+    "kind": "url",
+    "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_zrAvakabhUmi.txt",
+    "fmt": "txt",
+    "name": "gretil_sravakabhumi",
+    "fm": {
+     "title": "Śrāvakabhūmi（聲聞地，梵文）",
+     "author": "彌勒（傳）／無著（Asaṅga）",
+     "edition": "Klaus Wille 校錄（GRETIL）",
+     "note": "GRETIL 文件：sa_zrAvakabhUmi.txt；《瑜伽師地論》本地分之聲聞地",
+     "source": "GRETIL",
+     "license": "CC BY-NC-SA 4.0（Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International；GRETIL 纯文本文件头部 Licence 声明）"
+    }
+   },
+   {
+    "id": "12",
+    "kind": "url",
+    "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_bodhisattvabhUmi.txt",
+    "fmt": "txt",
+    "name": "gretil_bodhisattvabhumi",
+    "fm": {
+     "title": "Bodhisattvabhūmi（菩薩地，梵文）",
+     "author": "彌勒（傳）／無著（Asaṅga）",
+     "edition": "據 Nalinaksha Dutt 校本（Patna: K.P. Jayaswal Research Institute）；DSBC 錄入（legacy: bsa034_u.htm）",
+     "note": "GRETIL 文件：sa_bodhisattvabhUmi.txt；《瑜伽師地論》本地分之菩薩地",
+     "source": "GRETIL",
+     "license": "CC BY-NC-SA 4.0（Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International；GRETIL 纯文本文件头部 Licence 声明）"
+    }
+   },
+   {
+    "id": "13",
+    "kind": "url",
+    "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_asaGga-zrAvakabhUmi-edshukla.txt",
+    "fmt": "txt",
+    "name": "gretil_sravakabhumi_shukla",
+    "fm": {
+     "title": "Asaṅga: Śrāvakabhūmi（聲聞地，Karunesha Shukla 校本，梵文）",
+     "author": "無著（Asaṅga）",
+     "edition": "據 Karunesha Shukla 校本（Patna: K.P. Jayaswal Research Institute）；Anula Shakya 校錄（legacy: srabhusu.htm）",
+     "note": "GRETIL 文件：sa_asaGga-zrAvakabhUmi-edshukla.txt；聲聞地另一校本",
+     "source": "GRETIL",
+     "license": "CC BY-NC-SA 4.0（Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International；GRETIL 纯文本文件头部 Licence 声明）"
+    }
+   }
+  ]
+ }
+}

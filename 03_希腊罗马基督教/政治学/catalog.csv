@@ -1,0 +1,4 @@
+﻿id,书目条目,获取状态,文本文件,来源,汉字数,英文词数,备注
+"01","政治学（William Ellis 译本）","已获取","text/01_政治学（William_Ellis_译本）.md","Project Gutenberg","0","101676","1778 年英译本，8 卷"
+"02","政治学（Benjamin Jowett 译本）","已获取","text/02_政治学（Benjamin_Jowett_译本）.md","Internet Classics Archive（MIT）","0","85904","8 卷全译，由 8 卷 HTML 合并为纯文本"
+"03","政治学（希腊文原文，Perseus 校本）","已获取","text/03_政治学（希腊文原文，Perseus_校本）.md","Perseus Digital Library","0","3","8 卷希腊文原文；TEI XML 转为纯文本"

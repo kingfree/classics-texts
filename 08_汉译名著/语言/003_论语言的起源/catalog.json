@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "3. [德]J.G. 赫尔德 论语言的起源",
+ "dir": "08_汉译名著/语言/003_论语言的起源",
+ "texts": [
+  {
+   "id": "01",
+   "title": "赫尔德：论语言的起源（Abhandlung über den Ursprung der Sprache，德文原文）",
+   "status": "已获取",
+   "file": "text/01_赫尔德：论语言的起源（Abhandlung_über_den_Ursprung_der_Sprache，德文原文）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/11939440bsb/11939440bsb_djvu.txt",
+   "note": "德文原文；合刊另收赫尔德 1775 年获奖论文",
+   "cjk": 0,
+   "words": 59186
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "3. [德]J.G. 赫尔德 论语言的起源",
+  "dir": "08_汉译名著/语言/003_论语言的起源",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/11939440bsb/11939440bsb_djvu.txt",
+    "fmt": "txt",
+    "name": "11939440bsb",
+    "fm": {
+     "title": "赫尔德：论语言的起源（Abhandlung über den Ursprung der Sprache，德文原文）",
+     "author": "赫尔德",
+     "edition": "1789 年德文合刊本（含 1772 年获奖论文；archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（作者 1803 年卒，逝世逾 70 年；1789 年德文合集，美国出版满 95 年）",
+     "note": "德文原文；合刊另收赫尔德 1775 年获奖论文"
+    },
+    "path": "（本地源件，未随库发布）"
+   }
+  ]
+ }
+}

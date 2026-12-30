@@ -1,0 +1,62 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "112. 福楼拜 《包法利夫人》《三故事》",
+ "dir": "07_艾德勒书单/112_福楼拜_包法利夫人·三故事",
+ "texts": [
+  {
+   "id": "01",
+   "title": "福楼拜：包法利夫人 法文（Madame Bovary）",
+   "status": "已获取",
+   "file": "text/01_福楼拜：包法利夫人_法文（Madame_Bovary）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/14155",
+   "note": "法文原文",
+   "cjk": 0,
+   "words": 125346
+  },
+  {
+   "id": "02",
+   "title": "福楼拜：包法利夫人 英译（Madame Bovary）",
+   "status": "已获取",
+   "file": "text/02_福楼拜：包法利夫人_英译（Madame_Bovary）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/2413",
+   "note": "英译",
+   "cjk": 0,
+   "words": 116692
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "112. 福楼拜 《包法利夫人》《三故事》",
+  "dir": "07_艾德勒书单/112_福楼拜_包法利夫人·三故事",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 14155,
+    "fm": {
+     "title": "福楼拜：包法利夫人 法文（Madame Bovary）",
+     "author": "福楼拜",
+     "edition": "Project Gutenberg #14155",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #14155；作者 1880 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "法文原文"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 2413,
+    "fm": {
+     "title": "福楼拜：包法利夫人 英译（Madame Bovary）",
+     "author": "福楼拜",
+     "edition": "Project Gutenberg #2413",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #2413；作者 1880 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英译"
+    }
+   }
+  ]
+ }
+}

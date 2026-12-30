@@ -1,0 +1,38 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "61. 惠更斯 《光论》",
+ "dir": "07_艾德勒书单/061_惠更斯_光论",
+ "texts": [
+  {
+   "id": "01",
+   "title": "惠更斯：光论（Treatise on light）",
+   "status": "已获取",
+   "file": "text/01_惠更斯：光论（Treatise_on_light）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/14725",
+   "note": "英译（1912）",
+   "cjk": 0,
+   "words": 37775
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "61. 惠更斯 《光论》",
+  "dir": "07_艾德勒书单/061_惠更斯_光论",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 14725,
+    "fm": {
+     "title": "惠更斯：光论（Treatise on light）",
+     "author": "惠更斯",
+     "edition": "Project Gutenberg #14725",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #14725；作者 1695 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英译（1912）"
+    }
+   }
+  ]
+ }
+}

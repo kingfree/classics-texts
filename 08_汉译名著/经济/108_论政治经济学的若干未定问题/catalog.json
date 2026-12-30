@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "108. [英] 约翰·穆勒 论政治经济学的若干未定问题",
+ "dir": "08_汉译名著/经济/108_论政治经济学的若干未定问题",
+ "texts": [
+  {
+   "id": "01",
+   "title": "约翰·穆勒：论政治经济学的若干未定问题（Essays on Some Unsettled Questions of Political Economy，英文原著）",
+   "status": "已获取",
+   "file": "text/01_约翰·穆勒：论政治经济学的若干未定问题（Essays_on_Some_Unsettled_Questions_of_Political_Economy，英文原著）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/12004",
+   "note": "英文原著",
+   "cjk": 0,
+   "words": 49615
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "108. [英] 约翰·穆勒 论政治经济学的若干未定问题",
+  "dir": "08_汉译名著/经济/108_论政治经济学的若干未定问题",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 12004,
+    "fm": {
+     "title": "约翰·穆勒：论政治经济学的若干未定问题（Essays on Some Unsettled Questions of Political Economy，英文原著）",
+     "author": "约翰·斯图亚特·穆勒",
+     "edition": "1844 年初版（Project Gutenberg 校本）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（作者 1873 年卒，逝世满 70 年；1844 年初版，美国出版满 95 年）",
+     "note": "英文原著"
+    }
+   }
+  ]
+ }
+}

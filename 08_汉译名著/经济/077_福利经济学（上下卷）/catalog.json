@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "77. [英] 庇古 福利经济学（上下卷）",
+ "dir": "08_汉译名著/经济/077_福利经济学（上下卷）",
+ "texts": [
+  {
+   "id": "01",
+   "title": "庇古：福利经济学（The Economics of Welfare，英文原著）",
+   "status": "已获取",
+   "file": "text/01_庇古：福利经济学（The_Economics_of_Welfare，英文原著）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/economicsofwelfa00pigouoft/economicsofwelfa00pigouoft_djvu.txt",
+   "note": "英文原著",
+   "cjk": 0,
+   "words": 372410
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "77. [英] 庇古 福利经济学（上下卷）",
+  "dir": "08_汉译名著/经济/077_福利经济学（上下卷）",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/economicsofwelfa00pigouoft/economicsofwelfa00pigouoft_djvu.txt",
+    "fmt": "txt",
+    "name": "economicsofwelfa00pigouoft",
+    "fm": {
+     "title": "庇古：福利经济学（The Economics of Welfare，英文原著）",
+     "author": "庇古",
+     "edition": "1920 年初版（archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（1920 年初版，美国出版满 95 年；作者 1959 年卒，英/欧 2030 年满 70 年，本地自用）",
+     "note": "英文原著"
+    },
+    "path": "（本地源件，未随库发布）（上下卷）\\sources\\url\\economicsofwelfa00pigouoft.txt"
+   }
+  ]
+ }
+}

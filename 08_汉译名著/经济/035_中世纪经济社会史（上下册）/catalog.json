@@ -1,0 +1,68 @@
+{
+ "stream": "08_汉译名著",
+ "book": "35. [美] 汤普逊 中世纪经济社会史（上下册）",
+ "dir": "08_汉译名著/经济/035_中世纪经济社会史（上下册）",
+ "texts": [
+  {
+   "id": "01",
+   "title": "汤普森：中世纪经济社会史 卷一（Economic and Social History of the Middle Ages, 300-1300，英文原著）",
+   "status": "已获取",
+   "file": "text/01_汤普森：中世纪经济社会史_卷一（Economic_and_Social_History_of_the_Middle_Ages,_300-1300，英文原著）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/in.gov.ignca.29789/29789_djvu.txt",
+   "note": "英文原著，卷一",
+   "cjk": 0,
+   "words": 241645
+  },
+  {
+   "id": "02",
+   "title": "汤普森：中世纪经济社会史 卷二（Economic and Social History of the Middle Ages, 300-1300，英文原著）",
+   "status": "已获取",
+   "file": "text/02_汤普森：中世纪经济社会史_卷二（Economic_and_Social_History_of_the_Middle_Ages,_300-1300，英文原著）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/in.gov.ignca.29790/29790_djvu.txt",
+   "note": "英文原著，卷二",
+   "cjk": 0,
+   "words": 206879
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "35. [美] 汤普逊 中世纪经济社会史（上下册）",
+  "dir": "08_汉译名著/经济/035_中世纪经济社会史（上下册）",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/in.gov.ignca.29789/29789_djvu.txt",
+    "fmt": "txt",
+    "name": "in.gov.ignca.29789",
+    "fm": {
+     "title": "汤普森：中世纪经济社会史 卷一（Economic and Social History of the Middle Ages, 300-1300，英文原著）",
+     "author": "詹姆斯·韦斯特福尔·汤普森",
+     "edition": "1928 年初版 卷一（archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（作者 1941 年卒，逝世满 70 年（英/欧）；1928 年初版，美国出版满 95 年（2024 年起））",
+     "note": "英文原著，卷一"
+    },
+    "path": "（本地源件，未随库发布）（上下册）\\sources\\url\\in.gov.ignca.29789.txt"
+   },
+   {
+    "id": "02",
+    "kind": "txt",
+    "url": "https://archive.org/download/in.gov.ignca.29790/29790_djvu.txt",
+    "fmt": "txt",
+    "name": "in.gov.ignca.29790",
+    "fm": {
+     "title": "汤普森：中世纪经济社会史 卷二（Economic and Social History of the Middle Ages, 300-1300，英文原著）",
+     "author": "詹姆斯·韦斯特福尔·汤普森",
+     "edition": "1928 年初版 卷二（archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（作者 1941 年卒，逝世满 70 年（英/欧）；1928 年初版，美国出版满 95 年（2024 年起））",
+     "note": "英文原著，卷二"
+    },
+    "path": "（本地源件，未随库发布）（上下册）\\sources\\url\\in.gov.ignca.29790.txt"
+   }
+  ]
+ }
+}

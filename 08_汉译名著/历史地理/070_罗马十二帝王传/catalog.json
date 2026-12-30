@@ -1,0 +1,364 @@
+{
+ "stream": "08_汉译名著",
+ "book": "70. [古罗马] 苏维托尼乌斯 罗马十二帝王传",
+ "dir": "08_汉译名著/历史地理/070_罗马十二帝王传",
+ "texts": [
+  {
+   "id": "01",
+   "title": "罗马十二帝王传 卷01 尤利乌斯·凯撒（The Lives of the Twelve Caesars, Volume 01）",
+   "status": "已获取",
+   "file": "text/01_罗马十二帝王传_卷01_尤利乌斯·凯撒（The_Lives_of_the_Twelve_Caesars,_Volume_01）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/6386",
+   "note": "英译",
+   "cjk": 0,
+   "words": 30002
+  },
+  {
+   "id": "02",
+   "title": "罗马十二帝王传 卷02 奥古斯都（The Lives of the Twelve Caesars, Volume 02）",
+   "status": "已获取",
+   "file": "text/02_罗马十二帝王传_卷02_奥古斯都（The_Lives_of_the_Twelve_Caesars,_Volume_02）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/6387",
+   "note": "英译",
+   "cjk": 0,
+   "words": 50989
+  },
+  {
+   "id": "03",
+   "title": "罗马十二帝王传 卷03 提比略（The Lives of the Twelve Caesars, Volume 03）",
+   "status": "已获取",
+   "file": "text/03_罗马十二帝王传_卷03_提比略（The_Lives_of_the_Twelve_Caesars,_Volume_03）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/6388",
+   "note": "英译",
+   "cjk": 0,
+   "words": 24046
+  },
+  {
+   "id": "04",
+   "title": "罗马十二帝王传 卷04 卡利古拉（The Lives of the Twelve Caesars, Volume 04）",
+   "status": "已获取",
+   "file": "text/04_罗马十二帝王传_卷04_卡利古拉（The_Lives_of_the_Twelve_Caesars,_Volume_04）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/6389",
+   "note": "英译",
+   "cjk": 0,
+   "words": 18100
+  },
+  {
+   "id": "05",
+   "title": "罗马十二帝王传 卷05 克劳狄乌斯（The Lives of the Twelve Caesars, Volume 05）",
+   "status": "已获取",
+   "file": "text/05_罗马十二帝王传_卷05_克劳狄乌斯（The_Lives_of_the_Twelve_Caesars,_Volume_05）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/6390",
+   "note": "英译",
+   "cjk": 0,
+   "words": 17529
+  },
+  {
+   "id": "06",
+   "title": "罗马十二帝王传 卷06 尼禄（The Lives of the Twelve Caesars, Volume 06）",
+   "status": "已获取",
+   "file": "text/06_罗马十二帝王传_卷06_尼禄（The_Lives_of_the_Twelve_Caesars,_Volume_06）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/6391",
+   "note": "英译",
+   "cjk": 0,
+   "words": 26311
+  },
+  {
+   "id": "07",
+   "title": "罗马十二帝王传 卷07 加尔巴（The Lives of the Twelve Caesars, Volume 07）",
+   "status": "已获取",
+   "file": "text/07_罗马十二帝王传_卷07_加尔巴（The_Lives_of_the_Twelve_Caesars,_Volume_07）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/6392",
+   "note": "英译",
+   "cjk": 0,
+   "words": 6375
+  },
+  {
+   "id": "08",
+   "title": "罗马十二帝王传 卷08 奥托（The Lives of the Twelve Caesars, Volume 08）",
+   "status": "已获取",
+   "file": "text/08_罗马十二帝王传_卷08_奥托（The_Lives_of_the_Twelve_Caesars,_Volume_08）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/6393",
+   "note": "英译",
+   "cjk": 0,
+   "words": 4476
+  },
+  {
+   "id": "09",
+   "title": "罗马十二帝王传 卷09 维特里乌斯（The Lives of the Twelve Caesars, Volume 09）",
+   "status": "已获取",
+   "file": "text/09_罗马十二帝王传_卷09_维特里乌斯（The_Lives_of_the_Twelve_Caesars,_Volume_09）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/6394",
+   "note": "英译",
+   "cjk": 0,
+   "words": 5590
+  },
+  {
+   "id": "10",
+   "title": "罗马十二帝王传 卷10 韦斯帕芗（The Lives of the Twelve Caesars, Volume 10）",
+   "status": "已获取",
+   "file": "text/10_罗马十二帝王传_卷10_韦斯帕芗（The_Lives_of_the_Twelve_Caesars,_Volume_10）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/6395",
+   "note": "英译",
+   "cjk": 0,
+   "words": 10138
+  },
+  {
+   "id": "11",
+   "title": "罗马十二帝王传 卷11 提图斯（The Lives of the Twelve Caesars, Volume 11）",
+   "status": "已获取",
+   "file": "text/11_罗马十二帝王传_卷11_提图斯（The_Lives_of_the_Twelve_Caesars,_Volume_11）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/6396",
+   "note": "英译",
+   "cjk": 0,
+   "words": 5913
+  },
+  {
+   "id": "12",
+   "title": "罗马十二帝王传 卷12 图密善（The Lives of the Twelve Caesars, Volume 12）",
+   "status": "已获取",
+   "file": "text/12_罗马十二帝王传_卷12_图密善（The_Lives_of_the_Twelve_Caesars,_Volume_12）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/6397",
+   "note": "英译",
+   "cjk": 0,
+   "words": 10886
+  },
+  {
+   "id": "13",
+   "title": "罗马十二帝王传 卷13 语法学家与修辞学家（The Lives of the Twelve Caesars, Volume 13）",
+   "status": "已获取",
+   "file": "text/13_罗马十二帝王传_卷13_语法学家与修辞学家（The_Lives_of_the_Twelve_Caesars,_Volume_13）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/6398",
+   "note": "英译",
+   "cjk": 0,
+   "words": 9129
+  },
+  {
+   "id": "14",
+   "title": "罗马十二帝王传 卷14 诗人传（The Lives of the Twelve Caesars, Volume 14）",
+   "status": "已获取",
+   "file": "text/14_罗马十二帝王传_卷14_诗人传（The_Lives_of_the_Twelve_Caesars,_Volume_14）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/6399",
+   "note": "英译",
+   "cjk": 0,
+   "words": 6266
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "70. [古罗马] 苏维托尼乌斯 罗马十二帝王传",
+  "dir": "08_汉译名著/历史地理/070_罗马十二帝王传",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 6386,
+    "fm": {
+     "title": "罗马十二帝王传 卷01 尤利乌斯·凯撒（The Lives of the Twelve Caesars, Volume 01）",
+     "author": "[古罗马] 苏维托尼乌斯",
+     "edition": "英译（A. Thomson 译，T. Forester 编），Project Gutenberg #6386",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg 电子本，开放获取；作者 130 年卒，逝世满 70 年（英/欧/日）；译本/版本为 20 世纪 20 年代及以前出版，美国出版满 95 年）",
+     "note": "英译"
+    },
+    "note": "英译"
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 6387,
+    "fm": {
+     "title": "罗马十二帝王传 卷02 奥古斯都（The Lives of the Twelve Caesars, Volume 02）",
+     "author": "[古罗马] 苏维托尼乌斯",
+     "edition": "英译（A. Thomson 译，T. Forester 编），Project Gutenberg #6387",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg 电子本，开放获取；作者 130 年卒，逝世满 70 年（英/欧/日）；译本/版本为 20 世纪 20 年代及以前出版，美国出版满 95 年）",
+     "note": "英译"
+    },
+    "note": "英译"
+   },
+   {
+    "id": "03",
+    "kind": "gutenberg",
+    "ebook": 6388,
+    "fm": {
+     "title": "罗马十二帝王传 卷03 提比略（The Lives of the Twelve Caesars, Volume 03）",
+     "author": "[古罗马] 苏维托尼乌斯",
+     "edition": "英译（A. Thomson 译，T. Forester 编），Project Gutenberg #6388",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg 电子本，开放获取；作者 130 年卒，逝世满 70 年（英/欧/日）；译本/版本为 20 世纪 20 年代及以前出版，美国出版满 95 年）",
+     "note": "英译"
+    },
+    "note": "英译"
+   },
+   {
+    "id": "04",
+    "kind": "gutenberg",
+    "ebook": 6389,
+    "fm": {
+     "title": "罗马十二帝王传 卷04 卡利古拉（The Lives of the Twelve Caesars, Volume 04）",
+     "author": "[古罗马] 苏维托尼乌斯",
+     "edition": "英译（A. Thomson 译，T. Forester 编），Project Gutenberg #6389",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg 电子本，开放获取；作者 130 年卒，逝世满 70 年（英/欧/日）；译本/版本为 20 世纪 20 年代及以前出版，美国出版满 95 年）",
+     "note": "英译"
+    },
+    "note": "英译"
+   },
+   {
+    "id": "05",
+    "kind": "gutenberg",
+    "ebook": 6390,
+    "fm": {
+     "title": "罗马十二帝王传 卷05 克劳狄乌斯（The Lives of the Twelve Caesars, Volume 05）",
+     "author": "[古罗马] 苏维托尼乌斯",
+     "edition": "英译（A. Thomson 译，T. Forester 编），Project Gutenberg #6390",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg 电子本，开放获取；作者 130 年卒，逝世满 70 年（英/欧/日）；译本/版本为 20 世纪 20 年代及以前出版，美国出版满 95 年）",
+     "note": "英译"
+    },
+    "note": "英译"
+   },
+   {
+    "id": "06",
+    "kind": "gutenberg",
+    "ebook": 6391,
+    "fm": {
+     "title": "罗马十二帝王传 卷06 尼禄（The Lives of the Twelve Caesars, Volume 06）",
+     "author": "[古罗马] 苏维托尼乌斯",
+     "edition": "英译（A. Thomson 译，T. Forester 编），Project Gutenberg #6391",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg 电子本，开放获取；作者 130 年卒，逝世满 70 年（英/欧/日）；译本/版本为 20 世纪 20 年代及以前出版，美国出版满 95 年）",
+     "note": "英译"
+    },
+    "note": "英译"
+   },
+   {
+    "id": "07",
+    "kind": "gutenberg",
+    "ebook": 6392,
+    "fm": {
+     "title": "罗马十二帝王传 卷07 加尔巴（The Lives of the Twelve Caesars, Volume 07）",
+     "author": "[古罗马] 苏维托尼乌斯",
+     "edition": "英译（A. Thomson 译，T. Forester 编），Project Gutenberg #6392",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg 电子本，开放获取；作者 130 年卒，逝世满 70 年（英/欧/日）；译本/版本为 20 世纪 20 年代及以前出版，美国出版满 95 年）",
+     "note": "英译"
+    },
+    "note": "英译"
+   },
+   {
+    "id": "08",
+    "kind": "gutenberg",
+    "ebook": 6393,
+    "fm": {
+     "title": "罗马十二帝王传 卷08 奥托（The Lives of the Twelve Caesars, Volume 08）",
+     "author": "[古罗马] 苏维托尼乌斯",
+     "edition": "英译（A. Thomson 译，T. Forester 编），Project Gutenberg #6393",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg 电子本，开放获取；作者 130 年卒，逝世满 70 年（英/欧/日）；译本/版本为 20 世纪 20 年代及以前出版，美国出版满 95 年）",
+     "note": "英译"
+    },
+    "note": "英译"
+   },
+   {
+    "id": "09",
+    "kind": "gutenberg",
+    "ebook": 6394,
+    "fm": {
+     "title": "罗马十二帝王传 卷09 维特里乌斯（The Lives of the Twelve Caesars, Volume 09）",
+     "author": "[古罗马] 苏维托尼乌斯",
+     "edition": "英译（A. Thomson 译，T. Forester 编），Project Gutenberg #6394",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg 电子本，开放获取；作者 130 年卒，逝世满 70 年（英/欧/日）；译本/版本为 20 世纪 20 年代及以前出版，美国出版满 95 年）",
+     "note": "英译"
+    },
+    "note": "英译"
+   },
+   {
+    "id": "10",
+    "kind": "gutenberg",
+    "ebook": 6395,
+    "fm": {
+     "title": "罗马十二帝王传 卷10 韦斯帕芗（The Lives of the Twelve Caesars, Volume 10）",
+     "author": "[古罗马] 苏维托尼乌斯",
+     "edition": "英译（A. Thomson 译，T. Forester 编），Project Gutenberg #6395",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg 电子本，开放获取；作者 130 年卒，逝世满 70 年（英/欧/日）；译本/版本为 20 世纪 20 年代及以前出版，美国出版满 95 年）",
+     "note": "英译"
+    },
+    "note": "英译"
+   },
+   {
+    "id": "11",
+    "kind": "gutenberg",
+    "ebook": 6396,
+    "fm": {
+     "title": "罗马十二帝王传 卷11 提图斯（The Lives of the Twelve Caesars, Volume 11）",
+     "author": "[古罗马] 苏维托尼乌斯",
+     "edition": "英译（A. Thomson 译，T. Forester 编），Project Gutenberg #6396",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg 电子本，开放获取；作者 130 年卒，逝世满 70 年（英/欧/日）；译本/版本为 20 世纪 20 年代及以前出版，美国出版满 95 年）",
+     "note": "英译"
+    },
+    "note": "英译"
+   },
+   {
+    "id": "12",
+    "kind": "gutenberg",
+    "ebook": 6397,
+    "fm": {
+     "title": "罗马十二帝王传 卷12 图密善（The Lives of the Twelve Caesars, Volume 12）",
+     "author": "[古罗马] 苏维托尼乌斯",
+     "edition": "英译（A. Thomson 译，T. Forester 编），Project Gutenberg #6397",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg 电子本，开放获取；作者 130 年卒，逝世满 70 年（英/欧/日）；译本/版本为 20 世纪 20 年代及以前出版，美国出版满 95 年）",
+     "note": "英译"
+    },
+    "note": "英译"
+   },
+   {
+    "id": "13",
+    "kind": "gutenberg",
+    "ebook": 6398,
+    "fm": {
+     "title": "罗马十二帝王传 卷13 语法学家与修辞学家（The Lives of the Twelve Caesars, Volume 13）",
+     "author": "[古罗马] 苏维托尼乌斯",
+     "edition": "英译（A. Thomson 译，T. Forester 编），Project Gutenberg #6398",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg 电子本，开放获取；作者 130 年卒，逝世满 70 年（英/欧/日）；译本/版本为 20 世纪 20 年代及以前出版，美国出版满 95 年）",
+     "note": "英译"
+    },
+    "note": "英译"
+   },
+   {
+    "id": "14",
+    "kind": "gutenberg",
+    "ebook": 6399,
+    "fm": {
+     "title": "罗马十二帝王传 卷14 诗人传（The Lives of the Twelve Caesars, Volume 14）",
+     "author": "[古罗马] 苏维托尼乌斯",
+     "edition": "英译（A. Thomson 译，T. Forester 编），Project Gutenberg #6399",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg 电子本，开放获取；作者 130 年卒，逝世满 70 年（英/欧/日）；译本/版本为 20 世纪 20 年代及以前出版，美国出版满 95 年）",
+     "note": "英译"
+    },
+    "note": "英译"
+   }
+  ]
+ }
+}

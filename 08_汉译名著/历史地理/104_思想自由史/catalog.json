@@ -1,0 +1,39 @@
+{
+ "stream": "08_汉译名著",
+ "book": "104. [英] 伯里 思想自由史",
+ "dir": "08_汉译名著/历史地理/104_思想自由史",
+ "texts": [
+  {
+   "id": "01",
+   "title": "思想自由史（A History of Freedom of Thought）",
+   "status": "已获取",
+   "file": "text/01_思想自由史（A_History_of_Freedom_of_Thought）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/10684",
+   "note": "英文本",
+   "cjk": 0,
+   "words": 53351
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "104. [英] 伯里 思想自由史",
+  "dir": "08_汉译名著/历史地理/104_思想自由史",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 10684,
+    "fm": {
+     "title": "思想自由史（A History of Freedom of Thought）",
+     "author": "[英] 伯里",
+     "edition": "英文本（1913 年出版），Project Gutenberg #10684",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg 电子本，开放获取；作者 1927 年卒，逝世满 70 年（英/欧/日）；译本/版本为 20 世纪 20 年代及以前出版，美国出版满 95 年）",
+     "note": "英文本"
+    },
+    "note": "英文本"
+   }
+  ]
+ }
+}

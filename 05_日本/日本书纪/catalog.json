@@ -1,0 +1,117 @@
+{
+ "stream": "05_日本",
+ "book": "日本书纪",
+ "dir": "05_日本/日本书纪",
+ "texts": [
+  {
+   "id": "01",
+   "title": "Nihongi（W. G. Aston 英译，第一卷）",
+   "status": "已获取",
+   "file": "text/01_Nihongi（W._G._Aston_英译，第一卷）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/nihongi1asto/nihongi1asto_djvu.txt",
+   "note": "Aston 1921 年去世，1896 年出版，早已进入公有领域。OCR 文本。",
+   "cjk": 0,
+   "words": 152831
+  },
+  {
+   "id": "02",
+   "title": "Nihongi（W. G. Aston 英译，第二卷）",
+   "status": "已获取",
+   "file": "text/02_Nihongi（W._G._Aston_英译，第二卷）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/nihongi2asto/nihongi2asto_djvu.txt",
+   "note": "Aston 英译第二卷。OCR 文本。",
+   "cjk": 0,
+   "words": 163076
+  },
+  {
+   "id": "03",
+   "title": "新譯日本書紀（飯田弟治訳）",
+   "status": "已获取",
+   "file": "text/03_新譯日本書紀（飯田弟治訳）.md",
+   "source": "ja.wikisource.org",
+   "url": "https://ja.wikisource.org/wiki/%E6%96%B0%E8%AD%AF%E6%97%A5%E6%9C%AC%E6%9B%B8%E7%B4%80%20(%E9%A3%AF%E7%94%B0%E5%BC%9F%E6%B2%BB%E8%A8%B3)",
+   "note": "維基文庫僅收卷第一、卷第四與主頁所載部分，其餘各卷尚為紅鏈（未建立），非全本。",
+   "cjk": 3282,
+   "words": 33
+  },
+  {
+   "id": "04",
+   "title": "日本書紀（日本語原文）",
+   "status": "未下载（无公有领域文本层）",
+   "file": "",
+   "source": "ja.wikisource.org／国立国会図書館",
+   "note": "日文维基文库「日本書紀 (国史大系)」为未完成条目，仅指向国会图书馆数字图像；archive.org 亦无可用文本层。",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "05_日本",
+  "book": "日本书纪",
+  "dir": "05_日本/日本书纪",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "url",
+    "url": "https://archive.org/download/nihongi1asto/nihongi1asto_djvu.txt",
+    "fmt": "txt",
+    "name": "nihongi_aston_vol1",
+    "fm": {
+     "title": "Nihongi（W. G. Aston 英译，第一卷）",
+     "author": "舎人親王ほか 撰／W. G. Aston 译",
+     "edition": "Transactions of the Japan Society, 1896",
+     "source": "archive.org",
+     "license": "公有领域",
+     "note": "Aston 1921 年去世，1896 年出版，早已进入公有领域。OCR 文本。"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "url",
+    "url": "https://archive.org/download/nihongi2asto/nihongi2asto_djvu.txt",
+    "fmt": "txt",
+    "name": "nihongi_aston_vol2",
+    "fm": {
+     "title": "Nihongi（W. G. Aston 英译，第二卷）",
+     "author": "舎人親王ほか 撰／W. G. Aston 译",
+     "edition": "Transactions of the Japan Society, 1896",
+     "source": "archive.org",
+     "license": "公有领域",
+     "note": "Aston 英译第二卷。OCR 文本。"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "wikisource",
+    "site": "ja.wikisource.org",
+    "pages": [
+     "新譯日本書紀 (飯田弟治訳)",
+     "新譯日本書紀 (飯田弟治訳)/卷第一",
+     "新譯日本書紀 (飯田弟治訳)/卷第四"
+    ],
+    "fm": {
+     "title": "新譯日本書紀（飯田弟治訳）",
+     "author": "舎人親王ほか 撰／飯田弟治 訳",
+     "edition": "明治期新訳（維基文庫）",
+     "source": "ja.wikisource.org",
+     "license": "CC BY-SA（維基文庫）",
+     "note": "維基文庫僅收卷第一、卷第四與主頁所載部分，其餘各卷尚為紅鏈（未建立），非全本。"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "manual",
+    "status": "未下载（无公有领域文本层）",
+    "fm": {
+     "title": "日本書紀（日本語原文）",
+     "author": "舎人親王ほか",
+     "source": "ja.wikisource.org／国立国会図書館",
+     "license": "公有领域"
+    },
+    "note": "日文维基文库「日本書紀 (国史大系)」为未完成条目，仅指向国会图书馆数字图像；archive.org 亦无可用文本层。"
+   }
+  ]
+ }
+}

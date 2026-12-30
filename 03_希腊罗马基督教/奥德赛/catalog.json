@@ -1,0 +1,178 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "奥德赛",
+ "dir": "03_希腊罗马基督教/奥德赛",
+ "texts": [
+  {
+   "id": "01",
+   "title": "奥德赛（Samuel Butler 散文译本）",
+   "status": "已获取",
+   "file": "text/01_奥德赛（Samuel_Butler_散文译本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/1727",
+   "note": "散文体全译本，24 卷",
+   "cjk": 0,
+   "words": 129631
+  },
+  {
+   "id": "02",
+   "title": "奥德赛（Butcher & Lang 散文译本）",
+   "status": "已获取",
+   "file": "text/02_奥德赛（Butcher_&_Lang_散文译本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/1728",
+   "note": "1879 年散文译本，24 卷",
+   "cjk": 0,
+   "words": 142515
+  },
+  {
+   "id": "03",
+   "title": "奥德赛（Alexander Pope 诗体译本）",
+   "status": "已获取",
+   "file": "text/03_奥德赛（Alexander_Pope_诗体译本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/3160",
+   "note": "英雄双韵体诗译本，24 卷",
+   "cjk": 0,
+   "words": 125058
+  },
+  {
+   "id": "04",
+   "title": "奥德赛（George Chapman 诗体译本）",
+   "status": "已获取",
+   "file": "text/04_奥德赛（George_Chapman_诗体译本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/48895",
+   "note": "1615 年文艺复兴英译，24 卷，附短诗",
+   "cjk": 0,
+   "words": 181053
+  },
+  {
+   "id": "05",
+   "title": "奥德赛（William Cowper 无韵诗译本）",
+   "status": "已获取",
+   "file": "text/05_奥德赛（William_Cowper_无韵诗译本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/24269",
+   "note": "1791 年无韵诗译本，24 卷",
+   "cjk": 0,
+   "words": 117164
+  },
+  {
+   "id": "06",
+   "title": "奥德赛（希腊文原文，Perseus 校本）",
+   "status": "已获取",
+   "file": "text/06_奥德赛（希腊文原文，Perseus_校本）.md",
+   "source": "Perseus Digital Library",
+   "url": "",
+   "note": "24 卷希腊文原文；TEI XML 转为纯文本",
+   "cjk": 0,
+   "words": 1
+  },
+  {
+   "id": "07",
+   "title": "奥德赛（Loeb Classical Library 新版 / Penguin Classics 等现代译本）",
+   "status": "未下载（现代版权译本，版权保护）",
+   "file": "",
+   "source": "Harvard University Press / Penguin",
+   "note": "现代版权译本（Loeb 新版、企鹅等），仅登记未下载",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "奥德赛",
+  "dir": "03_希腊罗马基督教/奥德赛",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 1727,
+    "fm": {
+     "title": "奥德赛（Samuel Butler 散文译本）",
+     "author": "荷马",
+     "edition": "Project Gutenberg #1727",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #1727，Samuel Butler 译）",
+     "note": "散文体全译本，24 卷"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 1728,
+    "fm": {
+     "title": "奥德赛（Butcher & Lang 散文译本）",
+     "author": "荷马",
+     "edition": "Project Gutenberg #1728",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #1728，S. H. Butcher、Andrew Lang 译）",
+     "note": "1879 年散文译本，24 卷"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "gutenberg",
+    "ebook": 3160,
+    "fm": {
+     "title": "奥德赛（Alexander Pope 诗体译本）",
+     "author": "荷马",
+     "edition": "Project Gutenberg #3160",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #3160，Alexander Pope 译）",
+     "note": "英雄双韵体诗译本，24 卷"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "gutenberg",
+    "ebook": 48895,
+    "fm": {
+     "title": "奥德赛（George Chapman 诗体译本）",
+     "author": "荷马",
+     "edition": "Project Gutenberg #48895",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #48895，George Chapman 译）",
+     "note": "1615 年文艺复兴英译，24 卷，附短诗"
+    }
+   },
+   {
+    "id": "05",
+    "kind": "gutenberg",
+    "ebook": 24269,
+    "fm": {
+     "title": "奥德赛（William Cowper 无韵诗译本）",
+     "author": "荷马",
+     "edition": "Project Gutenberg #24269",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #24269，William Cowper 译）",
+     "note": "1791 年无韵诗译本，24 卷"
+    }
+   },
+   {
+    "id": "06",
+    "kind": "txt",
+    "path": "03_希腊罗马基督教/奥德赛/sources/perseus_odyssey_grc.txt",
+    "fm": {
+     "title": "奥德赛（希腊文原文，Perseus 校本）",
+     "author": "荷马",
+     "edition": "Perseus Digital Library（canonical-greekLit: tlg0012.tlg002）",
+     "source": "Perseus Digital Library",
+     "license": "CC BY-SA 3.0（Perseus Digital Library，古希腊文校本）",
+     "note": "24 卷希腊文原文；TEI XML 转为纯文本"
+    }
+   },
+   {
+    "id": "07",
+    "kind": "manual",
+    "status": "未下载（现代版权译本，版权保护）",
+    "fm": {
+     "title": "奥德赛（Loeb Classical Library 新版 / Penguin Classics 等现代译本）",
+     "source": "Harvard University Press / Penguin"
+    },
+    "note": "现代版权译本（Loeb 新版、企鹅等），仅登记未下载"
+   }
+  ]
+ }
+}

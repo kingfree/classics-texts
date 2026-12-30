@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "084_贫困的哲学（上下卷）",
+ "dir": "08_汉译名著/政治法律社会学/084_贫困的哲学（上下卷）",
+ "texts": [
+  {
+   "id": "01",
+   "title": "蒲鲁东：贫困的哲学（System of Economical Contradictions; or, The Philosophy of Misery，英译）",
+   "status": "已获取",
+   "file": "text/01_蒲鲁东：贫困的哲学（System_of_Economical_Contradictions;_or,_The_Philosophy_of_Misery，英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/444",
+   "note": "原文为法文",
+   "cjk": 0,
+   "words": 142182
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "084_贫困的哲学（上下卷）",
+  "dir": "08_汉译名著/政治法律社会学/084_贫困的哲学（上下卷）",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 444,
+    "fm": {
+     "title": "蒲鲁东：贫困的哲学（System of Economical Contradictions; or, The Philosophy of Misery，英译）",
+     "author": "[法] 蒲鲁东",
+     "edition": "英译 Benj. R. Tucker, 1888",
+     "source": "Project Gutenberg",
+     "license": "公有领域：作者逝世逾 70 年（英/欧/日），出版满 95 年（美国），逝世逾 50 年（中国口径）；Project Gutenberg 公有领域电子书",
+     "note": "原文为法文"
+    }
+   }
+  ]
+ }
+}

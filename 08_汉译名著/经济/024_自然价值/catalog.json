@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "24. [奥] 维塞尔 自然价值",
+ "dir": "08_汉译名著/经济/024_自然价值",
+ "texts": [
+  {
+   "id": "01",
+   "title": "维塞尔：自然价值（Natural Value，英译）",
+   "status": "已获取",
+   "file": "text/01_维塞尔：自然价值（Natural_Value，英译）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/in.ernet.dli.2015.84072/2015.84072.Natural-Value_djvu.txt",
+   "note": "原文为德文；此据 1893 年英译",
+   "cjk": 0,
+   "words": 106930
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "24. [奥] 维塞尔 自然价值",
+  "dir": "08_汉译名著/经济/024_自然价值",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/in.ernet.dli.2015.84072/2015.84072.Natural-Value_djvu.txt",
+    "fmt": "txt",
+    "name": "in.ernet.dli.2015.84072",
+    "fm": {
+     "title": "维塞尔：自然价值（Natural Value，英译）",
+     "author": "维塞尔",
+     "edition": "英译 Christine A. Malloch，1893 年（archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（作者 1926 年卒，逝世满 70 年；Malloch 英译 1893 年出版，美国出版满 95 年）",
+     "note": "原文为德文；此据 1893 年英译"
+    },
+    "path": "（本地源件，未随库发布）"
+   }
+  ]
+ }
+}

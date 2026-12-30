@@ -1,0 +1,5 @@
+﻿id,书目条目,获取状态,文本文件,来源,汉字数,英文词数,备注
+"01","爱默生：随笔集 第一辑（Essays — First Series）","已获取","text/01_爱默生：随笔集_第一辑（Essays_—_First_Series）.md","Project Gutenberg","0","74578","英文"
+"02","爱默生：随笔集 第二辑（Essays — Second Series）","已获取","text/02_爱默生：随笔集_第二辑（Essays_—_Second_Series）.md","Project Gutenberg","0","58636","英文"
+"03","爱默生：代表人物（Representative Men: Seven Lectures）","已获取","text/03_爱默生：代表人物（Representative_Men__Seven_Lectures）.md","Project Gutenberg","0","58130","英文"
+"04","爱默生 《代表人物》《随笔集》日记（未获取部分）","未获取（日记未单独抓取）","","Project Gutenberg","0","0","Gutenberg 未检出日记开放文本；已抓《代表人物》《随笔集》第一、二辑"

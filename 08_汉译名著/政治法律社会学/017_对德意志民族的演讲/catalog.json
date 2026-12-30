@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "017_对德意志民族的演讲",
+ "dir": "08_汉译名著/政治法律社会学/017_对德意志民族的演讲",
+ "texts": [
+  {
+   "id": "01",
+   "title": "费希特：对德意志民族的演讲（Reden an die deutsche Nation，德文原文）",
+   "status": "已获取",
+   "file": "text/01_费希特：对德意志民族的演讲（Reden_an_die_deutsche_Nation，德文原文）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/48340",
+   "note": "原文语种照录",
+   "cjk": 0,
+   "words": 80571
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "017_对德意志民族的演讲",
+  "dir": "08_汉译名著/政治法律社会学/017_对德意志民族的演讲",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 48340,
+    "fm": {
+     "title": "费希特：对德意志民族的演讲（Reden an die deutsche Nation，德文原文）",
+     "author": "[德] 费希特",
+     "edition": "1808 年德文原刊本",
+     "source": "Project Gutenberg",
+     "license": "公有领域：作者逝世逾 70 年（英/欧/日），出版满 95 年（美国），逝世逾 50 年（中国口径）；Project Gutenberg 公有领域电子书",
+     "note": "原文语种照录"
+    }
+   }
+  ]
+ }
+}

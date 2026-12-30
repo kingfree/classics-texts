@@ -1,0 +1,134 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "利维坦",
+ "dir": "03_希腊罗马基督教/利维坦",
+ "texts": [
+  {
+   "id": 3207,
+   "title": "利维坦（Leviathan，英文全本）",
+   "status": "已获取",
+   "file": "text/3207_利维坦（Leviathan，英文全本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/3207",
+   "note": "四部分及回顾与结论全本",
+   "cjk": 0,
+   "words": 212282
+  },
+  {
+   "id": 73957,
+   "title": "利维坦（The English Works of Thomas Hobbes, Vol. III，Molesworth 编）",
+   "status": "已获取",
+   "file": "text/73957_利维坦（The_English_Works_of_Thomas_Hobbes,_Vol._III，Molesworth_编）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/73957",
+   "note": "《利维坦》Molesworth 编校本",
+   "cjk": 0,
+   "words": 215090
+  },
+  {
+   "id": "03",
+   "title": "利维坦（Leviathan，1651 年初版影印 OCR）",
+   "status": "已获取",
+   "file": "text/03_利维坦（Leviathan，1651_年初版影印_OCR）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/bim_early-english-books-1641-1700_leviathan-or-the-matter_hobbes-thomas_1651/bim_early-english-books-1641-1700_leviathan-or-the-matter_hobbes-thomas_1651_djvu.txt",
+   "note": "早期印本 OCR 纯文本，与通行本校对用",
+   "cjk": 0,
+   "words": 230224
+  },
+  {
+   "id": "04",
+   "title": "利维坦（Leviathan sive de materia, forma, et potestate…，拉丁文译本）",
+   "status": "已获取",
+   "file": "text/04_利维坦（Leviathan_sive_de_materia,_forma,_et_potestate…，拉丁文译本）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/bim_early-english-books-1641-1700_leviathan-sive-de-mater_hobbes-thomas_1676/bim_early-english-books-1641-1700_leviathan-sive-de-mater_hobbes-thomas_1676_djvu.txt",
+   "note": "拉丁文译本 OCR 纯文本",
+   "cjk": 0,
+   "words": 151600
+  },
+  {
+   "id": "05",
+   "title": "利维坦现代译本（Curley 译、Malcolm 校勘本、中译本等）",
+   "status": "未下载（现代版权译本，版权保护）",
+   "file": "",
+   "source": "Penguin / Oxford / 商务印书馆等",
+   "note": "现代版权译本，仅登记未下载",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "利维坦",
+  "dir": "03_希腊罗马基督教/利维坦",
+  "texts": [
+   {
+    "id": 3207,
+    "kind": "gutenberg",
+    "ebook": 3207,
+    "fm": {
+     "title": "利维坦（Leviathan，英文全本）",
+     "author": "霍布斯",
+     "edition": "Project Gutenberg #3207（1651 年英文版文字）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #3207，1651 年英文原本）",
+     "note": "四部分及回顾与结论全本"
+    }
+   },
+   {
+    "id": 73957,
+    "kind": "gutenberg",
+    "ebook": 73957,
+    "fm": {
+     "title": "利维坦（The English Works of Thomas Hobbes, Vol. III，Molesworth 编）",
+     "author": "霍布斯",
+     "edition": "Project Gutenberg #73957（Molesworth 编英文全集卷三，1839）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #73957，Molesworth 编，1839）",
+     "note": "《利维坦》Molesworth 编校本"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "url",
+    "url": "https://archive.org/download/bim_early-english-books-1641-1700_leviathan-or-the-matter_hobbes-thomas_1651/bim_early-english-books-1641-1700_leviathan-or-the-matter_hobbes-thomas_1651_djvu.txt",
+    "fmt": "txt",
+    "name": "hobbes_leviathan_1651",
+    "fm": {
+     "title": "利维坦（Leviathan，1651 年初版影印 OCR）",
+     "author": "霍布斯",
+     "edition": "1651 年伦敦初版（Andrew Crooke）",
+     "source": "archive.org",
+     "license": "公有领域（archive.org 扫描本，1651 年初版）",
+     "note": "早期印本 OCR 纯文本，与通行本校对用"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "url",
+    "url": "https://archive.org/download/bim_early-english-books-1641-1700_leviathan-sive-de-mater_hobbes-thomas_1676/bim_early-english-books-1641-1700_leviathan-sive-de-mater_hobbes-thomas_1676_djvu.txt",
+    "fmt": "txt",
+    "name": "hobbes_leviathan_latina_1676",
+    "fm": {
+     "title": "利维坦（Leviathan sive de materia, forma, et potestate…，拉丁文译本）",
+     "author": "霍布斯",
+     "edition": "1676 年拉丁文印本（1668 初版）",
+     "source": "archive.org",
+     "license": "公有领域（archive.org 扫描本，1676 年拉丁文印本）",
+     "note": "拉丁文译本 OCR 纯文本"
+    }
+   },
+   {
+    "id": "05",
+    "kind": "manual",
+    "status": "未下载（现代版权译本，版权保护）",
+    "fm": {
+     "title": "利维坦现代译本（Curley 译、Malcolm 校勘本、中译本等）",
+     "source": "Penguin / Oxford / 商务印书馆等"
+    },
+    "note": "现代版权译本，仅登记未下载"
+   }
+  ]
+ }
+}

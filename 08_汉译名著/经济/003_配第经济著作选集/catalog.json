@@ -1,0 +1,62 @@
+{
+ "stream": "08_汉译名著",
+ "book": "3. [英] 配第 配第经济著作选集",
+ "dir": "08_汉译名著/经济/003_配第经济著作选集",
+ "texts": [
+  {
+   "id": "01",
+   "title": "配第：课税与捐献论（A Treatise of Taxes and Contributions，英文原著）",
+   "status": "已获取",
+   "file": "text/01_配第：课税与捐献论（A_Treatise_of_Taxes_and_Contributions，英文原著）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/61588",
+   "note": "《配第经济著作选集》所收主要著作之一",
+   "cjk": 0,
+   "words": 30413
+  },
+  {
+   "id": "02",
+   "title": "配第：人类与政治算术论集（Essays on Mankind and Political Arithmetic，英文原著）",
+   "status": "已获取",
+   "file": "text/02_配第：人类与政治算术论集（Essays_on_Mankind_and_Political_Arithmetic，英文原著）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/5619",
+   "note": "《配第经济著作选集》所收主要著作之一；选集其余篇章未抓",
+   "cjk": 0,
+   "words": 29602
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "3. [英] 配第 配第经济著作选集",
+  "dir": "08_汉译名著/经济/003_配第经济著作选集",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 61588,
+    "fm": {
+     "title": "配第：课税与捐献论（A Treatise of Taxes and Contributions，英文原著）",
+     "author": "威廉·配第",
+     "edition": "17 世纪英文原著（Project Gutenberg 校本）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（作者 1687 年卒，逝世逾 70 年；原著 1662 年出版，美国出版满 95 年）",
+     "note": "《配第经济著作选集》所收主要著作之一"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 5619,
+    "fm": {
+     "title": "配第：人类与政治算术论集（Essays on Mankind and Political Arithmetic，英文原著）",
+     "author": "威廉·配第",
+     "edition": "Morley 编（Project Gutenberg 校本）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（作者 1687 年卒，逝世逾 70 年；17 世纪原著，美国出版满 95 年）",
+     "note": "《配第经济著作选集》所收主要著作之一；选集其余篇章未抓"
+    }
+   }
+  ]
+ }
+}

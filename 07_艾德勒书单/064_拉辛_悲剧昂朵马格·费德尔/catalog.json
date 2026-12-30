@@ -1,0 +1,60 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "64. 拉辛 悲剧（《昂朵马格》《费德尔》）",
+ "dir": "07_艾德勒书单/064_拉辛_悲剧昂朵马格·费德尔",
+ "texts": [
+  {
+   "id": "01",
+   "title": "拉辛：费德尔（Phaedra）",
+   "status": "已获取",
+   "file": "text/01_拉辛：费德尔（Phaedra）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/1977",
+   "note": "英译",
+   "cjk": 0,
+   "words": 14009
+  },
+  {
+   "id": "02",
+   "title": "拉辛 悲剧（《昂朵马格》《费德尔》）（未获取部分）",
+   "status": "未获取（《昂朵马格》Gutenberg 未检出）",
+   "file": "",
+   "source": "Project Gutenberg",
+   "note": "Gutenberg（Racine / Andromaque 检索仅见 Phaedra、Esther 等）",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "64. 拉辛 悲剧（《昂朵马格》《费德尔》）",
+  "dir": "07_艾德勒书单/064_拉辛_悲剧昂朵马格·费德尔",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 1977,
+    "fm": {
+     "title": "拉辛：费德尔（Phaedra）",
+     "author": "拉辛",
+     "edition": "Project Gutenberg #1977",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #1977；作者 1699 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英译"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "manual",
+    "status": "未获取（《昂朵马格》Gutenberg 未检出）",
+    "fm": {
+     "title": "拉辛 悲剧（《昂朵马格》《费德尔》）（未获取部分）",
+     "author": "拉辛",
+     "source": "Project Gutenberg",
+     "note": "Gutenberg（Racine / Andromaque 检索仅见 Phaedra、Esther 等）"
+    },
+    "note": "Gutenberg（Racine / Andromaque 检索仅见 Phaedra、Esther 等）"
+   }
+  ]
+ }
+}

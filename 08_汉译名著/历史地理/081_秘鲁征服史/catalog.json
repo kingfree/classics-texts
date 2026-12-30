@@ -1,0 +1,39 @@
+{
+ "stream": "08_汉译名著",
+ "book": "81. [美] 普雷斯科特 秘鲁征服史",
+ "dir": "08_汉译名著/历史地理/081_秘鲁征服史",
+ "texts": [
+  {
+   "id": "01",
+   "title": "秘鲁征服史（History of the Conquest of Peru）",
+   "status": "已获取",
+   "file": "text/01_秘鲁征服史（History_of_the_Conquest_of_Peru）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/1209",
+   "note": "英文本全本",
+   "cjk": 0,
+   "words": 216114
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "81. [美] 普雷斯科特 秘鲁征服史",
+  "dir": "08_汉译名著/历史地理/081_秘鲁征服史",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 1209,
+    "fm": {
+     "title": "秘鲁征服史（History of the Conquest of Peru）",
+     "author": "[美] 普雷斯科特",
+     "edition": "英文本（1847 年初版），Project Gutenberg #1209",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg 电子本，开放获取；作者 1859 年卒，逝世满 70 年（英/欧/日）；译本/版本为 20 世纪 20 年代及以前出版，美国出版满 95 年）",
+     "note": "英文本全本"
+    },
+    "note": "英文本全本"
+   }
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "148. [德] 康德 任何一种能够作为科学出现的",
+ "dir": "08_汉译名著/哲学/148_任何一种能够作为科学出现的",
+ "texts": [
+  {
+   "id": "01",
+   "title": "康德：任何一种能够作为科学出现的未来形而上学导论（Prolegomena to Any Future Metaphysics，英译）",
+   "status": "已获取",
+   "file": "text/01_康德：任何一种能够作为科学出现的未来形而上学导论（Prolegomena_to_Any_Future_Metaphysics，英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/52821",
+   "note": "英译",
+   "cjk": 0,
+   "words": 47587
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "148. [德] 康德 任何一种能够作为科学出现的",
+  "dir": "08_汉译名著/哲学/148_任何一种能够作为科学出现的",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 52821,
+    "fm": {
+     "title": "康德：任何一种能够作为科学出现的未来形而上学导论（Prolegomena to Any Future Metaphysics，英译）",
+     "author": "康德",
+     "edition": "Project Gutenberg #52821",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #52821；作者 1804 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 30 年代及以前出版），美国出版满 95 年）",
+     "note": "英译"
+    }
+   }
+  ]
+ }
+}

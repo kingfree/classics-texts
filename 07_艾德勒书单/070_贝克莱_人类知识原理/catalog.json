@@ -1,0 +1,38 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "70. 贝克莱 《人类知识原理》",
+ "dir": "07_艾德勒书单/070_贝克莱_人类知识原理",
+ "texts": [
+  {
+   "id": "01",
+   "title": "贝克莱：人类知识原理（A Treatise Concerning the Principles of Human Knowledge）",
+   "status": "已获取",
+   "file": "text/01_贝克莱：人类知识原理（A_Treatise_Concerning_the_Principles_of_Human_Knowledge）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/4723",
+   "note": "英文",
+   "cjk": 0,
+   "words": 37081
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "70. 贝克莱 《人类知识原理》",
+  "dir": "07_艾德勒书单/070_贝克莱_人类知识原理",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 4723,
+    "fm": {
+     "title": "贝克莱：人类知识原理（A Treatise Concerning the Principles of Human Knowledge）",
+     "author": "贝克莱",
+     "edition": "Project Gutenberg #4723",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #4723；作者 1753 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   }
+  ]
+ }
+}

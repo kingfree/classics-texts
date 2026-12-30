@@ -1,0 +1,39 @@
+{
+ "stream": "08_汉译名著",
+ "book": "87. [法] 基佐 欧洲文明史",
+ "dir": "08_汉译名著/历史地理/087_欧洲文明史",
+ "texts": [
+  {
+   "id": "01",
+   "title": "欧洲文明史（General History of Civilisation in Europe）",
+   "status": "已获取",
+   "file": "text/01_欧洲文明史（General_History_of_Civilisation_in_Europe）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/61572",
+   "note": "英译全本",
+   "cjk": 0,
+   "words": 148036
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "87. [法] 基佐 欧洲文明史",
+  "dir": "08_汉译名著/历史地理/087_欧洲文明史",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 61572,
+    "fm": {
+     "title": "欧洲文明史（General History of Civilisation in Europe）",
+     "author": "[法] 基佐",
+     "edition": "英译，Project Gutenberg #61572",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg 电子本，开放获取；作者 1874 年卒，逝世满 70 年（英/欧/日）；译本/版本为 20 世纪 20 年代及以前出版，美国出版满 95 年）",
+     "note": "英译全本"
+    },
+    "note": "英译全本"
+   }
+  ]
+ }
+}

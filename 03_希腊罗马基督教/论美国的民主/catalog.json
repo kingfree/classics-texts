@@ -1,0 +1,178 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "论美国的民主",
+ "dir": "03_希腊罗马基督教/论美国的民主",
+ "texts": [
+  {
+   "id": "01",
+   "title": "论美国的民主 第一卷（De la Démocratie en Amérique，法文原著，tome premier）",
+   "status": "已获取",
+   "file": "text/01_论美国的民主_第一卷（De_la_Démocratie_en_Amérique，法文原著，tome_premier）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/30513",
+   "note": "法文原著第一册",
+   "cjk": 0,
+   "words": 98809
+  },
+  {
+   "id": "02",
+   "title": "论美国的民主 第二卷（De la Démocratie en Amérique，法文原著，tome deuxième）",
+   "status": "已获取",
+   "file": "text/02_论美国的民主_第二卷（De_la_Démocratie_en_Amérique，法文原著，tome_deuxième）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/30514",
+   "note": "法文原著第二册",
+   "cjk": 0,
+   "words": 119422
+  },
+  {
+   "id": "03",
+   "title": "论美国的民主 第三卷（De la Démocratie en Amérique，法文原著，tome troisième）",
+   "status": "已获取",
+   "file": "text/03_论美国的民主_第三卷（De_la_Démocratie_en_Amérique，法文原著，tome_troisième）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/30515",
+   "note": "法文原著第三册",
+   "cjk": 0,
+   "words": 62073
+  },
+  {
+   "id": "04",
+   "title": "论美国的民主 第四卷（De la Démocratie en Amérique，法文原著，tome quatrième）",
+   "status": "已获取",
+   "file": "text/04_论美国的民主_第四卷（De_la_Démocratie_en_Amérique，法文原著，tome_quatrième）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/30516",
+   "note": "法文原著第四册",
+   "cjk": 0,
+   "words": 79661
+  },
+  {
+   "id": "05",
+   "title": "论美国的民主 上卷（Democracy in America，Henry Reeve 英译，Vol. 1）",
+   "status": "已获取",
+   "file": "text/05_论美国的民主_上卷（Democracy_in_America，Henry_Reeve_英译，Vol._1）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/815",
+   "note": "英译上卷",
+   "cjk": 0,
+   "words": 187263
+  },
+  {
+   "id": "06",
+   "title": "论美国的民主 下卷（Democracy in America，Henry Reeve 英译，Vol. 2）",
+   "status": "已获取",
+   "file": "text/06_论美国的民主_下卷（Democracy_in_America，Henry_Reeve_英译，Vol._2）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/816",
+   "note": "英译下卷",
+   "cjk": 0,
+   "words": 141082
+  },
+  {
+   "id": "07",
+   "title": "论美国的民主现代中译本（董果良译，商务印书馆等）",
+   "status": "未下载（现代中译本，版权保护）",
+   "file": "",
+   "source": "商务印书馆等",
+   "note": "现代版权中译本，仅登记未下载",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "论美国的民主",
+  "dir": "03_希腊罗马基督教/论美国的民主",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 30513,
+    "fm": {
+     "title": "论美国的民主 第一卷（De la Démocratie en Amérique，法文原著，tome premier）",
+     "author": "托克维尔",
+     "edition": "Project Gutenberg #30513（法文，tome premier）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #30513，1835/1840 年原著；Tocqueville 1859 年去世）",
+     "note": "法文原著第一册"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 30514,
+    "fm": {
+     "title": "论美国的民主 第二卷（De la Démocratie en Amérique，法文原著，tome deuxième）",
+     "author": "托克维尔",
+     "edition": "Project Gutenberg #30514（法文，tome deuxième）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #30514，1835/1840 年原著）",
+     "note": "法文原著第二册"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "gutenberg",
+    "ebook": 30515,
+    "fm": {
+     "title": "论美国的民主 第三卷（De la Démocratie en Amérique，法文原著，tome troisième）",
+     "author": "托克维尔",
+     "edition": "Project Gutenberg #30515（法文，tome troisième）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #30515，1835/1840 年原著）",
+     "note": "法文原著第三册"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "gutenberg",
+    "ebook": 30516,
+    "fm": {
+     "title": "论美国的民主 第四卷（De la Démocratie en Amérique，法文原著，tome quatrième）",
+     "author": "托克维尔",
+     "edition": "Project Gutenberg #30516（法文，tome quatrième）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #30516，1835/1840 年原著）",
+     "note": "法文原著第四册"
+    }
+   },
+   {
+    "id": "05",
+    "kind": "gutenberg",
+    "ebook": 815,
+    "fm": {
+     "title": "论美国的民主 上卷（Democracy in America，Henry Reeve 英译，Vol. 1）",
+     "author": "托克维尔",
+     "edition": "Project Gutenberg #815（Henry Reeve 译）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #815，Henry Reeve 译，1835；Reeve 1895 年去世）",
+     "note": "英译上卷"
+    }
+   },
+   {
+    "id": "06",
+    "kind": "gutenberg",
+    "ebook": 816,
+    "fm": {
+     "title": "论美国的民主 下卷（Democracy in America，Henry Reeve 英译，Vol. 2）",
+     "author": "托克维尔",
+     "edition": "Project Gutenberg #816（Henry Reeve 译）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #816，Henry Reeve 译，1840；Reeve 1895 年去世）",
+     "note": "英译下卷"
+    }
+   },
+   {
+    "id": "07",
+    "kind": "manual",
+    "status": "未下载（现代中译本，版权保护）",
+    "fm": {
+     "title": "论美国的民主现代中译本（董果良译，商务印书馆等）",
+     "source": "商务印书馆等"
+    },
+    "note": "现代版权中译本，仅登记未下载"
+   }
+  ]
+ }
+}

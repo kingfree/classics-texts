@@ -1,0 +1,60 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "55. 哈维 《心血运动论》《论血液循环》《论动物的生殖》",
+ "dir": "07_艾德勒书单/055_哈维_心血运动论·论血液循环·论动物的生殖",
+ "texts": [
+  {
+   "id": "01",
+   "title": "哈维：心血运动论（An anatomical disquisition on the motion of the heart & blood in animals）",
+   "status": "已获取",
+   "file": "text/01_哈维：心血运动论（An_anatomical_disquisition_on_the_motion_of_the_heart_&_blood_in_animals）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/67065",
+   "note": "英译",
+   "cjk": 0,
+   "words": 75469
+  },
+  {
+   "id": "02",
+   "title": "哈维 《心血运动论》《论血液循环》《论动物的生殖》（未获取部分）",
+   "status": "未获取（《论动物的生殖》Gutenberg 未检出）",
+   "file": "",
+   "source": "Project Gutenberg",
+   "note": "尝试来源：Project Gutenberg（Harvey / Harvey generation of animals 无结果）；archive.org（Willis 英译）；维基文库（无）",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "55. 哈维 《心血运动论》《论血液循环》《论动物的生殖》",
+  "dir": "07_艾德勒书单/055_哈维_心血运动论·论血液循环·论动物的生殖",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 67065,
+    "fm": {
+     "title": "哈维：心血运动论（An anatomical disquisition on the motion of the heart & blood in animals）",
+     "author": "哈维",
+     "edition": "Project Gutenberg #67065",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #67065；作者 1657 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英译"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "manual",
+    "status": "未获取（《论动物的生殖》Gutenberg 未检出）",
+    "fm": {
+     "title": "哈维 《心血运动论》《论血液循环》《论动物的生殖》（未获取部分）",
+     "author": "哈维",
+     "source": "Project Gutenberg",
+     "note": "尝试来源：Project Gutenberg（Harvey / Harvey generation of animals 无结果）；archive.org（Willis 英译）；维基文库（无）"
+    },
+    "note": "尝试来源：Project Gutenberg（Harvey / Harvey generation of animals 无结果）；archive.org（Willis 英译）；维基文库（无）"
+   }
+  ]
+ }
+}

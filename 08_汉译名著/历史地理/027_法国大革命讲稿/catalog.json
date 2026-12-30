@@ -1,0 +1,39 @@
+{
+ "stream": "08_汉译名著",
+ "book": "27. [英] 阿克顿 法国大革命讲稿",
+ "dir": "08_汉译名著/历史地理/027_法国大革命讲稿",
+ "texts": [
+  {
+   "id": "01",
+   "title": "法国大革命讲稿（Lectures on the French Revolution）",
+   "status": "已获取",
+   "file": "text/01_法国大革命讲稿（Lectures_on_the_French_Revolution）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/27488",
+   "note": "英文本",
+   "cjk": 0,
+   "words": 131074
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "27. [英] 阿克顿 法国大革命讲稿",
+  "dir": "08_汉译名著/历史地理/027_法国大革命讲稿",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 27488,
+    "fm": {
+     "title": "法国大革命讲稿（Lectures on the French Revolution）",
+     "author": "[英] 阿克顿",
+     "edition": "英文本（J. N. Figgis、R. V. Laurence 编，1910），Project Gutenberg #27488",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg 电子本，开放获取；作者 1902 年卒，逝世满 70 年（英/欧/日）；译本/版本为 20 世纪 20 年代及以前出版，美国出版满 95 年）",
+     "note": "英文本"
+    },
+    "note": "英文本"
+   }
+  ]
+ }
+}

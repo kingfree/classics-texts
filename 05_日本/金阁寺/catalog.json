@@ -1,0 +1,62 @@
+{
+ "stream": "05_日本",
+ "book": "金阁寺",
+ "dir": "05_日本/金阁寺",
+ "texts": [
+  {
+   "id": "01",
+   "title": "金閣寺",
+   "status": "未下载（现代排印本，日本/美国版权保护；日文原文 OCR 全文见 02）",
+   "file": "",
+   "source": "新潮文庫",
+   "note": "三島由紀夫 1970 年去世：按中国 50 年口径 2021-01-01 起公有领域（本地可收）；日本 life+70 至 2040 年。新潮文庫等现代排印本不下载；本次改由 archive.org 公开扫描本 OCR 收录日文原文，见 02。",
+   "cjk": 0,
+   "words": 0
+  },
+  {
+   "id": "02",
+   "title": "金閣寺（archive.org 扫描本 OCR）",
+   "status": "已获取",
+   "file": "text/02_金閣寺（archive.org扫描本OCR）.md",
+   "source": "archive.org 公开扫描本 OCR（item: 20250804_20250804_0551）",
+   "url": "https://archive.org/details/20250804_20250804_0551",
+   "note": "archive.org opensource 馆藏公开扫描本的 djvu OCR 全文，仅取《金閣寺》正文十章（排除卷首解題、年譜及同卷《春の雪》）；原始 OCR 与清洗文本存 sources/archive.org/，清洗脚本 scripts/05_日本_现代/clean_kinkakuji.mjs。竖排 OCR 未逐字校勘，约 5–10% 字符误识；振假名碎片、页码、明显垃圾行已剔除，段落按行宽复原，『ζ/乙』误识统一校为『こ』。仅供阅读参考，引用请核原书。",
+   "cjk": 48988,
+   "words": 128
+  }
+ ],
+ "manifest": {
+  "stream": "05_日本",
+  "book": "金阁寺",
+  "dir": "05_日本/金阁寺",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "manual",
+    "status": "未下载（现代排印本，日本/美国版权保护；日文原文 OCR 全文见 02）",
+    "fm": {
+     "title": "金閣寺",
+     "author": "三島由紀夫",
+     "source": "新潮文庫",
+     "license": "作者 1970 年去世：中国 50 年保护期已于 2020 年底届满（2021 起公有领域）；日本/欧盟 life+70 至 2040 年；美国 1956 年出版未满 95 年"
+    },
+    "note": "三島由紀夫 1970 年去世：按中国 50 年口径 2021-01-01 起公有领域（本地可收）；日本 life+70 至 2040 年。新潮文庫等现代排印本不下载；本次改由 archive.org 公开扫描本 OCR 收录日文原文，见 02。"
+   },
+   {
+    "id": "02",
+    "kind": "txt",
+    "path": "05_日本/金阁寺/sources/archive.org/kinkakuji_ocr_cleaned.txt",
+    "file": "02_金閣寺（archive.org扫描本OCR）.md",
+    "url": "https://archive.org/details/20250804_20250804_0551",
+    "fm": {
+     "title": "金閣寺（archive.org 扫描本 OCR）",
+     "author": "三島由紀夫",
+     "edition": "新潮現代文学32《金閣寺・春の雪》（新潮社，1979）所收《金閣寺》本文",
+     "source": "archive.org 公开扫描本 OCR（item: 20250804_20250804_0551）",
+     "license": "作者 1970 年去世：中国 50 年保护期已于 2020 年底届满（2021 起公有领域）；日本/欧盟 life+70 至 2040 年；美国 1956 年出版未满 95 年——按中国口径收录并如实标注",
+     "note": "archive.org opensource 馆藏公开扫描本的 djvu OCR 全文，仅取《金閣寺》正文十章（排除卷首解題、年譜及同卷《春の雪》）；原始 OCR 与清洗文本存 sources/archive.org/，清洗脚本 scripts/05_日本_现代/clean_kinkakuji.mjs。竖排 OCR 未逐字校勘，约 5–10% 字符误识；振假名碎片、页码、明显垃圾行已剔除，段落按行宽复原，『ζ/乙』误识统一校为『こ』。仅供阅读参考，引用请核原书。"
+    }
+   }
+  ]
+ }
+}

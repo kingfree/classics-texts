@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "37. [英] 约翰·罗 论货币和贸易",
+ "dir": "08_汉译名著/经济/037_论货币和贸易",
+ "texts": [
+  {
+   "id": "01",
+   "title": "约翰·罗：论货币和贸易（Money and Trade Considered，英文原著）",
+   "status": "已获取",
+   "file": "text/01_约翰·罗：论货币和贸易（Money_and_Trade_Considered，英文原著）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/70784",
+   "note": "英文原著",
+   "cjk": 0,
+   "words": 29068
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "37. [英] 约翰·罗 论货币和贸易",
+  "dir": "08_汉译名著/经济/037_论货币和贸易",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 70784,
+    "fm": {
+     "title": "约翰·罗：论货币和贸易（Money and Trade Considered，英文原著）",
+     "author": "约翰·罗",
+     "edition": "1705 年初版（Project Gutenberg 校本）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（作者 1729 年卒；1705 年出版，美国出版满 95 年）",
+     "note": "英文原著"
+    }
+   }
+  ]
+ }
+}

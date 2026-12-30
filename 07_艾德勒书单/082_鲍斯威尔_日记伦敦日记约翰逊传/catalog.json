@@ -1,0 +1,38 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "82. 鲍斯威尔 日记（《伦敦日记》）《约翰逊传》",
+ "dir": "07_艾德勒书单/082_鲍斯威尔_日记伦敦日记约翰逊传",
+ "texts": [
+  {
+   "id": "01",
+   "title": "鲍斯威尔：约翰逊传（Boswell's Life of Johnson）",
+   "status": "已获取",
+   "file": "text/01_鲍斯威尔：约翰逊传（Boswell's_Life_of_Johnson）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/1564",
+   "note": "英文",
+   "cjk": 0,
+   "words": 217085
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "82. 鲍斯威尔 日记（《伦敦日记》）《约翰逊传》",
+  "dir": "07_艾德勒书单/082_鲍斯威尔_日记伦敦日记约翰逊传",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 1564,
+    "fm": {
+     "title": "鲍斯威尔：约翰逊传（Boswell's Life of Johnson）",
+     "author": "鲍斯威尔",
+     "edition": "Project Gutenberg #1564",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #1564；作者 1795 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   }
+  ]
+ }
+}

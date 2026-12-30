@@ -1,0 +1,62 @@
+{
+ "stream": "08_汉译名著",
+ "book": "009_波斯人信札",
+ "dir": "08_汉译名著/政治法律社会学/009_波斯人信札",
+ "texts": [
+  {
+   "id": "01",
+   "title": "孟德斯鸠：波斯人信札（Lettres persanes，法文原文） · 卷一",
+   "status": "已获取",
+   "file": "text/01_孟德斯鸠：波斯人信札（Lettres_persanes，法文原文）_·_卷一.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/30268",
+   "note": "原文语种照录",
+   "cjk": 0,
+   "words": 60424
+  },
+  {
+   "id": "02",
+   "title": "孟德斯鸠：波斯人信札（Lettres persanes，法文原文） · 卷二",
+   "status": "已获取",
+   "file": "text/02_孟德斯鸠：波斯人信札（Lettres_persanes，法文原文）_·_卷二.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/33856",
+   "note": "原文语种照录",
+   "cjk": 0,
+   "words": 62536
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "009_波斯人信札",
+  "dir": "08_汉译名著/政治法律社会学/009_波斯人信札",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 30268,
+    "fm": {
+     "title": "孟德斯鸠：波斯人信札（Lettres persanes，法文原文） · 卷一",
+     "author": "[法] 孟德斯鸠",
+     "edition": "法文原文（Gutenberg 校本）",
+     "source": "Project Gutenberg",
+     "license": "公有领域：作者逝世逾 70 年（英/欧/日），出版满 95 年（美国），逝世逾 50 年（中国口径）；Project Gutenberg 公有领域电子书",
+     "note": "原文语种照录"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 33856,
+    "fm": {
+     "title": "孟德斯鸠：波斯人信札（Lettres persanes，法文原文） · 卷二",
+     "author": "[法] 孟德斯鸠",
+     "edition": "法文原文（Gutenberg 校本）",
+     "source": "Project Gutenberg",
+     "license": "公有领域：作者逝世逾 70 年（英/欧/日），出版满 95 年（美国），逝世逾 50 年（中国口径）；Project Gutenberg 公有领域电子书",
+     "note": "原文语种照录"
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,5 @@
+﻿id,书目条目,获取状态,文本文件,来源,汉字数,英文词数,备注
+"01","逻辑哲学论（Tractatus Logico-Philosophicus，1922 年德英对照本，C. K. Ogden 英译）","已获取","text/01_逻辑哲学论（Tractatus_Logico-Philosophicus，1922_年德英对照本，C._K._Ogden_英译）.md","archive.org","0","46359","德文原文与英译左右对照，1922 年初版；OCR 纯文本"
+"02","逻辑哲学论（Tractatus Logico-Philosophicus，1922 年德英对照本，另一扫描本）","已获取","text/02_逻辑哲学论（Tractatus_Logico-Philosophicus，1922_年德英对照本，另一扫描本）.md","archive.org","0","52308","1922 年德英对照本另一扫描（OCR）；与 DLI 本互校"
+"03","逻辑哲学论（Project Gutenberg #5740 德英对照本：纯文本接口当前返回 404，暂未下载）","未下载（来源文件 404）","","Project Gutenberg #5740（Ogden 译，德英对照）","0","0","PG #5740 的 pg5740.txt 于 2026-12-30 访问返回 404（站点文件缺失/调整），无法下载；已用 archive.org 同版 1922 年扫描本替代，待 PG 恢复后可补"
+"04","逻辑哲学论现代译本与中译本（Pears/McGuinness 1961、贺绍甲中译等）","未下载（现代版权译本，版权保护）","","Routledge / 商务印书馆等","0","0","现代版权译本，仅登记未下载"

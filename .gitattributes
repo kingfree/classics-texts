@@ -1,0 +1,4 @@
+# 文本一律按 LF 存取，不做行尾转换；压缩分片与 WASM 按二进制原样保存
+* text=auto eol=lf
+*.gz binary
+*.wasm binary

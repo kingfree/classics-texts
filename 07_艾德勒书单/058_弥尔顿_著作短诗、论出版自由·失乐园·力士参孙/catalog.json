@@ -1,0 +1,86 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "58. 弥尔顿 著作（短诗、《论出版自由》《失乐园》《力士参孙》）",
+ "dir": "07_艾德勒书单/058_弥尔顿_著作短诗、论出版自由·失乐园·力士参孙",
+ "texts": [
+  {
+   "id": "01",
+   "title": "弥尔顿：失乐园（Paradise Lost）",
+   "status": "已获取",
+   "file": "text/01_弥尔顿：失乐园（Paradise_Lost）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/26",
+   "note": "英诗",
+   "cjk": 0,
+   "words": 80762
+  },
+  {
+   "id": "02",
+   "title": "弥尔顿：论出版自由（Areopagitica）",
+   "status": "已获取",
+   "file": "text/02_弥尔顿：论出版自由（Areopagitica）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/608",
+   "note": "政论",
+   "cjk": 0,
+   "words": 18010
+  },
+  {
+   "id": "03",
+   "title": "弥尔顿：诗集（The Poetical Works of John Milton）",
+   "status": "已获取",
+   "file": "text/03_弥尔顿：诗集（The_Poetical_Works_of_John_Milton）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/1745",
+   "note": "含短诗、《力士参孙》等",
+   "cjk": 0,
+   "words": 144156
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "58. 弥尔顿 著作（短诗、《论出版自由》《失乐园》《力士参孙》）",
+  "dir": "07_艾德勒书单/058_弥尔顿_著作短诗、论出版自由·失乐园·力士参孙",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 26,
+    "fm": {
+     "title": "弥尔顿：失乐园（Paradise Lost）",
+     "author": "弥尔顿",
+     "edition": "Project Gutenberg #26",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #26；作者 1674 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英诗"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 608,
+    "fm": {
+     "title": "弥尔顿：论出版自由（Areopagitica）",
+     "author": "弥尔顿",
+     "edition": "Project Gutenberg #608",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #608；作者 1674 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "政论"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "gutenberg",
+    "ebook": 1745,
+    "fm": {
+     "title": "弥尔顿：诗集（The Poetical Works of John Milton）",
+     "author": "弥尔顿",
+     "edition": "Project Gutenberg #1745",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #1745；作者 1674 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "含短诗、《力士参孙》等"
+    }
+   }
+  ]
+ }
+}

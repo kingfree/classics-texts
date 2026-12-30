@@ -1,0 +1,86 @@
+{
+ "stream": "01_华夏",
+ "book": "春秋经",
+ "dir": "01_华夏/春秋经",
+ "texts": [
+  {
+   "id": "01",
+   "title": "春秋經（白文）",
+   "status": "已获取",
+   "file": "text/01_春秋經（白文）.md",
+   "source": "維基文庫",
+   "url": "https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E7%B6%93",
+   "note": "十二公，自隱公元年至哀公十四年",
+   "cjk": 17140,
+   "words": 9
+  },
+  {
+   "id": "02",
+   "title": "春秋繁露（董仲舒·維基文庫點校本）",
+   "status": "已获取",
+   "file": "text/02_春秋繁露（董仲舒·維基文庫點校本）.md",
+   "source": "維基文庫",
+   "url": "https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E7%B9%81%E9%9C%B2%20(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)",
+   "note": "十七卷，春秋公羊學綱領性著作",
+   "cjk": 59400,
+   "words": 0
+  },
+  {
+   "id": "03",
+   "title": "顾栋高《春秋大事表》",
+   "status": "未下载（现代整理本，版权保护）",
+   "file": "",
+   "source": "清·撰；中华书局点校本",
+   "note": "清人春秋学工具书，通行点校本受版权保护",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "01_华夏",
+  "book": "春秋经",
+  "dir": "01_华夏/春秋经",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "wikisource-batch",
+    "title": "春秋經",
+    "index": "春秋經",
+    "prefix": "春秋經/",
+    "fm": {
+     "title": "春秋經（白文）",
+     "author": "孔子 修（魯史）",
+     "edition": "維基文庫校本",
+     "source": "維基文庫",
+     "license": "公有領域（先秦）",
+     "note": "十二公，自隱公元年至哀公十四年"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "wikisource-batch",
+    "title": "春秋繁露 (維基文庫點校本)",
+    "index": "春秋繁露 (維基文庫點校本)",
+    "prefix": "春秋繁露 (維基文庫點校本)/",
+    "fm": {
+     "title": "春秋繁露（董仲舒·維基文庫點校本）",
+     "author": "董仲舒",
+     "edition": "維基文庫點校本（新式標點）",
+     "source": "維基文庫",
+     "license": "公有領域（西漢）",
+     "note": "十七卷，春秋公羊學綱領性著作"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "manual",
+    "status": "未下载（现代整理本，版权保护）",
+    "fm": {
+     "title": "顾栋高《春秋大事表》",
+     "source": "清·撰；中华书局点校本"
+    },
+    "note": "清人春秋学工具书，通行点校本受版权保护"
+   }
+  ]
+ }
+}

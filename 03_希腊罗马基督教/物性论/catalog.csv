@@ -1,0 +1,8 @@
+﻿id,书目条目,获取状态,文本文件,来源,汉字数,英文词数,备注
+"01","物性论（On the Nature of Things，William Ellery Leonard 英译）","已获取","text/01_物性论（On_the_Nature_of_Things，William_Ellery_Leonard_英译）.md","Project Gutenberg","0","73869","六卷全译，无韵体"
+"02","物性论（De Rerum Natura，拉丁文原文，Perseus 校本）","已获取","text/02_物性论（De_Rerum_Natura，拉丁文原文，Perseus_校本）.md","Perseus Digital Library","0","49128","六卷拉丁文原文；TEI XML 转为纯文本"
+"03","物性论（De Rerum Natura Libri Sex，拉丁文，Gilbert Wakefield 校本，1823）","已获取","text/03_物性论（De_Rerum_Natura_Libri_Sex，拉丁文，Gilbert_Wakefield_校本，1823）.md","archive.org","0","245117","拉丁文原文 OCR 纯文本"
+"04","物性论 卷一（De Rerum Natura，H. A. J. Munro 校订并英译，1864）","已获取","text/04_物性论_卷一（De_Rerum_Natura，H._A._J._Munro_校订并英译，1864）.md","archive.org","0","129383","拉丁文与英译对照，附注；卷一 OCR 纯文本"
+"05","物性论 卷二（De Rerum Natura，H. A. J. Munro 校订并英译，1864）","已获取","text/05_物性论_卷二（De_Rerum_Natura，H._A._J._Munro_校订并英译，1864）.md","archive.org","0","217870","拉丁文与英译对照，附注；卷二 OCR 纯文本"
+"06","卢克莱修诗选译（Translations from Lucretius，R. C. Trevelyan 译）","已获取","text/06_卢克莱修诗选译（Translations_from_Lucretius，R._C._Trevelyan_译）.md","Project Gutenberg","0","29501","《物性论》选段英译"
+"07","物性论现代中译本（方书春译，商务印书馆；王太庆译等）","未下载（现代中译本，版权保护）","","商务印书馆等","0","0","现代版权中译本，仅登记未下载"

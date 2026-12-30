@@ -1,0 +1,112 @@
+{
+ "stream": "01_华夏",
+ "book": "周礼",
+ "dir": "01_华夏/周礼",
+ "texts": [
+  {
+   "id": "01",
+   "title": "周禮（白文）",
+   "status": "已获取",
+   "file": "text/01_周禮（白文）.md",
+   "source": "維基文庫",
+   "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E7%A6%AE",
+   "note": "天官冢宰、地官司徒、春官宗伯、夏官司馬、秋官司寇、冬官考工記六篇",
+   "cjk": 50329,
+   "words": 39
+  },
+  {
+   "id": "02",
+   "title": "周禮註疏（鄭玄注·賈公彥疏）",
+   "status": "已获取",
+   "file": "text/02_周禮註疏（鄭玄注·賈公彥疏）.md",
+   "source": "維基文庫",
+   "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E7%A6%AE%E8%A8%BB%E7%96%8F%20(%E5%BA%95%E6%9C%AC%E4%B8%8D%E8%A9%B3)",
+   "note": "四十二卷",
+   "cjk": 774332,
+   "words": 294
+  },
+  {
+   "id": "03",
+   "title": "周禮正義（孫詒讓）",
+   "status": "已获取",
+   "file": "text/03_周禮正義（孫詒讓）.md",
+   "source": "維基文庫",
+   "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E7%A6%AE%E6%AD%A3%E7%BE%A9",
+   "note": "八十六卷，清人周禮學集大成之作",
+   "cjk": 2200471,
+   "words": 66
+  },
+  {
+   "id": "04",
+   "title": "彭林《周礼译注》",
+   "status": "未下载（现代专著，版权保护）",
+   "file": "",
+   "source": "上海古籍出版社",
+   "note": "现代注译本，受版权保护",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "01_华夏",
+  "book": "周礼",
+  "dir": "01_华夏/周礼",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "wikisource-batch",
+    "title": "周禮",
+    "index": "周禮",
+    "prefix": "周禮/",
+    "fm": {
+     "title": "周禮（白文）",
+     "author": "舊題周公旦",
+     "edition": "維基文庫校本",
+     "source": "維基文庫",
+     "license": "公有領域（先秦）",
+     "note": "天官冢宰、地官司徒、春官宗伯、夏官司馬、秋官司寇、冬官考工記六篇"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "wikisource-batch",
+    "title": "周禮註疏 (底本不詳)",
+    "index": "周禮註疏 (底本不詳)",
+    "prefix": "周禮註疏 (底本不詳)/",
+    "fm": {
+     "title": "周禮註疏（鄭玄注·賈公彥疏）",
+     "author": "鄭玄 注；賈公彥 疏",
+     "edition": "十三經注疏（維基文庫錄本，底本不詳）",
+     "source": "維基文庫",
+     "license": "公有領域",
+     "note": "四十二卷"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "wikisource-batch",
+    "title": "周禮正義",
+    "index": "周禮正義",
+    "prefix": "周禮正義/",
+    "fm": {
+     "title": "周禮正義（孫詒讓）",
+     "author": "孫詒讓",
+     "edition": "維基文庫校本",
+     "source": "維基文庫",
+     "license": "公有領域（清末）",
+     "note": "八十六卷，清人周禮學集大成之作"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "manual",
+    "status": "未下载（现代专著，版权保护）",
+    "fm": {
+     "title": "彭林《周礼译注》",
+     "source": "上海古籍出版社"
+    },
+    "note": "现代注译本，受版权保护"
+   }
+  ]
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "stream": "05_日本",
+ "book": "古事记",
+ "dir": "05_日本/古事记",
+ "texts": [
+  {
+   "id": "01",
+   "title": "古事記（校註本）",
+   "status": "已获取",
+   "file": "text/01_古事記（校註本）.md",
+   "source": "青空文庫",
+   "url": "https://www.aozora.gr.jp/cards/001518/files/51731_50813.html",
+   "note": "武田祐吉校註本，正文即古事記原文，句下附校註。底本：「古事記」角川文庫、角川書店、1956（昭和31）年5月20日。",
+   "cjk": 45882,
+   "words": 5
+  },
+  {
+   "id": "02",
+   "title": "古事記（現代語訳）",
+   "status": "已获取",
+   "file": "text/02_古事記（現代語訳）.md",
+   "source": "青空文庫",
+   "url": "https://www.aozora.gr.jp/cards/001518/files/51732_44768.html",
+   "note": "武田祐吉による現代語訳（旧字新仮名）。底本：「古事記」角川文庫、角川書店、1956（昭和31）年5月20日。",
+   "cjk": 26490,
+   "words": 5
+  },
+  {
+   "id": "03",
+   "title": "古事記（解説）",
+   "status": "已获取",
+   "file": "text/03_古事記（解説）.md",
+   "source": "青空文庫",
+   "url": "https://www.aozora.gr.jp/cards/001349/files/51728_47607.html",
+   "note": "武田祐吉による解説。底本：「古事記」角川文庫、角川書店、1956（昭和31）年5月20日。",
+   "cjk": 3340,
+   "words": 6
+  },
+  {
+   "id": "04",
+   "title": "The Kojiki（Basil Hall Chamberlain 英译，1882）",
+   "status": "未下载（无公有领域文本层）",
+   "file": "",
+   "source": "archive.org",
+   "note": "Chamberlain 译本早已进入公有领域，但 archive.org 上仅有图像扫描（TheKojikiBasilChamberlainTranslation）与 1982 年重印本（借阅制），无可用文本层。",
+   "cjk": 0,
+   "words": 0
+  },
+  {
+   "id": "05",
+   "title": "古事記伝（本居宣長）",
+   "status": "未下载（扫描本无可靠文本层）",
+   "file": "",
+   "source": "archive.org（吉川弘文館，1920）",
+   "note": "archive.org 有 1920 年吉川弘文馆刊本扫描（kteikojikiden01–06motouoft），但竖排日文 OCR 文本层错乱不可用。",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "05_日本",
+  "book": "古事记",
+  "dir": "05_日本/古事记",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "aozora",
+    "encoding": "ShiftJIS",
+    "name": "aozora_051731",
+    "fm": {
+     "title": "古事記（校註本）",
+     "author": "太安万侶・稗田阿礼 撰／武田祐吉 校註",
+     "edition": "角川文庫本（青空文庫入力）",
+     "source": "青空文庫",
+     "license": "青空文庫（著作権消滅・自由に利用可）",
+     "note": "武田祐吉校註本，正文即古事記原文，句下附校註。底本：「古事記」角川文庫、角川書店、1956（昭和31）年5月20日。"
+    },
+    "url": "https://www.aozora.gr.jp/cards/001518/files/51731_50813.html"
+   },
+   {
+    "id": "02",
+    "kind": "aozora",
+    "encoding": "ShiftJIS",
+    "name": "aozora_051732",
+    "fm": {
+     "title": "古事記（現代語訳）",
+     "author": "太安万侶・稗田阿礼 撰／武田祐吉 訳",
+     "edition": "角川文庫本（青空文庫入力）",
+     "source": "青空文庫",
+     "license": "青空文庫（著作権消滅・自由に利用可）",
+     "note": "武田祐吉による現代語訳（旧字新仮名）。底本：「古事記」角川文庫、角川書店、1956（昭和31）年5月20日。"
+    },
+    "url": "https://www.aozora.gr.jp/cards/001518/files/51732_44768.html"
+   },
+   {
+    "id": "03",
+    "kind": "aozora",
+    "encoding": "ShiftJIS",
+    "name": "aozora_051728",
+    "fm": {
+     "title": "古事記（解説）",
+     "author": "武田祐吉",
+     "edition": "角川文庫本（青空文庫入力）",
+     "source": "青空文庫",
+     "license": "青空文庫（著作権消滅・自由に利用可）",
+     "note": "武田祐吉による解説。底本：「古事記」角川文庫、角川書店、1956（昭和31）年5月20日。"
+    },
+    "url": "https://www.aozora.gr.jp/cards/001349/files/51728_47607.html"
+   },
+   {
+    "id": "04",
+    "kind": "manual",
+    "status": "未下载（无公有领域文本层）",
+    "fm": {
+     "title": "The Kojiki（Basil Hall Chamberlain 英译，1882）",
+     "author": "太安万侶 撰／B. H. Chamberlain 译",
+     "source": "archive.org",
+     "license": "公有领域"
+    },
+    "note": "Chamberlain 译本早已进入公有领域，但 archive.org 上仅有图像扫描（TheKojikiBasilChamberlainTranslation）与 1982 年重印本（借阅制），无可用文本层。"
+   },
+   {
+    "id": "05",
+    "kind": "manual",
+    "status": "未下载（扫描本无可靠文本层）",
+    "fm": {
+     "title": "古事記伝（本居宣長）",
+     "author": "本居宣長",
+     "source": "archive.org（吉川弘文館，1920）",
+     "license": "公有领域"
+    },
+    "note": "archive.org 有 1920 年吉川弘文馆刊本扫描（kteikojikiden01–06motouoft），但竖排日文 OCR 文本层错乱不可用。"
+   }
+  ]
+ }
+}

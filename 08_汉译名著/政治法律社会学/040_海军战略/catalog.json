@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "040_海军战略",
+ "dir": "08_汉译名著/政治法律社会学/040_海军战略",
+ "texts": [
+  {
+   "id": "01",
+   "title": "马汉：海军战略（The Influence of Sea Power Upon History, 1660-1783，英文原文）",
+   "status": "已获取",
+   "file": "text/01_马汉：海军战略（The_Influence_of_Sea_Power_Upon_History,_1660-1783，英文原文）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/13529",
+   "note": "",
+   "cjk": 0,
+   "words": 207540
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "040_海军战略",
+  "dir": "08_汉译名著/政治法律社会学/040_海军战略",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 13529,
+    "fm": {
+     "title": "马汉：海军战略（The Influence of Sea Power Upon History, 1660-1783，英文原文）",
+     "author": "[美] 艾·塞·马汉 约翰·斯图尔特·穆勒",
+     "edition": "1890 年英文原刊本",
+     "source": "Project Gutenberg",
+     "license": "公有领域：作者逝世逾 70 年（英/欧/日），出版满 95 年（美国），逝世逾 50 年（中国口径）；Project Gutenberg 公有领域电子书",
+     "note": ""
+    }
+   }
+  ]
+ }
+}

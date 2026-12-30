@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "117. [意] 克罗齐 美学原理",
+ "dir": "08_汉译名著/哲学/117_美学原理",
+ "texts": [
+  {
+   "id": "01",
+   "title": "克罗齐：美学原理（Æsthetic as Science of Expression and General Linguistic，Ainslie 英译）",
+   "status": "已获取",
+   "file": "text/01_克罗齐：美学原理（Æsthetic_as_Science_of_Expression_and_General_Linguistic，Ainslie_英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/54618",
+   "note": "英译（1902/1922）",
+   "cjk": 0,
+   "words": 168288
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "117. [意] 克罗齐 美学原理",
+  "dir": "08_汉译名著/哲学/117_美学原理",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 54618,
+    "fm": {
+     "title": "克罗齐：美学原理（Æsthetic as Science of Expression and General Linguistic，Ainslie 英译）",
+     "author": "克罗齐",
+     "edition": "Project Gutenberg #54618",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #54618；作者 1952 年卒，逝世满 70 年（英/欧/日）；原著/初版 1902 年，美国出版满 95 年）",
+     "note": "英译（1902/1922）"
+    }
+   }
+  ]
+ }
+}

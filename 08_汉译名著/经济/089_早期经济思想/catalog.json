@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "89. [美] 门罗 编 早期经济思想",
+ "dir": "08_汉译名著/经济/089_早期经济思想",
+ "texts": [
+  {
+   "id": "01",
+   "title": "门罗 编：早期经济思想（Early Economic Thought: Selections from Economic Literature Prior to Adam Smith，英文）",
+   "status": "已获取",
+   "file": "text/01_门罗_编：早期经济思想（Early_Economic_Thought__Selections_from_Economic_Literature_Prior_to_Adam_Smith，英文）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/bwb_S0-CBG-129/bwb_S0-CBG-129_djvu.txt",
+   "note": "英文选编",
+   "cjk": 0,
+   "words": 132851
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "89. [美] 门罗 编 早期经济思想",
+  "dir": "08_汉译名著/经济/089_早期经济思想",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/bwb_S0-CBG-129/bwb_S0-CBG-129_djvu.txt",
+    "fmt": "txt",
+    "name": "bwb_S0-CBG-129",
+    "fm": {
+     "title": "门罗 编：早期经济思想（Early Economic Thought: Selections from Economic Literature Prior to Adam Smith，英文）",
+     "author": "阿瑟·伊莱·门罗 编",
+     "edition": "1924 年初版（archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（1924 年初版，美国出版满 95 年（2020 年起）；编者 20 世纪中叶卒，英/欧未满 70 年，本地自用）",
+     "note": "英文选编"
+    },
+    "path": "（本地源件，未随库发布）"
+   }
+  ]
+ }
+}

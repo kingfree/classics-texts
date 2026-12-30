@@ -1,0 +1,228 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "罗马帝国衰亡史",
+ "dir": "03_希腊罗马基督教/罗马帝国衰亡史",
+ "texts": [
+  {
+   "id": "01",
+   "title": "罗马帝国衰亡史（The History of the Decline and Fall of the Roman Empire，英文全本，Milman 注）",
+   "status": "已获取",
+   "file": "text/01_罗马帝国衰亡史（The_History_of_the_Decline_and_Fall_of_the_Roman_Empire，英文全本，Milman_注）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/25717",
+   "note": "六卷全本合一电子文本，附编者与 Milman 注",
+   "cjk": 0,
+   "words": 1558741
+  },
+  {
+   "id": "02",
+   "title": "罗马帝国衰亡史 卷一（1776 年初版）",
+   "status": "已获取",
+   "file": "text/02_罗马帝国衰亡史_卷一（1776_年初版）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/historyofdecline05gibb_0/historyofdecline05gibb_0_djvu.txt",
+   "note": "初版卷一 OCR 纯文本",
+   "cjk": 0,
+   "words": 269254
+  },
+  {
+   "id": "03",
+   "title": "罗马帝国衰亡史 卷一（Milman 注本）",
+   "status": "已获取",
+   "file": "text/03_罗马帝国衰亡史_卷一（Milman_注本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/731",
+   "note": "Milman 注本卷一",
+   "cjk": 0,
+   "words": 262330
+  },
+  {
+   "id": "04",
+   "title": "罗马帝国衰亡史 卷二（Milman 注本）",
+   "status": "已获取",
+   "file": "text/04_罗马帝国衰亡史_卷二（Milman_注本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/732",
+   "note": "Milman 注本卷二",
+   "cjk": 0,
+   "words": 287941
+  },
+  {
+   "id": "05",
+   "title": "罗马帝国衰亡史 卷三（Milman 注本）",
+   "status": "已获取",
+   "file": "text/05_罗马帝国衰亡史_卷三（Milman_注本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/733",
+   "note": "Milman 注本卷三",
+   "cjk": 0,
+   "words": 241244
+  },
+  {
+   "id": "06",
+   "title": "罗马帝国衰亡史 卷四（Milman 注本）",
+   "status": "已获取",
+   "file": "text/06_罗马帝国衰亡史_卷四（Milman_注本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/734",
+   "note": "Milman 注本卷四",
+   "cjk": 0,
+   "words": 274534
+  },
+  {
+   "id": "07",
+   "title": "罗马帝国衰亡史 卷五（Milman 注本）",
+   "status": "已获取",
+   "file": "text/07_罗马帝国衰亡史_卷五（Milman_注本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/735",
+   "note": "Milman 注本卷五",
+   "cjk": 0,
+   "words": 258969
+  },
+  {
+   "id": "08",
+   "title": "罗马帝国衰亡史 卷六（Milman 注本）",
+   "status": "已获取",
+   "file": "text/08_罗马帝国衰亡史_卷六（Milman_注本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/736",
+   "note": "Milman 注本卷六",
+   "cjk": 0,
+   "words": 233600
+  },
+  {
+   "id": "09",
+   "title": "罗马帝国衰亡史现代中译本（席代岳译，吉林出版集团；等）",
+   "status": "未下载（现代中译本，版权保护）",
+   "file": "",
+   "source": "吉林出版集团等",
+   "note": "现代版权中译本，仅登记未下载",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "罗马帝国衰亡史",
+  "dir": "03_希腊罗马基督教/罗马帝国衰亡史",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 25717,
+    "fm": {
+     "title": "罗马帝国衰亡史（The History of the Decline and Fall of the Roman Empire，英文全本，Milman 注）",
+     "author": "爱德华·吉本",
+     "edition": "Project Gutenberg #25717（David Widger 编；附 Henry Hart Milman 注）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #25717，1776–1788 年原著；Gibbon 1794 年去世）",
+     "note": "六卷全本合一电子文本，附编者与 Milman 注"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "url",
+    "url": "https://archive.org/download/historyofdecline05gibb_0/historyofdecline05gibb_0_djvu.txt",
+    "fmt": "txt",
+    "name": "gibbon_decline_fall_1776_vol1",
+    "fm": {
+     "title": "罗马帝国衰亡史 卷一（1776 年初版）",
+     "author": "爱德华·吉本",
+     "edition": "London: Strahan & Cadell, 1776 初版 Volume I",
+     "source": "archive.org",
+     "license": "公有领域（archive.org 扫描本，1776 年伦敦初版）",
+     "note": "初版卷一 OCR 纯文本"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "gutenberg",
+    "ebook": 731,
+    "fm": {
+     "title": "罗马帝国衰亡史 卷一（Milman 注本）",
+     "author": "爱德华·吉本",
+     "edition": "Project Gutenberg #731（Milman 注本 Vol. 1）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #731，1776–1788 年原著；Milman 注）",
+     "note": "Milman 注本卷一"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "gutenberg",
+    "ebook": 732,
+    "fm": {
+     "title": "罗马帝国衰亡史 卷二（Milman 注本）",
+     "author": "爱德华·吉本",
+     "edition": "Project Gutenberg #732（Milman 注本 Vol. 2）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #732，1776–1788 年原著；Milman 注）",
+     "note": "Milman 注本卷二"
+    }
+   },
+   {
+    "id": "05",
+    "kind": "gutenberg",
+    "ebook": 733,
+    "fm": {
+     "title": "罗马帝国衰亡史 卷三（Milman 注本）",
+     "author": "爱德华·吉本",
+     "edition": "Project Gutenberg #733（Milman 注本 Vol. 3）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #733，1776–1788 年原著；Milman 注）",
+     "note": "Milman 注本卷三"
+    }
+   },
+   {
+    "id": "06",
+    "kind": "gutenberg",
+    "ebook": 734,
+    "fm": {
+     "title": "罗马帝国衰亡史 卷四（Milman 注本）",
+     "author": "爱德华·吉本",
+     "edition": "Project Gutenberg #734（Milman 注本 Vol. 4）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #734，1776–1788 年原著；Milman 注）",
+     "note": "Milman 注本卷四"
+    }
+   },
+   {
+    "id": "07",
+    "kind": "gutenberg",
+    "ebook": 735,
+    "fm": {
+     "title": "罗马帝国衰亡史 卷五（Milman 注本）",
+     "author": "爱德华·吉本",
+     "edition": "Project Gutenberg #735（Milman 注本 Vol. 5）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #735，1776–1788 年原著；Milman 注）",
+     "note": "Milman 注本卷五"
+    }
+   },
+   {
+    "id": "08",
+    "kind": "gutenberg",
+    "ebook": 736,
+    "fm": {
+     "title": "罗马帝国衰亡史 卷六（Milman 注本）",
+     "author": "爱德华·吉本",
+     "edition": "Project Gutenberg #736（Milman 注本 Vol. 6）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #736，1776–1788 年原著；Milman 注）",
+     "note": "Milman 注本卷六"
+    }
+   },
+   {
+    "id": "09",
+    "kind": "manual",
+    "status": "未下载（现代中译本，版权保护）",
+    "fm": {
+     "title": "罗马帝国衰亡史现代中译本（席代岳译，吉林出版集团；等）",
+     "source": "吉林出版集团等"
+    },
+    "note": "现代版权中译本，仅登记未下载"
+   }
+  ]
+ }
+}

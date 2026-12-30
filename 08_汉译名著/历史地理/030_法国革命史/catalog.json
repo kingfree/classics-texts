@@ -1,0 +1,39 @@
+{
+ "stream": "08_汉译名著",
+ "book": "30. [法] 米涅 法国革命史",
+ "dir": "08_汉译名著/历史地理/030_法国革命史",
+ "texts": [
+  {
+   "id": "01",
+   "title": "法国革命史（History of the French Revolution from 1789 to 1814）",
+   "status": "已获取",
+   "file": "text/01_法国革命史（History_of_the_French_Revolution_from_1789_to_1814）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/9602",
+   "note": "英译全本",
+   "cjk": 0,
+   "words": 159305
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "30. [法] 米涅 法国革命史",
+  "dir": "08_汉译名著/历史地理/030_法国革命史",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 9602,
+    "fm": {
+     "title": "法国革命史（History of the French Revolution from 1789 to 1814）",
+     "author": "[法] 米涅",
+     "edition": "英译，Project Gutenberg #9602",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg 电子本，开放获取；作者 1884 年卒，逝世满 70 年（英/欧/日）；译本/版本为 20 世纪 20 年代及以前出版，美国出版满 95 年）",
+     "note": "英译全本"
+    },
+    "note": "英译全本"
+   }
+  ]
+ }
+}

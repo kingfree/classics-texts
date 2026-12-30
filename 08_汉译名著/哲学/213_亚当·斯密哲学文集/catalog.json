@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "213. [英] 亚当·斯密 亚当·斯密哲学文集",
+ "dir": "08_汉译名著/哲学/213_亚当·斯密哲学文集",
+ "texts": [
+  {
+   "id": "01",
+   "title": "亚当·斯密：哲学文集（The Essays of Adam Smith，英译）",
+   "status": "已获取",
+   "file": "text/01_亚当·斯密：哲学文集（The_Essays_of_Adam_Smith，英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/58559",
+   "note": "英文原著（含论语言的起源、哲学论文集等）",
+   "cjk": 0,
+   "words": 241983
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "213. [英] 亚当·斯密 亚当·斯密哲学文集",
+  "dir": "08_汉译名著/哲学/213_亚当·斯密哲学文集",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 58559,
+    "fm": {
+     "title": "亚当·斯密：哲学文集（The Essays of Adam Smith，英译）",
+     "author": "亚当·斯密",
+     "edition": "Project Gutenberg #58559",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #58559；作者 1790 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 30 年代及以前出版），美国出版满 95 年）",
+     "note": "英文原著（含论语言的起源、哲学论文集等）"
+    }
+   }
+  ]
+ }
+}

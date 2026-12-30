@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "043_互助论",
+ "dir": "08_汉译名著/政治法律社会学/043_互助论",
+ "texts": [
+  {
+   "id": "01",
+   "title": "克鲁泡特金：互助论（Mutual Aid: A Factor of Evolution，英文原文）",
+   "status": "已获取",
+   "file": "text/01_克鲁泡特金：互助论（Mutual_Aid__A_Factor_of_Evolution，英文原文）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/4341",
+   "note": "",
+   "cjk": 0,
+   "words": 93894
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "043_互助论",
+  "dir": "08_汉译名著/政治法律社会学/043_互助论",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 4341,
+    "fm": {
+     "title": "克鲁泡特金：互助论（Mutual Aid: A Factor of Evolution，英文原文）",
+     "author": "[俄] 克鲁泡特金",
+     "edition": "1902 年英文原刊本",
+     "source": "Project Gutenberg",
+     "license": "公有领域：作者逝世逾 70 年（英/欧/日），出版满 95 年（美国），逝世逾 50 年（中国口径）；Project Gutenberg 公有领域电子书",
+     "note": ""
+    }
+   }
+  ]
+ }
+}

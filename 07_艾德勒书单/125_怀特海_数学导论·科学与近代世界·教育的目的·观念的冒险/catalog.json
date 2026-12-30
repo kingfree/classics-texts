@@ -1,0 +1,60 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "125. 怀特海 《数学导论》《科学与近代世界》《教育的目的》《观念的冒险》",
+ "dir": "07_艾德勒书单/125_怀特海_数学导论·科学与近代世界·教育的目的·观念的冒险",
+ "texts": [
+  {
+   "id": "01",
+   "title": "怀特海：科学与近代世界（Science and the modern world）",
+   "status": "已获取",
+   "file": "text/01_怀特海：科学与近代世界（Science_and_the_modern_world）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/68611",
+   "note": "英文",
+   "cjk": 0,
+   "words": 79939
+  },
+  {
+   "id": "02",
+   "title": "怀特海 《数学导论》《科学与近代世界》《教育的目的》《观念的冒险》（未获取部分）",
+   "status": "未获取（《数学导论》#41568 仅提供 PDF/TeX，未转文本；《教育的目的》《观念的冒险》Gutenberg 未检出）",
+   "file": "",
+   "source": "Project Gutenberg",
+   "note": "Gutenberg（Whitehead 检索仅见科学与近代世界、数学导论等）；已抓《科学与近代世界》",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "125. 怀特海 《数学导论》《科学与近代世界》《教育的目的》《观念的冒险》",
+  "dir": "07_艾德勒书单/125_怀特海_数学导论·科学与近代世界·教育的目的·观念的冒险",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 68611,
+    "fm": {
+     "title": "怀特海：科学与近代世界（Science and the modern world）",
+     "author": "怀特海",
+     "edition": "Project Gutenberg #68611",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #68611；作者 1947 年卒，逝世满 70 年（英/欧/日）；原著/初版 1925 年，美国出版满 95 年）",
+     "note": "英文"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "manual",
+    "status": "未获取（《数学导论》#41568 仅提供 PDF/TeX，未转文本；《教育的目的》《观念的冒险》Gutenberg 未检出）",
+    "fm": {
+     "title": "怀特海 《数学导论》《科学与近代世界》《教育的目的》《观念的冒险》（未获取部分）",
+     "author": "怀特海",
+     "source": "Project Gutenberg",
+     "note": "Gutenberg（Whitehead 检索仅见科学与近代世界、数学导论等）；已抓《科学与近代世界》"
+    },
+    "note": "Gutenberg（Whitehead 检索仅见科学与近代世界、数学导论等）；已抓《科学与近代世界》"
+   }
+  ]
+ }
+}

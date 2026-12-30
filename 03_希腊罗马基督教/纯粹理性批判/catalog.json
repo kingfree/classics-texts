@@ -1,0 +1,132 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "纯粹理性批判",
+ "dir": "03_希腊罗马基督教/纯粹理性批判",
+ "texts": [
+  {
+   "id": 4280,
+   "title": "纯粹理性批判（The Critique of Pure Reason，J. M. D. Meiklejohn 英译）",
+   "status": "已获取",
+   "file": "text/4280_纯粹理性批判（The_Critique_of_Pure_Reason，J._M._D._Meiklejohn_英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/4280",
+   "note": "据第二版（1787）英译",
+   "cjk": 0,
+   "words": 209406
+  },
+  {
+   "id": 6342,
+   "title": "纯粹理性批判（Kritik der reinen Vernunft，1781 年第一版）",
+   "status": "已获取",
+   "file": "text/6342_纯粹理性批判（Kritik_der_reinen_Vernunft，1781_年第一版）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/6342",
+   "note": "德文原文 A 版",
+   "cjk": 0,
+   "words": 188732
+  },
+  {
+   "id": 6343,
+   "title": "纯粹理性批判（Kritik der reinen Vernunft，1787 年第二版）",
+   "status": "已获取",
+   "file": "text/6343_纯粹理性批判（Kritik_der_reinen_Vernunft，1787_年第二版）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/6343",
+   "note": "德文原文 B 版",
+   "cjk": 0,
+   "words": 198436
+  },
+  {
+   "id": "04",
+   "title": "纯粹理性批判（Immanuel Kant's Critique of Pure Reason，F. Max Müller 英译）",
+   "status": "已获取",
+   "file": "text/04_纯粹理性批判（Immanuel_Kant's_Critique_of_Pure_Reason，F._Max_Müller_英译）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/immanuelkantscri033491mbp/immanuelkantscri033491mbp_djvu.txt",
+   "note": "英译全本，OCR 纯文本",
+   "cjk": 0,
+   "words": 161000
+  },
+  {
+   "id": "05",
+   "title": "纯粹理性批判现代译本（Kemp Smith 1929、Guyer/Wood 1998、蓝公武/邓晓芒中译等）",
+   "status": "未下载（现代版权译本，版权保护）",
+   "file": "",
+   "source": "Macmillan / Cambridge / 商务印书馆等",
+   "note": "现代版权译本，仅登记未下载",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "纯粹理性批判",
+  "dir": "03_希腊罗马基督教/纯粹理性批判",
+  "texts": [
+   {
+    "id": 4280,
+    "kind": "gutenberg",
+    "ebook": 4280,
+    "fm": {
+     "title": "纯粹理性批判（The Critique of Pure Reason，J. M. D. Meiklejohn 英译）",
+     "author": "康德",
+     "edition": "Project Gutenberg #4280（Meiklejohn 译，1855）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #4280，J. M. D. Meiklejohn 译，1855）",
+     "note": "据第二版（1787）英译"
+    }
+   },
+   {
+    "id": 6342,
+    "kind": "gutenberg",
+    "ebook": 6342,
+    "fm": {
+     "title": "纯粹理性批判（Kritik der reinen Vernunft，1781 年第一版）",
+     "author": "康德",
+     "edition": "Project Gutenberg #6342（1781 年 A 版）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #6342，德文原本，1781 年第一版）",
+     "note": "德文原文 A 版"
+    }
+   },
+   {
+    "id": 6343,
+    "kind": "gutenberg",
+    "ebook": 6343,
+    "fm": {
+     "title": "纯粹理性批判（Kritik der reinen Vernunft，1787 年第二版）",
+     "author": "康德",
+     "edition": "Project Gutenberg #6343（1787 年 B 版）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #6343，德文原本，1787 年第二版）",
+     "note": "德文原文 B 版"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "url",
+    "url": "https://archive.org/download/immanuelkantscri033491mbp/immanuelkantscri033491mbp_djvu.txt",
+    "fmt": "txt",
+    "name": "kant_critique_muller_1881",
+    "fm": {
+     "title": "纯粹理性批判（Immanuel Kant's Critique of Pure Reason，F. Max Müller 英译）",
+     "author": "康德",
+     "edition": "Macmillan 1881（F. Max Müller 译，附 Noiré 导论）",
+     "source": "archive.org",
+     "license": "公有领域（archive.org 扫描本，F. Max Müller 译，1881）",
+     "note": "英译全本，OCR 纯文本"
+    }
+   },
+   {
+    "id": "05",
+    "kind": "manual",
+    "status": "未下载（现代版权译本，版权保护）",
+    "fm": {
+     "title": "纯粹理性批判现代译本（Kemp Smith 1929、Guyer/Wood 1998、蓝公武/邓晓芒中译等）",
+     "source": "Macmillan / Cambridge / 商务印书馆等"
+    },
+    "note": "现代版权译本，仅登记未下载"
+   }
+  ]
+ }
+}

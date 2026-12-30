@@ -1,0 +1,39 @@
+{
+ "stream": "08_汉译名著",
+ "book": "83. [英] 埃比尼泽·霍华德 明日的田园城市",
+ "dir": "08_汉译名著/历史地理/083_明日的田园城市",
+ "texts": [
+  {
+   "id": "01",
+   "title": "明日的田园城市（Garden Cities of To-Morrow）",
+   "status": "已获取",
+   "file": "text/01_明日的田园城市（Garden_Cities_of_To-Morrow）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/46134",
+   "note": "英文本",
+   "cjk": 0,
+   "words": 43238
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "83. [英] 埃比尼泽·霍华德 明日的田园城市",
+  "dir": "08_汉译名著/历史地理/083_明日的田园城市",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 46134,
+    "fm": {
+     "title": "明日的田园城市（Garden Cities of To-Morrow）",
+     "author": "[英] 埃比尼泽·霍华德",
+     "edition": "英文本（1902 年第 2 版），Project Gutenberg #46134",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg 电子本，开放获取；作者 1928 年卒，逝世满 70 年（英/欧/日）；译本/版本为 20 世纪 20 年代及以前出版，美国出版满 95 年）",
+     "note": "英文本"
+    },
+    "note": "英文本"
+   }
+  ]
+ }
+}

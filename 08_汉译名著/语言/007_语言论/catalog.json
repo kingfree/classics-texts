@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "7. [美] 布龙菲尔德 语言论",
+ "dir": "08_汉译名著/语言/007_语言论",
+ "texts": [
+  {
+   "id": "01",
+   "title": "布龙菲尔德：语言论（Language，英文原著）",
+   "status": "已获取",
+   "file": "text/01_布龙菲尔德：语言论（Language，英文原著）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/in.ernet.dli.2015.205724/2015.205724.Language_djvu.txt",
+   "note": "英文原著",
+   "cjk": 0,
+   "words": 206775
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "7. [美] 布龙菲尔德 语言论",
+  "dir": "08_汉译名著/语言/007_语言论",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/in.ernet.dli.2015.205724/2015.205724.Language_djvu.txt",
+    "fmt": "txt",
+    "name": "in.ernet.dli.2015.205724",
+    "fm": {
+     "title": "布龙菲尔德：语言论（Language，英文原著）",
+     "author": "布龙菲尔德",
+     "edition": "1933 年初版（archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（作者 1949 年卒，英/欧 2020 年起保护期满；美国 1933 年初版仍受保护至 2028 年底，本地自用）",
+     "note": "英文原著"
+    },
+    "path": "（本地源件，未随库发布）"
+   }
+  ]
+ }
+}

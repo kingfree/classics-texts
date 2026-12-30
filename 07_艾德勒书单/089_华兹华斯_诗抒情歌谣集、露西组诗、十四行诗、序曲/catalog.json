@@ -1,0 +1,84 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "89. 华兹华斯 诗（《抒情歌谣集》、露西组诗、十四行诗、《序曲》）",
+ "dir": "07_艾德勒书单/089_华兹华斯_诗抒情歌谣集、露西组诗、十四行诗、序曲",
+ "texts": [
+  {
+   "id": "01",
+   "title": "华兹华斯与柯勒律治：抒情歌谣集（Lyrical Ballads, With a Few Other Poems, 1798）",
+   "status": "已获取",
+   "file": "text/01_华兹华斯与柯勒律治：抒情歌谣集（Lyrical_Ballads,_With_a_Few_Other_Poems,_1798）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/9622",
+   "note": "英文",
+   "cjk": 0,
+   "words": 21985
+  },
+  {
+   "id": "02",
+   "title": "华兹华斯诗全集 卷一（The Poetical Works of William Wordsworth, Volume 1 of 8）",
+   "status": "已获取",
+   "file": "text/02_华兹华斯诗全集_卷一（The_Poetical_Works_of_William_Wordsworth,_Volume_1_of_8）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/10219",
+   "note": "英文",
+   "cjk": 0,
+   "words": 99843
+  },
+  {
+   "id": "03",
+   "title": "华兹华斯 诗（《抒情歌谣集》、露西组诗、十四行诗、《序曲》）（未获取部分）",
+   "status": "未获取（《序曲》及诗全集其余各卷 Gutenberg 未检出）",
+   "file": "",
+   "source": "Project Gutenberg",
+   "note": "Gutenberg（Prelude Wordsworth 无结果）；已抓《抒情歌谣集》与诗全集卷一",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "89. 华兹华斯 诗（《抒情歌谣集》、露西组诗、十四行诗、《序曲》）",
+  "dir": "07_艾德勒书单/089_华兹华斯_诗抒情歌谣集、露西组诗、十四行诗、序曲",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 9622,
+    "fm": {
+     "title": "华兹华斯与柯勒律治：抒情歌谣集（Lyrical Ballads, With a Few Other Poems, 1798）",
+     "author": "华兹华斯",
+     "edition": "Project Gutenberg #9622",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #9622；作者 1850 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 10219,
+    "fm": {
+     "title": "华兹华斯诗全集 卷一（The Poetical Works of William Wordsworth, Volume 1 of 8）",
+     "author": "华兹华斯",
+     "edition": "Project Gutenberg #10219",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #10219；作者 1850 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "manual",
+    "status": "未获取（《序曲》及诗全集其余各卷 Gutenberg 未检出）",
+    "fm": {
+     "title": "华兹华斯 诗（《抒情歌谣集》、露西组诗、十四行诗、《序曲》）（未获取部分）",
+     "author": "华兹华斯",
+     "source": "Project Gutenberg",
+     "note": "Gutenberg（Prelude Wordsworth 无结果）；已抓《抒情歌谣集》与诗全集卷一"
+    },
+    "note": "Gutenberg（Prelude Wordsworth 无结果）；已抓《抒情歌谣集》与诗全集卷一"
+   }
+  ]
+ }
+}

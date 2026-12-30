@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "47. [古希腊] 色诺芬 回忆苏格拉底",
+ "dir": "08_汉译名著/哲学/047_回忆苏格拉底",
+ "texts": [
+  {
+   "id": "01",
+   "title": "色诺芬：回忆苏格拉底（The Memorabilia，英译）",
+   "status": "已获取",
+   "file": "text/01_色诺芬：回忆苏格拉底（The_Memorabilia，英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/1177",
+   "note": "英译（Dakyns 译本）",
+   "cjk": 0,
+   "words": 68370
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "47. [古希腊] 色诺芬 回忆苏格拉底",
+  "dir": "08_汉译名著/哲学/047_回忆苏格拉底",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 1177,
+    "fm": {
+     "title": "色诺芬：回忆苏格拉底（The Memorabilia，英译）",
+     "author": "色诺芬",
+     "edition": "Project Gutenberg #1177",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #1177；古代作品，作者逝世逾两千年，各法域均属公有领域）",
+     "note": "英译（Dakyns 译本）"
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "65. [英] 理查德·琼斯 论财富的分配和赋税的来源",
+ "dir": "08_汉译名著/经济/065_论财富的分配和赋税的来源",
+ "texts": [
+  {
+   "id": "01",
+   "title": "理查德·琼斯：论财富的分配和赋税的来源（An Essay on the Distribution of Wealth and on the Sources of Taxation，英文原著）",
+   "status": "已获取",
+   "file": "text/01_理查德·琼斯：论财富的分配和赋税的来源（An_Essay_on_the_Distribution_of_Wealth_and_on_the_Sources_of_Taxation，英文原著）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/essayondistribut00jonerich/essayondistribut00jonerich_djvu.txt",
+   "note": "英文原著",
+   "cjk": 0,
+   "words": 116657
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "65. [英] 理查德·琼斯 论财富的分配和赋税的来源",
+  "dir": "08_汉译名著/经济/065_论财富的分配和赋税的来源",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/essayondistribut00jonerich/essayondistribut00jonerich_djvu.txt",
+    "fmt": "txt",
+    "name": "essayondistribut00jonerich",
+    "fm": {
+     "title": "理查德·琼斯：论财富的分配和赋税的来源（An Essay on the Distribution of Wealth and on the Sources of Taxation，英文原著）",
+     "author": "理查德·琼斯",
+     "edition": "1831 年初版（archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（作者 1855 年卒；1831 年初版，美国出版满 95 年）",
+     "note": "英文原著"
+    },
+    "path": "（本地源件，未随库发布）"
+   }
+  ]
+ }
+}

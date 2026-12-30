@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "5. [古希腊] 柏拉图 巴曼尼得斯篇",
+ "dir": "08_汉译名著/哲学/005_巴曼尼得斯篇",
+ "texts": [
+  {
+   "id": "01",
+   "title": "柏拉图：巴曼尼得斯篇（Parmenides，Jowett 英译）",
+   "status": "已获取",
+   "file": "text/01_柏拉图：巴曼尼得斯篇（Parmenides，Jowett_英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/1687",
+   "note": "英译单行本",
+   "cjk": 0,
+   "words": 35986
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "5. [古希腊] 柏拉图 巴曼尼得斯篇",
+  "dir": "08_汉译名著/哲学/005_巴曼尼得斯篇",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 1687,
+    "fm": {
+     "title": "柏拉图：巴曼尼得斯篇（Parmenides，Jowett 英译）",
+     "author": "柏拉图",
+     "edition": "Project Gutenberg #1687",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #1687；古代作品，作者逝世逾两千年，各法域均属公有领域）",
+     "note": "英译单行本"
+    }
+   }
+  ]
+ }
+}

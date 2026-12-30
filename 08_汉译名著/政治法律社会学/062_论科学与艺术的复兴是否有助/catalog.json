@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "062_论科学与艺术的复兴是否有助",
+ "dir": "08_汉译名著/政治法律社会学/062_论科学与艺术的复兴是否有助",
+ "texts": [
+  {
+   "id": "01",
+   "title": "卢梭：论科学与艺术的复兴是否有助（英译，附《社会契约论》合集）",
+   "status": "已获取",
+   "file": "text/01_卢梭：论科学与艺术的复兴是否有助（英译，附《社会契约论》合集）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/46333",
+   "note": "原文为法文；此据 Cole 英译合集（含《论不平等》《政治经济学》）",
+   "cjk": 0,
+   "words": 123362
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "062_论科学与艺术的复兴是否有助",
+  "dir": "08_汉译名著/政治法律社会学/062_论科学与艺术的复兴是否有助",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 46333,
+    "fm": {
+     "title": "卢梭：论科学与艺术的复兴是否有助（英译，附《社会契约论》合集）",
+     "author": "[法] 卢梭",
+     "edition": "英译 G. D. H. Cole（The Social Contract & Discourses）",
+     "source": "Project Gutenberg",
+     "license": "公有领域：作者逝世逾 70 年（英/欧/日），出版满 95 年（美国），逝世逾 50 年（中国口径）；Project Gutenberg 公有领域电子书",
+     "note": "原文为法文；此据 Cole 英译合集（含《论不平等》《政治经济学》）"
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "stream": "02_印度佛教",
+ "book": "政事论",
+ "dir": "02_印度佛教/政事论",
+ "texts": [
+  {
+   "id": "01",
+   "title": "Kauṭilya: Arthaśāstra（政事论，梵文）",
+   "status": "已获取",
+   "file": "text/01_Kauṭilya__Arthaśāstra（政事论，梵文）.md",
+   "source": "GRETIL",
+   "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_kauTilya-arthazAstra.txt",
+   "note": "GRETIL 文件：sa_kauTilya-arthazAstra.txt；十五卷全书，以 kaz15.1.72ab/ 等编号标注",
+   "cjk": 0,
+   "words": 101536
+  },
+  {
+   "id": "02",
+   "title": "Kautilya's Arthaśāstra（R. Shamasastry 英译，1915）",
+   "status": "已获取",
+   "file": "text/02_Kautilya's_Arthaśāstra（R._Shamasastry_英译，1915）.md",
+   "source": "archive.org（Digital Library of India / IGNCA 扫描，in.gov.ignca.8564）",
+   "url": "https://archive.org/download/in.gov.ignca.8564/8564_djvu.txt",
+   "note": "首个英译本；OCR 有错讹但正文可读",
+   "cjk": 0,
+   "words": 169744
+  }
+ ],
+ "manifest": {
+  "stream": "02_印度佛教",
+  "book": "政事论",
+  "dir": "02_印度佛教/政事论",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "url",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_kauTilya-arthazAstra.txt",
+    "fmt": "txt",
+    "name": "gretil_arthashastra",
+    "fm": {
+     "title": "Kauṭilya: Arthaśāstra（政事论，梵文）",
+     "author": "Kauṭilya（考底利耶）",
+     "edition": "GRETIL 电子文本（据 R. P. Kangle 精校本第 2 版，University of Bombay, 1969；Muneo Tokunaga 录校，2020-07-31）",
+     "source": "GRETIL",
+     "license": "CC BY-NC-SA 4.0（GRETIL 文件头声明；需注明出处，仅限非商业本地研究）",
+     "note": "GRETIL 文件：sa_kauTilya-arthazAstra.txt；十五卷全书，以 kaz15.1.72ab/ 等编号标注"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "url",
+    "url": "https://archive.org/download/in.gov.ignca.8564/8564_djvu.txt",
+    "fmt": "txt",
+    "name": "shamasastry_arthashastra_1915",
+    "fm": {
+     "title": "Kautilya's Arthaśāstra（R. Shamasastry 英译，1915）",
+     "author": "Kauṭilya 著／R. Shamasastry 译",
+     "edition": "Bangalore: Government Press, 1915（初版）",
+     "source": "archive.org（Digital Library of India / IGNCA 扫描，in.gov.ignca.8564）",
+     "license": "公有领域（1915 年出版；美国出版已满 95 年）",
+     "note": "首个英译本；OCR 有错讹但正文可读"
+    }
+   }
+  ]
+ }
+}

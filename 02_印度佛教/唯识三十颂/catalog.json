@@ -1,0 +1,378 @@
+{
+ "stream": "02_印度佛教",
+ "book": "唯识三十颂",
+ "dir": "02_印度佛教/唯识三十颂",
+ "texts": [
+  {
+   "id": "01",
+   "title": "唯識三十論頌（世親造·玄奘譯）",
+   "status": "已获取",
+   "file": "text/01_唯識三十論頌（世親造·玄奘譯）.md",
+   "source": "CBETA（大正藏 T31n1586）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T31/T31n1586.xml",
+   "note": "T31n1586，1卷，约1899字；底本，1卷",
+   "cjk": 1886,
+   "words": 559
+  },
+  {
+   "id": "02",
+   "title": "轉識論（真諦譯）",
+   "status": "已获取",
+   "file": "text/02_轉識論（真諦譯）.md",
+   "source": "CBETA（大正藏 T31n1587）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T31/T31n1587.xml",
+   "note": "T31n1587，1卷，约3587字；《唯识三十颂》异译，1卷",
+   "cjk": 3494,
+   "words": 5
+  },
+  {
+   "id": "03",
+   "title": "唯識論（天親造·瞿曇般若流支譯）",
+   "status": "已获取",
+   "file": "text/03_唯識論（天親造·瞿曇般若流支譯）.md",
+   "source": "CBETA（大正藏 T31n1588）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T31/T31n1588.xml",
+   "note": "T31n1588，1卷，约9655字；异译，1卷",
+   "cjk": 9492,
+   "words": 33
+  },
+  {
+   "id": "04",
+   "title": "大乘唯識論（天親造·真諦譯）",
+   "status": "已获取",
+   "file": "text/04_大乘唯識論（天親造·真諦譯）.md",
+   "source": "CBETA（大正藏 T31n1589）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T31/T31n1589.xml",
+   "note": "T31n1589，1卷，约6109字；异译，1卷",
+   "cjk": 6027,
+   "words": 27
+  },
+  {
+   "id": "05",
+   "title": "唯識二十論（世親造·玄奘譯）",
+   "status": "已获取",
+   "file": "text/05_唯識二十論（世親造·玄奘譯）.md",
+   "source": "CBETA（大正藏 T31n1590）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T31/T31n1590.xml",
+   "note": "T31n1590，1卷，约4063字；相关唯识论典，1卷",
+   "cjk": 4019,
+   "words": 42
+  },
+  {
+   "id": "06",
+   "title": "成唯識寶生論（護法造·義淨譯）",
+   "status": "已获取",
+   "file": "text/06_成唯識寶生論（護法造·義淨譯）.md",
+   "source": "CBETA（大正藏 T31n1591）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T31/T31n1591.xml",
+   "note": "T31n1591，5卷，约29503字；《唯识二十论》释论，5卷",
+   "cjk": 29341,
+   "words": 40
+  },
+  {
+   "id": "07",
+   "title": "大乘五蘊論（世親造·玄奘譯）",
+   "status": "已获取",
+   "file": "text/07_大乘五蘊論（世親造·玄奘譯）.md",
+   "source": "CBETA（大正藏 T31n1612）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T31/T31n1612.xml",
+   "note": "T31n1612，1卷，约3368字；相关唯识典籍，1卷",
+   "cjk": 3345,
+   "words": 5
+  },
+  {
+   "id": "08",
+   "title": "大乘廣五蘊論（安慧造·地婆訶羅譯）",
+   "status": "已获取",
+   "file": "text/08_大乘廣五蘊論（安慧造·地婆訶羅譯）.md",
+   "source": "CBETA（大正藏 T31n1613）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T31/T31n1613.xml",
+   "note": "T31n1613，1卷，约6192字；相关唯识典籍，1卷",
+   "cjk": 6155,
+   "words": 84
+  },
+  {
+   "id": "09",
+   "title": "大乘百法明門論（世親造·玄奘譯）",
+   "status": "已获取",
+   "file": "text/09_大乘百法明門論（世親造·玄奘譯）.md",
+   "source": "CBETA（大正藏 T31n1614）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T31/T31n1614.xml",
+   "note": "T31n1614，1卷，约818字；相关唯识典籍，1卷",
+   "cjk": 802,
+   "words": 2
+  },
+  {
+   "id": "10",
+   "title": "唯識二十論述記（窺基撰）",
+   "status": "已获取",
+   "file": "text/10_唯識二十論述記（窺基撰）.md",
+   "source": "CBETA（大正藏 T43n1834）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T43/T43n1834.xml",
+   "note": "T43n1834，2卷，约44667字；窥基撰，2卷",
+   "cjk": 44398,
+   "words": 34
+  },
+  {
+   "id": "11",
+   "title": "安慧《唯識三十頌釋》（梵本 / 藏譯）及藏譯《唯識三十頌》",
+   "status": "未下载（仅登记）",
+   "file": "",
+   "source": "TBRC / 德格版",
+   "note": "梵藏本未下载",
+   "cjk": 0,
+   "words": 0
+  },
+  {
+   "id": "12",
+   "title": "Vasubandhu: Triṃśikāvijñaptikārikā（唯識三十頌，梵文）",
+   "status": "已获取",
+   "file": "text/12_Vasubandhu__Triṃśikāvijñaptikārikā（唯識三十頌，梵文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_vasubandhu-triMzikAvijJaptikArikA.txt",
+   "note": "GRETIL 文件：sa_vasubandhu-triMzikAvijJaptikArikA.txt；三十頌梵文原典",
+   "cjk": 0,
+   "words": 801
+  },
+  {
+   "id": "13",
+   "title": "Triṃśikāvijñaptikārikā with Sthiramati's Triṃśikāvijñaptibhāṣya（唯識三十頌及安慧釋，梵文）",
+   "status": "已获取",
+   "file": "text/13_Triṃśikāvijñaptikārikā_with_Sthiramati's_Triṃśikāvijñaptibhāṣya（唯識三十頌及安慧釋，梵文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_vasubandhu-triMzikAvijJaptikArikA-comm.txt",
+   "note": "GRETIL 文件：sa_vasubandhu-triMzikAvijJaptikArikA-comm.txt；含安慧《唯識三十頌釋》（Triṃśikāvijñaptibhāṣya）",
+   "cjk": 0,
+   "words": 11752
+  },
+  {
+   "id": "14",
+   "title": "Vasubandhu: Viṃśatikā vijñaptimātratāsiddhi（唯識二十論，梵文）",
+   "status": "已获取",
+   "file": "text/14_Vasubandhu__Viṃśatikā_vijñaptimātratāsiddhi（唯識二十論，梵文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_vasubandhu-viMzatikA-vijJaptimAtratAsiddhi.txt",
+   "note": "GRETIL 文件：sa_vasubandhu-viMzatikA-vijJaptimAtratAsiddhi.txt；唯識二十論（Vijñaptimātratāsiddhi）",
+   "cjk": 0,
+   "words": 3190
+  },
+  {
+   "id": "15",
+   "title": "Viṃśatikākārikā（唯識二十頌，梵文）",
+   "status": "已获取",
+   "file": "text/15_Viṃśatikākārikā（唯識二十頌，梵文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_viMzatikAkArikA.txt",
+   "note": "GRETIL 文件：sa_viMzatikAkArikA.txt；唯識二十頌頌文",
+   "cjk": 0,
+   "words": 678
+  }
+ ],
+ "manifest": {
+  "stream": "02_印度佛教",
+  "book": "唯识三十颂",
+  "dir": "02_印度佛教/唯识三十颂",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "cbeta",
+    "cbeta": "T31n1586",
+    "fm": {
+     "title": "唯識三十論頌（世親造·玄奘譯）",
+     "author": "世親菩薩造　唐 玄奘譯",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T31n1586）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T31n1586，1卷，约1899字；底本，1卷"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "cbeta",
+    "cbeta": "T31n1587",
+    "fm": {
+     "title": "轉識論（真諦譯）",
+     "author": "陳 真諦譯",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T31n1587）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T31n1587，1卷，约3587字；《唯识三十颂》异译，1卷"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "cbeta",
+    "cbeta": "T31n1588",
+    "fm": {
+     "title": "唯識論（天親造·瞿曇般若流支譯）",
+     "author": "天親菩薩造　後魏 瞿曇般若流支譯",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T31n1588）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T31n1588，1卷，约9655字；异译，1卷"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "cbeta",
+    "cbeta": "T31n1589",
+    "fm": {
+     "title": "大乘唯識論（天親造·真諦譯）",
+     "author": "天親菩薩造　陳 真諦譯",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T31n1589）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T31n1589，1卷，约6109字；异译，1卷"
+    }
+   },
+   {
+    "id": "05",
+    "kind": "cbeta",
+    "cbeta": "T31n1590",
+    "fm": {
+     "title": "唯識二十論（世親造·玄奘譯）",
+     "author": "世親菩薩造　唐 玄奘譯",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T31n1590）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T31n1590，1卷，约4063字；相关唯识论典，1卷"
+    }
+   },
+   {
+    "id": "06",
+    "kind": "cbeta",
+    "cbeta": "T31n1591",
+    "fm": {
+     "title": "成唯識寶生論（護法造·義淨譯）",
+     "author": "護法菩薩造　唐 義淨譯",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T31n1591）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T31n1591，5卷，约29503字；《唯识二十论》释论，5卷"
+    }
+   },
+   {
+    "id": "07",
+    "kind": "cbeta",
+    "cbeta": "T31n1612",
+    "fm": {
+     "title": "大乘五蘊論（世親造·玄奘譯）",
+     "author": "世親菩薩造　唐 玄奘譯",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T31n1612）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T31n1612，1卷，约3368字；相关唯识典籍，1卷"
+    }
+   },
+   {
+    "id": "08",
+    "kind": "cbeta",
+    "cbeta": "T31n1613",
+    "fm": {
+     "title": "大乘廣五蘊論（安慧造·地婆訶羅譯）",
+     "author": "安慧菩薩造　唐 地婆訶羅譯",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T31n1613）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T31n1613，1卷，约6192字；相关唯识典籍，1卷"
+    }
+   },
+   {
+    "id": "09",
+    "kind": "cbeta",
+    "cbeta": "T31n1614",
+    "fm": {
+     "title": "大乘百法明門論（世親造·玄奘譯）",
+     "author": "天親菩薩造　唐 玄奘譯",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T31n1614）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T31n1614，1卷，约818字；相关唯识典籍，1卷"
+    }
+   },
+   {
+    "id": "10",
+    "kind": "cbeta",
+    "cbeta": "T43n1834",
+    "fm": {
+     "title": "唯識二十論述記（窺基撰）",
+     "author": "唐 窺基撰",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T43n1834）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T43n1834，2卷，约44667字；窥基撰，2卷"
+    }
+   },
+   {
+    "id": "11",
+    "kind": "manual",
+    "status": "未下载（仅登记）",
+    "fm": {
+     "title": "安慧《唯識三十頌釋》（梵本 / 藏譯）及藏譯《唯識三十頌》",
+     "source": "TBRC / 德格版"
+    },
+    "note": "梵藏本未下载"
+   },
+   {
+    "id": "12",
+    "kind": "url",
+    "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_vasubandhu-triMzikAvijJaptikArikA.txt",
+    "fmt": "txt",
+    "name": "gretil_trimsika_karika",
+    "fm": {
+     "title": "Vasubandhu: Triṃśikāvijñaptikārikā（唯識三十頌，梵文）",
+     "author": "世親（Vasubandhu）",
+     "edition": "GRETIL 梵文校本（Digital Sanskrit Buddhist Canon 錄入，legacy: bsa018_u.htm）",
+     "note": "GRETIL 文件：sa_vasubandhu-triMzikAvijJaptikArikA.txt；三十頌梵文原典",
+     "source": "GRETIL",
+     "license": "CC BY-NC-SA 4.0（Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International；GRETIL 纯文本文件头部 Licence 声明）"
+    }
+   },
+   {
+    "id": "13",
+    "kind": "url",
+    "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_vasubandhu-triMzikAvijJaptikArikA-comm.txt",
+    "fmt": "txt",
+    "name": "gretil_trimsika_bhasya",
+    "fm": {
+     "title": "Triṃśikāvijñaptikārikā with Sthiramati's Triṃśikāvijñaptibhāṣya（唯識三十頌及安慧釋，梵文）",
+     "author": "世親造頌；安慧（Sthiramati）釋",
+     "edition": "Takamichi Fukita & Klaus Wille 校錄（legacy: sthtvbhu.htm）",
+     "note": "GRETIL 文件：sa_vasubandhu-triMzikAvijJaptikArikA-comm.txt；含安慧《唯識三十頌釋》（Triṃśikāvijñaptibhāṣya）",
+     "source": "GRETIL",
+     "license": "CC BY-NC-SA 4.0（Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International；GRETIL 纯文本文件头部 Licence 声明）"
+    }
+   },
+   {
+    "id": "14",
+    "kind": "url",
+    "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_vasubandhu-viMzatikA-vijJaptimAtratAsiddhi.txt",
+    "fmt": "txt",
+    "name": "gretil_vimsatika",
+    "fm": {
+     "title": "Vasubandhu: Viṃśatikā vijñaptimātratāsiddhi（唯識二十論，梵文）",
+     "author": "世親（Vasubandhu）",
+     "edition": "Takamichi Fukita 校錄（GRETIL）",
+     "note": "GRETIL 文件：sa_vasubandhu-viMzatikA-vijJaptimAtratAsiddhi.txt；唯識二十論（Vijñaptimātratāsiddhi）",
+     "source": "GRETIL",
+     "license": "CC BY-NC-SA 4.0（Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International；GRETIL 纯文本文件头部 Licence 声明）"
+    }
+   },
+   {
+    "id": "15",
+    "kind": "url",
+    "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_viMzatikAkArikA.txt",
+    "fmt": "txt",
+    "name": "gretil_vimsatika_karika",
+    "fm": {
+     "title": "Viṃśatikākārikā（唯識二十頌，梵文）",
+     "author": "世親（Vasubandhu）",
+     "edition": "GRETIL 梵文校本（legacy: viMzatikA 類）",
+     "note": "GRETIL 文件：sa_viMzatikAkArikA.txt；唯識二十頌頌文",
+     "source": "GRETIL",
+     "license": "CC BY-NC-SA 4.0（Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International；GRETIL 纯文本文件头部 Licence 声明）"
+    }
+   }
+  ]
+ }
+}

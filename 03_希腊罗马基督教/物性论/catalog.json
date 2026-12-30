@@ -1,0 +1,184 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "物性论",
+ "dir": "03_希腊罗马基督教/物性论",
+ "texts": [
+  {
+   "id": "01",
+   "title": "物性论（On the Nature of Things，William Ellery Leonard 英译）",
+   "status": "已获取",
+   "file": "text/01_物性论（On_the_Nature_of_Things，William_Ellery_Leonard_英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/785",
+   "note": "六卷全译，无韵体",
+   "cjk": 0,
+   "words": 73869
+  },
+  {
+   "id": "02",
+   "title": "物性论（De Rerum Natura，拉丁文原文，Perseus 校本）",
+   "status": "已获取",
+   "file": "text/02_物性论（De_Rerum_Natura，拉丁文原文，Perseus_校本）.md",
+   "source": "Perseus Digital Library",
+   "url": "",
+   "note": "六卷拉丁文原文；TEI XML 转为纯文本",
+   "cjk": 0,
+   "words": 49128
+  },
+  {
+   "id": "03",
+   "title": "物性论（De Rerum Natura Libri Sex，拉丁文，Gilbert Wakefield 校本，1823）",
+   "status": "已获取",
+   "file": "text/03_物性论（De_Rerum_Natura_Libri_Sex，拉丁文，Gilbert_Wakefield_校本，1823）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/dererumnaturali06carugoog/dererumnaturali06carugoog_djvu.txt",
+   "note": "拉丁文原文 OCR 纯文本",
+   "cjk": 0,
+   "words": 245117
+  },
+  {
+   "id": "04",
+   "title": "物性论 卷一（De Rerum Natura，H. A. J. Munro 校订并英译，1864）",
+   "status": "已获取",
+   "file": "text/04_物性论_卷一（De_Rerum_Natura，H._A._J._Munro_校订并英译，1864）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/titilucretic186401lucruoft/titilucretic186401lucruoft_djvu.txt",
+   "note": "拉丁文与英译对照，附注；卷一 OCR 纯文本",
+   "cjk": 0,
+   "words": 129383
+  },
+  {
+   "id": "05",
+   "title": "物性论 卷二（De Rerum Natura，H. A. J. Munro 校订并英译，1864）",
+   "status": "已获取",
+   "file": "text/05_物性论_卷二（De_Rerum_Natura，H._A._J._Munro_校订并英译，1864）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/titilucretic186402lucruoft/titilucretic186402lucruoft_djvu.txt",
+   "note": "拉丁文与英译对照，附注；卷二 OCR 纯文本",
+   "cjk": 0,
+   "words": 217870
+  },
+  {
+   "id": "06",
+   "title": "卢克莱修诗选译（Translations from Lucretius，R. C. Trevelyan 译）",
+   "status": "已获取",
+   "file": "text/06_卢克莱修诗选译（Translations_from_Lucretius，R._C._Trevelyan_译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/64024",
+   "note": "《物性论》选段英译",
+   "cjk": 0,
+   "words": 29501
+  },
+  {
+   "id": "07",
+   "title": "物性论现代中译本（方书春译，商务印书馆；王太庆译等）",
+   "status": "未下载（现代中译本，版权保护）",
+   "file": "",
+   "source": "商务印书馆等",
+   "note": "现代版权中译本，仅登记未下载",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "物性论",
+  "dir": "03_希腊罗马基督教/物性论",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 785,
+    "fm": {
+     "title": "物性论（On the Nature of Things，William Ellery Leonard 英译）",
+     "author": "卢克莱修",
+     "edition": "Project Gutenberg #785（1916 年 Boni & Liveright 版）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #785，William Ellery Leonard 译，1916；Leonard 1944 年去世）",
+     "note": "六卷全译，无韵体"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "txt",
+    "path": "03_希腊罗马基督教/物性论/sources/perseus_lucretius_lat.txt",
+    "fm": {
+     "title": "物性论（De Rerum Natura，拉丁文原文，Perseus 校本）",
+     "author": "卢克莱修",
+     "edition": "Perseus Digital Library（canonical-latinLit: phi0550.phi001）",
+     "source": "Perseus Digital Library",
+     "license": "CC BY-SA 3.0（Perseus Digital Library，拉丁文校本）",
+     "note": "六卷拉丁文原文；TEI XML 转为纯文本"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "url",
+    "url": "https://archive.org/download/dererumnaturali06carugoog/dererumnaturali06carugoog_djvu.txt",
+    "fmt": "txt",
+    "name": "lucretius_wakefield_lat_1823",
+    "fm": {
+     "title": "物性论（De Rerum Natura Libri Sex，拉丁文，Gilbert Wakefield 校本，1823）",
+     "author": "卢克莱修",
+     "edition": "Wakefield 校订拉丁文本（1823 年印本）",
+     "source": "archive.org",
+     "license": "公有领域（archive.org 扫描本，1823）",
+     "note": "拉丁文原文 OCR 纯文本"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "url",
+    "url": "https://archive.org/download/titilucretic186401lucruoft/titilucretic186401lucruoft_djvu.txt",
+    "fmt": "txt",
+    "name": "lucretius_munro_1864_vol1",
+    "fm": {
+     "title": "物性论 卷一（De Rerum Natura，H. A. J. Munro 校订并英译，1864）",
+     "author": "卢克莱修",
+     "edition": "Cambridge: Deighton, Bell and Co., 1864（Vol. I）",
+     "source": "archive.org",
+     "license": "公有领域（archive.org 扫描本，1864；Munro 1885 年去世）",
+     "note": "拉丁文与英译对照，附注；卷一 OCR 纯文本"
+    }
+   },
+   {
+    "id": "05",
+    "kind": "url",
+    "url": "https://archive.org/download/titilucretic186402lucruoft/titilucretic186402lucruoft_djvu.txt",
+    "fmt": "txt",
+    "name": "lucretius_munro_1864_vol2",
+    "fm": {
+     "title": "物性论 卷二（De Rerum Natura，H. A. J. Munro 校订并英译，1864）",
+     "author": "卢克莱修",
+     "edition": "Cambridge: Deighton, Bell and Co., 1864（Vol. II）",
+     "source": "archive.org",
+     "license": "公有领域（archive.org 扫描本，1864；Munro 1885 年去世）",
+     "note": "拉丁文与英译对照，附注；卷二 OCR 纯文本"
+    }
+   },
+   {
+    "id": "06",
+    "kind": "gutenberg",
+    "ebook": 64024,
+    "fm": {
+     "title": "卢克莱修诗选译（Translations from Lucretius，R. C. Trevelyan 译）",
+     "author": "卢克莱修",
+     "edition": "Project Gutenberg #64024",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #64024，R. C. Trevelyan 译，1920）",
+     "note": "《物性论》选段英译"
+    }
+   },
+   {
+    "id": "07",
+    "kind": "manual",
+    "status": "未下载（现代中译本，版权保护）",
+    "fm": {
+     "title": "物性论现代中译本（方书春译，商务印书馆；王太庆译等）",
+     "source": "商务印书馆等"
+    },
+    "note": "现代版权中译本，仅登记未下载"
+   }
+  ]
+ }
+}

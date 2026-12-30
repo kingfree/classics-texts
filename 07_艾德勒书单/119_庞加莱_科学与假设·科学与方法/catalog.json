@@ -1,0 +1,60 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "119. 庞加莱 《科学与假设》《科学与方法》",
+ "dir": "07_艾德勒书单/119_庞加莱_科学与假设·科学与方法",
+ "texts": [
+  {
+   "id": "01",
+   "title": "庞加莱：科学的基础——科学与假设·科学的价值·科学与方法（The Foundations of Science）",
+   "status": "已获取",
+   "file": "text/01_庞加莱：科学的基础——科学与假设·科学的价值·科学与方法（The_Foundations_of_Science）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/39713",
+   "note": "合刊英译",
+   "cjk": 0,
+   "words": 196732
+  },
+  {
+   "id": "02",
+   "title": "庞加莱 《科学与假设》《科学与方法》（未获取部分）",
+   "status": "未获取（《科学与假设》单行本 #37157 仅提供 PDF/TeX，未转文本；合集已含三种）",
+   "file": "",
+   "source": "Project Gutenberg",
+   "note": "已抓《The Foundations of Science》合刊（含《科学与假设》《科学的价值》《科学与方法》）；《科学与假设》单行本因仅 PDF/TeX 剔除",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "119. 庞加莱 《科学与假设》《科学与方法》",
+  "dir": "07_艾德勒书单/119_庞加莱_科学与假设·科学与方法",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 39713,
+    "fm": {
+     "title": "庞加莱：科学的基础——科学与假设·科学的价值·科学与方法（The Foundations of Science）",
+     "author": "庞加莱",
+     "edition": "Project Gutenberg #39713",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #39713；作者 1912 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "合刊英译"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "manual",
+    "status": "未获取（《科学与假设》单行本 #37157 仅提供 PDF/TeX，未转文本；合集已含三种）",
+    "fm": {
+     "title": "庞加莱 《科学与假设》《科学与方法》（未获取部分）",
+     "author": "庞加莱",
+     "source": "Project Gutenberg",
+     "note": "已抓《The Foundations of Science》合刊（含《科学与假设》《科学的价值》《科学与方法》）；《科学与假设》单行本因仅 PDF/TeX 剔除"
+    },
+    "note": "已抓《The Foundations of Science》合刊（含《科学与假设》《科学的价值》《科学与方法》）；《科学与假设》单行本因仅 PDF/TeX 剔除"
+   }
+  ]
+ }
+}

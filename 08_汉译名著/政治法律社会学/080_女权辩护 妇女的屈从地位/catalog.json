@@ -1,0 +1,62 @@
+{
+ "stream": "08_汉译名著",
+ "book": "080_女权辩护 妇女的屈从地位",
+ "dir": "08_汉译名著/政治法律社会学/080_女权辩护 妇女的屈从地位",
+ "texts": [
+  {
+   "id": "01",
+   "title": "沃斯通克拉夫特：女权辩护・密尔：妇女的屈从地位（英文原文） · 女权辩护",
+   "status": "已获取",
+   "file": "text/01_沃斯通克拉夫特：女权辩护・密尔：妇女的屈从地位（英文原文）_·_女权辩护.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/3420",
+   "note": "",
+   "cjk": 0,
+   "words": 86438
+  },
+  {
+   "id": "02",
+   "title": "沃斯通克拉夫特：女权辩护・密尔：妇女的屈从地位（英文原文） · 妇女的屈从地位",
+   "status": "已获取",
+   "file": "text/02_沃斯通克拉夫特：女权辩护・密尔：妇女的屈从地位（英文原文）_·_妇女的屈从地位.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/27083",
+   "note": "",
+   "cjk": 0,
+   "words": 44049
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "080_女权辩护 妇女的屈从地位",
+  "dir": "08_汉译名著/政治法律社会学/080_女权辩护 妇女的屈从地位",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 3420,
+    "fm": {
+     "title": "沃斯通克拉夫特：女权辩护・密尔：妇女的屈从地位（英文原文） · 女权辩护",
+     "author": "[英] 玛丽·沃斯通克拉夫特",
+     "edition": "1792 / 1869 年英文原刊本",
+     "source": "Project Gutenberg",
+     "license": "公有领域：作者逝世逾 70 年（英/欧/日），出版满 95 年（美国），逝世逾 50 年（中国口径）；Project Gutenberg 公有领域电子书",
+     "note": ""
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 27083,
+    "fm": {
+     "title": "沃斯通克拉夫特：女权辩护・密尔：妇女的屈从地位（英文原文） · 妇女的屈从地位",
+     "author": "[英] 玛丽·沃斯通克拉夫特",
+     "edition": "1792 / 1869 年英文原刊本",
+     "source": "Project Gutenberg",
+     "license": "公有领域：作者逝世逾 70 年（英/欧/日），出版满 95 年（美国），逝世逾 50 年（中国口径）；Project Gutenberg 公有领域电子书",
+     "note": ""
+    }
+   }
+  ]
+ }
+}

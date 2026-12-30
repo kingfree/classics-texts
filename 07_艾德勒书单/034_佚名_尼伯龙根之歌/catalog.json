@@ -1,0 +1,62 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "34. 佚名 《尼伯龙根之歌》",
+ "dir": "07_艾德勒书单/034_佚名_尼伯龙根之歌",
+ "texts": [
+  {
+   "id": "01",
+   "title": "尼伯龙根之歌（The Nibelungenlied）",
+   "status": "已获取",
+   "file": "text/01_尼伯龙根之歌（The_Nibelungenlied）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/7321",
+   "note": "英译",
+   "cjk": 0,
+   "words": 108604
+  },
+  {
+   "id": "02",
+   "title": "尼伯龙根之歌 德文原文（Das Nibelungenlied）",
+   "status": "已获取",
+   "file": "text/02_尼伯龙根之歌_德文原文（Das_Nibelungenlied）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/14915",
+   "note": "德文原文",
+   "cjk": 0,
+   "words": 102811
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "34. 佚名 《尼伯龙根之歌》",
+  "dir": "07_艾德勒书单/034_佚名_尼伯龙根之歌",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 7321,
+    "fm": {
+     "title": "尼伯龙根之歌（The Nibelungenlied）",
+     "author": "佚名（中世纪德意志）",
+     "edition": "Project Gutenberg #7321",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #7321；佚名作品（著作逾五百年，作者生平不详），各法域均属公有领域）",
+     "note": "英译"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 14915,
+    "fm": {
+     "title": "尼伯龙根之歌 德文原文（Das Nibelungenlied）",
+     "author": "佚名（中世纪德意志）",
+     "edition": "Project Gutenberg #14915",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #14915；佚名作品（著作逾五百年，作者生平不详），各法域均属公有领域）",
+     "note": "德文原文"
+    }
+   }
+  ]
+ }
+}

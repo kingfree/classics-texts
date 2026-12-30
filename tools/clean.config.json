@@ -1,0 +1,11 @@
+{
+  "_说明": "按书关闭某些清洗操作。match 为输出相对路径的子串；disable 可选值见 tools/lib/ops.mjs 的 ORDER（另有 emend）。",
+  "defaults": { "disable": [] },
+  "books": [
+    {
+      "match": "01_华夏/史记",
+      "disable": ["pageMarker"],
+      "note": "十二诸侯年表等表格被压平成单列，孤立数字是表格单元格而非页码"
+    }
+  ]
+}

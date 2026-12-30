@@ -1,0 +1,110 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "社会契约论",
+ "dir": "03_希腊罗马基督教/社会契约论",
+ "texts": [
+  {
+   "id": 46333,
+   "title": "社会契约论（The Social Contract，G. D. H. Cole 英译）",
+   "status": "已获取",
+   "file": "text/46333_社会契约论（The_Social_Contract，G._D._H._Cole_英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/46333",
+   "note": "另含《论科学与艺术》《论不平等》等论文",
+   "cjk": 0,
+   "words": 123362
+  },
+  {
+   "id": "02",
+   "title": "社会契约论（Du contrat social，1762 年法文初版）",
+   "status": "已获取",
+   "file": "text/02_社会契约论（Du_contrat_social，1762_年法文初版）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/ducontratsocial05rousgoog/ducontratsocial05rousgoog_djvu.txt",
+   "note": "法文原文；OCR 纯文本",
+   "cjk": 0,
+   "words": 53671
+  },
+  {
+   "id": "03",
+   "title": "社会契约论（Du contrat social，1896 年法文校订本）",
+   "status": "已获取",
+   "file": "text/03_社会契约论（Du_contrat_social，1896_年法文校订本）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/ducontratsocial00rous/ducontratsocial00rous_djvu.txt",
+   "note": "法文原文；OCR 纯文本",
+   "cjk": 0,
+   "words": 223104
+  },
+  {
+   "id": "04",
+   "title": "社会契约论现代译本与中译本（Cranston 英译、何兆武中译等）",
+   "status": "未下载（现代版权译本，版权保护）",
+   "file": "",
+   "source": "Penguin / 商务印书馆等",
+   "note": "现代版权译本，仅登记未下载",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "社会契约论",
+  "dir": "03_希腊罗马基督教/社会契约论",
+  "texts": [
+   {
+    "id": 46333,
+    "kind": "gutenberg",
+    "ebook": 46333,
+    "fm": {
+     "title": "社会契约论（The Social Contract，G. D. H. Cole 英译）",
+     "author": "卢梭",
+     "edition": "Project Gutenberg #46333（Everyman's Library 1913）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #46333，G. D. H. Cole 译，1913）",
+     "note": "另含《论科学与艺术》《论不平等》等论文"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "url",
+    "url": "https://archive.org/download/ducontratsocial05rousgoog/ducontratsocial05rousgoog_djvu.txt",
+    "fmt": "txt",
+    "name": "rousseau_contrat_social_1762",
+    "fm": {
+     "title": "社会契约论（Du contrat social，1762 年法文初版）",
+     "author": "卢梭",
+     "edition": "1762 年阿姆斯特丹初版",
+     "source": "archive.org",
+     "license": "公有领域（archive.org 扫描本，法文初版，1762）",
+     "note": "法文原文；OCR 纯文本"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "url",
+    "url": "https://archive.org/download/ducontratsocial00rous/ducontratsocial00rous_djvu.txt",
+    "fmt": "txt",
+    "name": "rousseau_contrat_social_1896",
+    "fm": {
+     "title": "社会契约论（Du contrat social，1896 年法文校订本）",
+     "author": "卢梭",
+     "edition": "1896 年法文版",
+     "source": "archive.org",
+     "license": "公有领域（archive.org 扫描本，法文，1896）",
+     "note": "法文原文；OCR 纯文本"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "manual",
+    "status": "未下载（现代版权译本，版权保护）",
+    "fm": {
+     "title": "社会契约论现代译本与中译本（Cranston 英译、何兆武中译等）",
+     "source": "Penguin / 商务印书馆等"
+    },
+    "note": "现代版权译本，仅登记未下载"
+   }
+  ]
+ }
+}

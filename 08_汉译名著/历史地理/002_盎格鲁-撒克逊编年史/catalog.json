@@ -1,0 +1,39 @@
+{
+ "stream": "08_汉译名著",
+ "book": "2. 佚名 盎格鲁 - 撒克逊编年史",
+ "dir": "08_汉译名著/历史地理/002_盎格鲁-撒克逊编年史",
+ "texts": [
+  {
+   "id": "01",
+   "title": "盎格鲁-撒克逊编年史（The Anglo-Saxon Chronicle）",
+   "status": "已获取",
+   "file": "text/01_盎格鲁-撒克逊编年史（The_Anglo-Saxon_Chronicle）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/657",
+   "note": "英译全本",
+   "cjk": 0,
+   "words": 94350
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "2. 佚名 盎格鲁 - 撒克逊编年史",
+  "dir": "08_汉译名著/历史地理/002_盎格鲁-撒克逊编年史",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 657,
+    "fm": {
+     "title": "盎格鲁-撒克逊编年史（The Anglo-Saxon Chronicle）",
+     "author": "佚名",
+     "edition": "英译（J. Ingram 译，J. A. Giles 修订），Project Gutenberg #657",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg 电子本，开放获取；佚名作品（中世纪编成，作者不详），各法域均属公有领域）",
+     "note": "英译全本"
+    },
+    "note": "英译全本"
+   }
+  ]
+ }
+}

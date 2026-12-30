@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "53. [美] 雅各布·范德林特 货币万能",
+ "dir": "08_汉译名著/经济/053_货币万能",
+ "texts": [
+  {
+   "id": "01",
+   "title": "范德林特：货币万能（Money Answers All Things，英文原著）",
+   "status": "已获取",
+   "file": "text/01_范德林特：货币万能（Money_Answers_All_Things，英文原著）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/moneyanswersallt00vanduoft/moneyanswersallt00vanduoft_djvu.txt",
+   "note": "英文原著",
+   "cjk": 0,
+   "words": 50786
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "53. [美] 雅各布·范德林特 货币万能",
+  "dir": "08_汉译名著/经济/053_货币万能",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/moneyanswersallt00vanduoft/moneyanswersallt00vanduoft_djvu.txt",
+    "fmt": "txt",
+    "name": "moneyanswersallt00vanduoft",
+    "fm": {
+     "title": "范德林特：货币万能（Money Answers All Things，英文原著）",
+     "author": "雅各布·范德林特",
+     "edition": "1734 年初版；此据 1914 年重印本（archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（作者 1740 年卒；1734 年出版，1914 年重印本亦满 95 年）",
+     "note": "英文原著"
+    },
+    "path": "（本地源件，未随库发布）"
+   }
+  ]
+ }
+}

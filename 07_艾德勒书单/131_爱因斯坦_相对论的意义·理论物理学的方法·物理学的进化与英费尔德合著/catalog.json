@@ -1,0 +1,60 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "131. 爱因斯坦 《相对论的意义》《理论物理学的方法》《物理学的进化》（与英费尔德合著）",
+ "dir": "07_艾德勒书单/131_爱因斯坦_相对论的意义·理论物理学的方法·物理学的进化与英费尔德合著",
+ "texts": [
+  {
+   "id": "01",
+   "title": "爱因斯坦：狭义与广义相对论浅说（Relativity: The Special and General Theory）",
+   "status": "已获取",
+   "file": "text/01_爱因斯坦：狭义与广义相对论浅说（Relativity__The_Special_and_General_Theory）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/30155",
+   "note": "通俗英译",
+   "cjk": 0,
+   "words": 30895
+  },
+  {
+   "id": "02",
+   "title": "爱因斯坦 《相对论的意义》《理论物理学的方法》《物理学的进化》（与英费尔德合著）（未获取部分）",
+   "status": "未获取（《相对论的意义》#36276 仅提供 Kindle 格式；《物理学的进化》Gutenberg 未检出）",
+   "file": "",
+   "source": "Project Gutenberg",
+   "note": "Gutenberg（Evolution of Physics 检索无此书）；已抓《狭义与广义相对论浅说》（Relativity: The Special and General Theory）",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "131. 爱因斯坦 《相对论的意义》《理论物理学的方法》《物理学的进化》（与英费尔德合著）",
+  "dir": "07_艾德勒书单/131_爱因斯坦_相对论的意义·理论物理学的方法·物理学的进化与英费尔德合著",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 30155,
+    "fm": {
+     "title": "爱因斯坦：狭义与广义相对论浅说（Relativity: The Special and General Theory）",
+     "author": "爱因斯坦",
+     "edition": "Project Gutenberg #30155",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #30155；作者 1955 年卒，逝世满 70 年（英/欧/日）；原著/初版 1916 年，美国出版满 95 年）",
+     "note": "通俗英译"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "manual",
+    "status": "未获取（《相对论的意义》#36276 仅提供 Kindle 格式；《物理学的进化》Gutenberg 未检出）",
+    "fm": {
+     "title": "爱因斯坦 《相对论的意义》《理论物理学的方法》《物理学的进化》（与英费尔德合著）（未获取部分）",
+     "author": "爱因斯坦",
+     "source": "Project Gutenberg",
+     "note": "Gutenberg（Evolution of Physics 检索无此书）；已抓《狭义与广义相对论浅说》（Relativity: The Special and General Theory）"
+    },
+    "note": "Gutenberg（Evolution of Physics 检索无此书）；已抓《狭义与广义相对论浅说》（Relativity: The Special and General Theory）"
+   }
+  ]
+ }
+}

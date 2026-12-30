@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "121. [英] 霍布森 财富的科学",
+ "dir": "08_汉译名著/经济/121_财富的科学",
+ "texts": [
+  {
+   "id": "01",
+   "title": "霍布森：财富的科学（The Science of Wealth，英文原著）",
+   "status": "已获取",
+   "file": "text/01_霍布森：财富的科学（The_Science_of_Wealth，英文原著）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/scienceofwealth00hobsuoft/scienceofwealth00hobsuoft_djvu.txt",
+   "note": "英文原著",
+   "cjk": 0,
+   "words": 55977
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "121. [英] 霍布森 财富的科学",
+  "dir": "08_汉译名著/经济/121_财富的科学",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/scienceofwealth00hobsuoft/scienceofwealth00hobsuoft_djvu.txt",
+    "fmt": "txt",
+    "name": "scienceofwealth00hobsuoft",
+    "fm": {
+     "title": "霍布森：财富的科学（The Science of Wealth，英文原著）",
+     "author": "霍布森",
+     "edition": "1911 年初版（archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（作者 1940 年卒，逝世满 70 年（英/欧）；1911 年初版，美国出版满 95 年）",
+     "note": "英文原著"
+    },
+    "path": "（本地源件，未随库发布）"
+   }
+  ]
+ }
+}

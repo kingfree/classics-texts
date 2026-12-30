@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "051_金枝（全两册）",
+ "dir": "08_汉译名著/政治法律社会学/051_金枝（全两册）",
+ "texts": [
+  {
+   "id": "01",
+   "title": "弗雷泽：金枝（The Golden Bough，英文原文，1922 节本）",
+   "status": "已获取",
+   "file": "text/01_弗雷泽：金枝（The_Golden_Bough，英文原文，1922_节本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/3623",
+   "note": "",
+   "cjk": 0,
+   "words": 409691
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "051_金枝（全两册）",
+  "dir": "08_汉译名著/政治法律社会学/051_金枝（全两册）",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 3623,
+    "fm": {
+     "title": "弗雷泽：金枝（The Golden Bough，英文原文，1922 节本）",
+     "author": "[英]J.G. 弗雷泽",
+     "edition": "1922 年节本（abridged edition）",
+     "source": "Project Gutenberg",
+     "license": "公有领域：作者逝世逾 70 年（英/欧/日），出版满 95 年（美国），逝世逾 50 年（中国口径）；Project Gutenberg 公有领域电子书",
+     "note": ""
+    }
+   }
+  ]
+ }
+}

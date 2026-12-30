@@ -1,0 +1,110 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "75. 塞缪尔·约翰逊 《人类愿望的虚妄》词典《拉塞拉斯》《诗人传》",
+ "dir": "07_艾德勒书单/075_塞缪尔·约翰逊_人类愿望的虚妄词典拉塞拉斯·诗人传",
+ "texts": [
+  {
+   "id": "01",
+   "title": "约翰逊：拉塞拉斯（Rasselas, Prince of Abyssinia）",
+   "status": "已获取",
+   "file": "text/01_约翰逊：拉塞拉斯（Rasselas,_Prince_of_Abyssinia）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/652",
+   "note": "英文",
+   "cjk": 0,
+   "words": 38029
+  },
+  {
+   "id": "02",
+   "title": "约翰逊：莎士比亚集序（Preface to Shakespeare）",
+   "status": "已获取",
+   "file": "text/02_约翰逊：莎士比亚集序（Preface_to_Shakespeare）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/5429",
+   "note": "英文",
+   "cjk": 0,
+   "words": 22329
+  },
+  {
+   "id": "03",
+   "title": "约翰逊：人类愿望的虚妄（The Vanity of Human Wishes）",
+   "status": "已获取",
+   "file": "text/03_约翰逊：人类愿望的虚妄（The_Vanity_of_Human_Wishes）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/13350",
+   "note": "英诗",
+   "cjk": 0,
+   "words": 8715
+  },
+  {
+   "id": "04",
+   "title": "约翰逊：诗人传（Lives of the English Poets）",
+   "status": "已获取",
+   "file": "text/04_约翰逊：诗人传（Lives_of_the_English_Poets）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/4678",
+   "note": "英文",
+   "cjk": 0,
+   "words": 54829
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "75. 塞缪尔·约翰逊 《人类愿望的虚妄》词典《拉塞拉斯》《诗人传》",
+  "dir": "07_艾德勒书单/075_塞缪尔·约翰逊_人类愿望的虚妄词典拉塞拉斯·诗人传",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 652,
+    "fm": {
+     "title": "约翰逊：拉塞拉斯（Rasselas, Prince of Abyssinia）",
+     "author": "塞缪尔·约翰逊",
+     "edition": "Project Gutenberg #652",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #652；作者 1784 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 5429,
+    "fm": {
+     "title": "约翰逊：莎士比亚集序（Preface to Shakespeare）",
+     "author": "塞缪尔·约翰逊",
+     "edition": "Project Gutenberg #5429",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #5429；作者 1784 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "gutenberg",
+    "ebook": 13350,
+    "fm": {
+     "title": "约翰逊：人类愿望的虚妄（The Vanity of Human Wishes）",
+     "author": "塞缪尔·约翰逊",
+     "edition": "Project Gutenberg #13350",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #13350；作者 1784 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英诗"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "gutenberg",
+    "ebook": 4678,
+    "fm": {
+     "title": "约翰逊：诗人传（Lives of the English Poets）",
+     "author": "塞缪尔·约翰逊",
+     "edition": "Project Gutenberg #4678",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #4678；作者 1784 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   }
+  ]
+ }
+}

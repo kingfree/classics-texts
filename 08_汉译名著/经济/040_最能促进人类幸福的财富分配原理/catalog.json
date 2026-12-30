@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "40. [英] 威廉·汤普逊 最能促进人类幸福的财富分配原理",
+ "dir": "08_汉译名著/经济/040_最能促进人类幸福的财富分配原理",
+ "texts": [
+  {
+   "id": "01",
+   "title": "威廉·汤普逊：最能促进人类幸福的财富分配原理（An Inquiry into the Principles of the Distribution of Wealth Most Conducive to Human Happiness，英文原著）",
+   "status": "已获取",
+   "file": "text/01_威廉·汤普逊：最能促进人类幸福的财富分配原理（An_Inquiry_into_the_Principles_of_the_Distribution_of_Wealth_Most_Conducive_to_Human_Happiness，英文原著）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/inquiryintoprinc00thomuoft/inquiryintoprinc00thomuoft_djvu.txt",
+   "note": "英文原著",
+   "cjk": 0,
+   "words": 283573
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "40. [英] 威廉·汤普逊 最能促进人类幸福的财富分配原理",
+  "dir": "08_汉译名著/经济/040_最能促进人类幸福的财富分配原理",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/inquiryintoprinc00thomuoft/inquiryintoprinc00thomuoft_djvu.txt",
+    "fmt": "txt",
+    "name": "inquiryintoprinc00thomuoft",
+    "fm": {
+     "title": "威廉·汤普逊：最能促进人类幸福的财富分配原理（An Inquiry into the Principles of the Distribution of Wealth Most Conducive to Human Happiness，英文原著）",
+     "author": "威廉·汤普逊",
+     "edition": "1824 年初版（archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（作者 1833 年卒；1824 年初版，美国出版满 95 年）",
+     "note": "英文原著"
+    },
+    "path": "（本地源件，未随库发布）"
+   }
+  ]
+ }
+}

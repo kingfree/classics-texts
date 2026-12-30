@@ -1,0 +1,89 @@
+{
+ "stream": "08_汉译名著",
+ "book": "127. [西班牙] 贝尔纳尔·迪亚斯·德尔· 征服新西班牙信史 ( 上下册 )",
+ "dir": "08_汉译名著/历史地理/127_征服新西班牙信史(上下册)",
+ "texts": [
+  {
+   "id": "01",
+   "title": "征服新西班牙信史 卷一（Verdadera historia de los sucesos de la conquista de la Nueva-España, 1 de 3）",
+   "status": "已获取",
+   "file": "text/01_征服新西班牙信史_卷一（Verdadera_historia_de_los_sucesos_de_la_conquista_de_la_Nueva-España,_1_de_3）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/64945",
+   "note": "西班牙文原文",
+   "cjk": 0,
+   "words": 131494
+  },
+  {
+   "id": "02",
+   "title": "征服新西班牙信史 卷二（Verdadera historia de los sucesos de la conquista de la Nueva-España, 2 de 3）",
+   "status": "已获取",
+   "file": "text/02_征服新西班牙信史_卷二（Verdadera_historia_de_los_sucesos_de_la_conquista_de_la_Nueva-España,_2_de_3）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/64946",
+   "note": "西班牙文原文",
+   "cjk": 0,
+   "words": 141511
+  },
+  {
+   "id": "03",
+   "title": "征服新西班牙信史 卷三（Verdadera historia de los sucesos de la conquista de la Nueva-España, 3 de 3）",
+   "status": "已获取",
+   "file": "text/03_征服新西班牙信史_卷三（Verdadera_historia_de_los_sucesos_de_la_conquista_de_la_Nueva-España,_3_de_3）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/64947",
+   "note": "西班牙文原文",
+   "cjk": 0,
+   "words": 103052
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "127. [西班牙] 贝尔纳尔·迪亚斯·德尔· 征服新西班牙信史 ( 上下册 )",
+  "dir": "08_汉译名著/历史地理/127_征服新西班牙信史(上下册)",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 64945,
+    "fm": {
+     "title": "征服新西班牙信史 卷一（Verdadera historia de los sucesos de la conquista de la Nueva-España, 1 de 3）",
+     "author": "[西班牙] 贝尔纳尔·迪亚斯·德尔·",
+     "edition": "西班牙文原文，Project Gutenberg #64945",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg 电子本，开放获取；作者 1584 年卒，逝世满 70 年（英/欧/日）；译本/版本为 20 世纪 20 年代及以前出版，美国出版满 95 年）",
+     "note": "西班牙文原文"
+    },
+    "note": "西班牙文原文"
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 64946,
+    "fm": {
+     "title": "征服新西班牙信史 卷二（Verdadera historia de los sucesos de la conquista de la Nueva-España, 2 de 3）",
+     "author": "[西班牙] 贝尔纳尔·迪亚斯·德尔·",
+     "edition": "西班牙文原文，Project Gutenberg #64946",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg 电子本，开放获取；作者 1584 年卒，逝世满 70 年（英/欧/日）；译本/版本为 20 世纪 20 年代及以前出版，美国出版满 95 年）",
+     "note": "西班牙文原文"
+    },
+    "note": "西班牙文原文"
+   },
+   {
+    "id": "03",
+    "kind": "gutenberg",
+    "ebook": 64947,
+    "fm": {
+     "title": "征服新西班牙信史 卷三（Verdadera historia de los sucesos de la conquista de la Nueva-España, 3 de 3）",
+     "author": "[西班牙] 贝尔纳尔·迪亚斯·德尔·",
+     "edition": "西班牙文原文，Project Gutenberg #64947",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg 电子本，开放获取；作者 1584 年卒，逝世满 70 年（英/欧/日）；译本/版本为 20 世纪 20 年代及以前出版，美国出版满 95 年）",
+     "note": "西班牙文原文"
+    },
+    "note": "西班牙文原文"
+   }
+  ]
+ }
+}

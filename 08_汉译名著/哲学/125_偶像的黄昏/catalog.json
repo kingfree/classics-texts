@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "125. [德] 尼采 偶像的黄昏",
+ "dir": "08_汉译名著/哲学/125_偶像的黄昏",
+ "texts": [
+  {
+   "id": "01",
+   "title": "尼采：偶像的黄昏（The Twilight of the Idols，英译；合刊附《敌基督者》）",
+   "status": "已获取",
+   "file": "text/01_尼采：偶像的黄昏（The_Twilight_of_the_Idols，英译；合刊附《敌基督者》）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/52263",
+   "note": "英译（合刊）",
+   "cjk": 0,
+   "words": 71384
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "125. [德] 尼采 偶像的黄昏",
+  "dir": "08_汉译名著/哲学/125_偶像的黄昏",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 52263,
+    "fm": {
+     "title": "尼采：偶像的黄昏（The Twilight of the Idols，英译；合刊附《敌基督者》）",
+     "author": "尼采",
+     "edition": "Project Gutenberg #52263",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #52263；作者 1900 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 30 年代及以前出版），美国出版满 95 年）",
+     "note": "英译（合刊）"
+    }
+   }
+  ]
+ }
+}

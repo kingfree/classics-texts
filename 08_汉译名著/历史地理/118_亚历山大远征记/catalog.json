@@ -1,0 +1,39 @@
+{
+ "stream": "08_汉译名著",
+ "book": "118. [古希腊] 阿里安 亚历山大远征记",
+ "dir": "08_汉译名著/历史地理/118_亚历山大远征记",
+ "texts": [
+  {
+   "id": "01",
+   "title": "亚历山大远征记（The Anabasis of Alexander）",
+   "status": "已获取",
+   "file": "text/01_亚历山大远征记（The_Anabasis_of_Alexander）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/46976",
+   "note": "英译全本",
+   "cjk": 0,
+   "words": 142398
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "118. [古希腊] 阿里安 亚历山大远征记",
+  "dir": "08_汉译名著/历史地理/118_亚历山大远征记",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 46976,
+    "fm": {
+     "title": "亚历山大远征记（The Anabasis of Alexander）",
+     "author": "[古希腊] 阿里安",
+     "edition": "英译（E. J. Chinnock 译，1884），Project Gutenberg #46976",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg 电子本，开放获取；作者 180 年卒，逝世满 70 年（英/欧/日）；译本/版本为 20 世纪 20 年代及以前出版，美国出版满 95 年）",
+     "note": "英译全本"
+    },
+    "note": "英译全本"
+   }
+  ]
+ }
+}

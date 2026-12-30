@@ -1,0 +1,4 @@
+﻿id,书目条目,获取状态,文本文件,来源,汉字数,英文词数,备注
+"01","斯宾塞：仙后 卷一至三（Spenser's Faerie Queene, Vol. 1 of 2: Books I-III）","已获取","text/01_斯宾塞：仙后_卷一至三（Spenser's_Faerie_Queene,_Vol._1_of_2__Books_I-III）.md","Project Gutenberg","0","154390","英诗"
+"02","斯宾塞：仙后 卷四至七（Spenser's Faerie Queene, Vol. 2 of 2: Books IV-VII）","已获取","text/02_斯宾塞：仙后_卷四至七（Spenser's_Faerie_Queene,_Vol._2_of_2__Books_IV-VII）.md","Project Gutenberg","0","153100","英诗"
+"03","斯宾塞 《祝婚歌》《仙后》（未获取部分）","未获取（《祝婚词》Gutenberg 未检出）","","Project Gutenberg","0","0","Gutenberg（Epithalamion Spenser 无结果）；已抓《仙后》全七卷"

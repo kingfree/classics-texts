@@ -1,0 +1,62 @@
+{
+ "stream": "05_日本",
+ "book": "人间失格",
+ "dir": "05_日本/人间失格",
+ "texts": [
+  {
+   "id": "01",
+   "title": "人間失格（新字新仮名）",
+   "status": "已获取",
+   "file": "text/01_人間失格（新字新仮名）.md",
+   "source": "青空文庫",
+   "url": "https://www.aozora.gr.jp/cards/000035/files/301_14912.html",
+   "note": "底本：「人間失格」新潮文庫、新潮社、1952（昭和27）年10月30日、1985（昭和60）年1月30日100刷改版。初出「展望」1948年6～8月号。振假名は除去。",
+   "cjk": 18589,
+   "words": 5
+  },
+  {
+   "id": "02",
+   "title": "No Longer Human（英译）",
+   "status": "未下载（版权保护）",
+   "file": "",
+   "source": "New Directions, 1958",
+   "note": "Keene 译本 1958 年出版，译者 2019 年去世，仍在保护期。",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "05_日本",
+  "book": "人间失格",
+  "dir": "05_日本/人间失格",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "aozora",
+    "encoding": "ShiftJIS",
+    "name": "aozora_000301",
+    "fm": {
+     "title": "人間失格（新字新仮名）",
+     "author": "太宰治",
+     "edition": "青空文庫入力（底本：新潮文庫）",
+     "source": "青空文庫",
+     "license": "青空文庫（著作権消滅・自由に利用可）",
+     "note": "底本：「人間失格」新潮文庫、新潮社、1952（昭和27）年10月30日、1985（昭和60）年1月30日100刷改版。初出「展望」1948年6～8月号。振假名は除去。"
+    },
+    "url": "https://www.aozora.gr.jp/cards/000035/files/301_14912.html"
+   },
+   {
+    "id": "02",
+    "kind": "manual",
+    "status": "未下载（版权保护）",
+    "fm": {
+     "title": "No Longer Human（英译）",
+     "author": "太宰治 著／Donald Keene 译",
+     "source": "New Directions, 1958",
+     "license": "版权保护"
+    },
+    "note": "Keene 译本 1958 年出版，译者 2019 年去世，仍在保护期。"
+   }
+  ]
+ }
+}

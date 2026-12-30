@@ -1,0 +1,138 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "审判",
+ "dir": "03_希腊罗马基督教/审判",
+ "texts": [
+  {
+   "id": "01",
+   "title": "Der Prozess（德文原文，1925）",
+   "status": "已获取",
+   "file": "text/01_Der_Prozess（德文原文，1925）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/69327",
+   "note": "长篇小说德文原文；据 1925 年初版，末章未完成",
+   "cjk": 0,
+   "words": 80048
+  },
+  {
+   "id": "02",
+   "title": "The Trial（Willa & Edwin Muir 英译本，1935）",
+   "status": "已获取",
+   "file": "text/02_The_Trial（Willa_&_Edwin_Muir_英译本，1935）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/the-trial/the-trial_djvu.txt",
+   "note": "Muir 夫妇经典英译全本（OCR 已去除站点页脚）；archive.org 公开存本，无借阅限制",
+   "cjk": 0,
+   "words": 86865
+  },
+  {
+   "id": "03",
+   "title": "El proceso（西班牙文译本，1925）",
+   "status": "已获取",
+   "file": "text/03_El_proceso（西班牙文译本，1925）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/cache/epub/77334/pg77334.txt",
+   "note": "1925 年布宜诺斯艾利斯西文旧译，含未完成章节与手稿片段；附 PG 转写者注释",
+   "cjk": 0,
+   "words": 86302
+  },
+  {
+   "id": "04",
+   "title": "现代英译《The Trial》（David Wyllie 译，2005）",
+   "status": "未下载（版权保护）",
+   "file": "",
+   "source": "Project Gutenberg #7849",
+   "note": "2005 年新译，译者仍在版权保护期；与 Muir 经典旧译不同，仅登记未下载",
+   "cjk": 0,
+   "words": 0
+  },
+  {
+   "id": "05",
+   "title": "现代中文译本《审判》",
+   "status": "未下载（版权保护）",
+   "file": "",
+   "source": "—",
+   "note": "现代中文全译本（多家出版社）登记未下载",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "审判",
+  "dir": "03_希腊罗马基督教/审判",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 69327,
+    "fm": {
+     "title": "Der Prozess（德文原文，1925）",
+     "author": "弗兰茨·卡夫卡（Franz Kafka, 1883–1924）",
+     "edition": "Berlin: Die Schmiede, 1925（Max Brod 编订）；Project Gutenberg #69327",
+     "source": "Project Gutenberg",
+     "license": "公有领域（作者 1924 年卒，生命+70 年保护期已于 1994 年底届满；美国 1925 年出版满 95 年，2021 年起 PD）",
+     "note": "长篇小说德文原文；据 1925 年初版，末章未完成"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "txt",
+    "path": "03_希腊罗马基督教/审判/sources/kafka_the_trial_muir_en.txt",
+    "url": "https://archive.org/download/the-trial/the-trial_djvu.txt",
+    "name": "kafka_the_trial_muir_en",
+    "fm": {
+     "title": "The Trial（Willa & Edwin Muir 英译本，1935）",
+     "author": "弗兰茨·卡夫卡；Willa Muir、Edwin Muir 译",
+     "edition": "London: Martin Secker, 1935；archive.org 公开文本（Planet eBook 转录）",
+     "source": "archive.org",
+     "license": "经典旧译（1935）；作者 1924 年卒（公有领域）；译者 Muir 夫妇 1959/1970 年卒——中国 50 年规则已届满，英/欧 70 年至 2030/2041，美国 95 年规则至 2030 年底（按法域区分，已如实标注）",
+     "note": "Muir 夫妇经典英译全本（OCR 已去除站点页脚）；archive.org 公开存本，无借阅限制"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "txt",
+    "path": "03_希腊罗马基督教/审判/sources/kafka_el_proceso_es.txt",
+    "url": "https://www.gutenberg.org/cache/epub/77334/pg77334.txt",
+    "name": "kafka_el_proceso_es",
+    "fm": {
+     "title": "El proceso（西班牙文译本，1925）",
+     "author": "弗兰茨·卡夫卡；西班牙文佚名译",
+     "edition": "Buenos Aires: El Cid, 1925（Project Gutenberg #77334 据 El Cid Editor 电子版转录）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #77334 标注 Public domain in the USA；原出版 1925 年）",
+     "note": "1925 年布宜诺斯艾利斯西文旧译，含未完成章节与手稿片段；附 PG 转写者注释"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "manual",
+    "status": "未下载（版权保护）",
+    "fm": {
+     "title": "现代英译《The Trial》（David Wyllie 译，2005）",
+     "author": "弗兰茨·卡夫卡；David Wyllie 译",
+     "edition": "",
+     "source": "Project Gutenberg #7849",
+     "license": "未下载：现代译本版权保留（PG #7849 标注 Copyrighted）",
+     "note": "2005 年新译，译者仍在版权保护期；与 Muir 经典旧译不同，仅登记未下载"
+    },
+    "note": "2005 年新译，译者仍在版权保护期；与 Muir 经典旧译不同，仅登记未下载"
+   },
+   {
+    "id": "05",
+    "kind": "manual",
+    "status": "未下载（版权保护）",
+    "fm": {
+     "title": "现代中文译本《审判》",
+     "author": "弗兰茨·卡夫卡",
+     "edition": "",
+     "source": "—",
+     "license": "未下载：现代中译本受版权保护（作者虽已进入公有领域，但 20 世纪下半叶以来中译本及译注仍在保护期）",
+     "note": "现代中文全译本（多家出版社）登记未下载"
+    },
+    "note": "现代中文全译本（多家出版社）登记未下载"
+   }
+  ]
+ }
+}

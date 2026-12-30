@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "20. [英] 约翰·洛克 论降低利息和提高货币价值",
+ "dir": "08_汉译名著/经济/020_论降低利息和提高货币价值",
+ "texts": [
+  {
+   "id": "01",
+   "title": "洛克：论降低利息和提高货币价值（Some Considerations of the Consequences of the Lowering of Interest, and Raising the Value of Money，英文原著）",
+   "status": "已获取",
+   "file": "text/01_洛克：论降低利息和提高货币价值（Some_Considerations_of_the_Consequences_of_the_Lowering_of_Interest,_and_Raising_the_Value_of_Money，英文原著）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/bub_gb_R35M9SGRwQgC/bub_gb_R35M9SGRwQgC_djvu.txt",
+   "note": "英文原著",
+   "cjk": 0,
+   "words": 42506
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "20. [英] 约翰·洛克 论降低利息和提高货币价值",
+  "dir": "08_汉译名著/经济/020_论降低利息和提高货币价值",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/bub_gb_R35M9SGRwQgC/bub_gb_R35M9SGRwQgC_djvu.txt",
+    "fmt": "txt",
+    "name": "bub_gb_R35M9SGRwQgC",
+    "fm": {
+     "title": "洛克：论降低利息和提高货币价值（Some Considerations of the Consequences of the Lowering of Interest, and Raising the Value of Money，英文原著）",
+     "author": "约翰·洛克",
+     "edition": "1692 年初版（archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（作者 1704 年卒；1691/1692 年出版，美国出版满 95 年）",
+     "note": "英文原著"
+    },
+    "path": "（本地源件，未随库发布）"
+   }
+  ]
+ }
+}

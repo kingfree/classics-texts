@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "143. [法] 拉·梅特里 人是机器",
+ "dir": "08_汉译名著/哲学/143_人是机器",
+ "texts": [
+  {
+   "id": "01",
+   "title": "拉美特利：人是机器（Man a Machine，英译）",
+   "status": "已获取",
+   "file": "text/01_拉美特利：人是机器（Man_a_Machine，英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/52090",
+   "note": "英译",
+   "cjk": 0,
+   "words": 57135
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "143. [法] 拉·梅特里 人是机器",
+  "dir": "08_汉译名著/哲学/143_人是机器",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 52090,
+    "fm": {
+     "title": "拉美特利：人是机器（Man a Machine，英译）",
+     "author": "拉美特利",
+     "edition": "Project Gutenberg #52090",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #52090；作者 1751 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 30 年代及以前出版），美国出版满 95 年）",
+     "note": "英译"
+    }
+   }
+  ]
+ }
+}

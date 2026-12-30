@@ -1,0 +1,110 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "政府论下篇",
+ "dir": "03_希腊罗马基督教/政府论下篇",
+ "texts": [
+  {
+   "id": 7370,
+   "title": "政府论下篇（Second Treatise of Government）",
+   "status": "已获取",
+   "file": "text/7370_政府论下篇（Second_Treatise_of_Government）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/7370",
+   "note": "第二篇论文全文（论政府之真正起源、范围与目的）",
+   "cjk": 0,
+   "words": 56353
+  },
+  {
+   "id": "02",
+   "title": "政府论两篇（Two Treatises of Government，1821 年英文版）",
+   "status": "已获取",
+   "file": "text/02_政府论两篇（Two_Treatises_of_Government，1821_年英文版）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/twotreatisesofg00lockuoft/twotreatisesofg00lockuoft_djvu.txt",
+   "note": "含上篇与下篇；OCR 纯文本",
+   "cjk": 0,
+   "words": 106022
+  },
+  {
+   "id": "03",
+   "title": "政府论两篇（Two Treatises of Government，1698 年印本）",
+   "status": "已获取",
+   "file": "text/03_政府论两篇（Two_Treatises_of_Government，1698_年印本）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/bim_early-english-books-1641-1700_two-treatises-of-governm_locke-john_1698/bim_early-english-books-1641-1700_two-treatises-of-governm_locke-john_1698_djvu.txt",
+   "note": "早期英文印本 OCR 纯文本（旧拼写）",
+   "cjk": 0,
+   "words": 115135
+  },
+  {
+   "id": "04",
+   "title": "政府论现代校注本与中译本（Laslett 剑桥校勘本、叶启芳等中译）",
+   "status": "未下载（现代版权译本，版权保护）",
+   "file": "",
+   "source": "Cambridge / 商务印书馆等",
+   "note": "现代版权译本，仅登记未下载",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "政府论下篇",
+  "dir": "03_希腊罗马基督教/政府论下篇",
+  "texts": [
+   {
+    "id": 7370,
+    "kind": "gutenberg",
+    "ebook": 7370,
+    "fm": {
+     "title": "政府论下篇（Second Treatise of Government）",
+     "author": "洛克",
+     "edition": "Project Gutenberg #7370",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #7370，1689/1690 年英文原本）",
+     "note": "第二篇论文全文（论政府之真正起源、范围与目的）"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "url",
+    "url": "https://archive.org/download/twotreatisesofg00lockuoft/twotreatisesofg00lockuoft_djvu.txt",
+    "fmt": "txt",
+    "name": "locke_two_treatises_1821",
+    "fm": {
+     "title": "政府论两篇（Two Treatises of Government，1821 年英文版）",
+     "author": "洛克",
+     "edition": "1821 年英文版",
+     "source": "archive.org",
+     "license": "公有领域（archive.org 扫描本，1821）",
+     "note": "含上篇与下篇；OCR 纯文本"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "url",
+    "url": "https://archive.org/download/bim_early-english-books-1641-1700_two-treatises-of-governm_locke-john_1698/bim_early-english-books-1641-1700_two-treatises-of-governm_locke-john_1698_djvu.txt",
+    "fmt": "txt",
+    "name": "locke_two_treatises_1698",
+    "fm": {
+     "title": "政府论两篇（Two Treatises of Government，1698 年印本）",
+     "author": "洛克",
+     "edition": "1698 年伦敦印本（初版 1690）",
+     "source": "archive.org",
+     "license": "公有领域（archive.org 扫描本，1698 年印本）",
+     "note": "早期英文印本 OCR 纯文本（旧拼写）"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "manual",
+    "status": "未下载（现代版权译本，版权保护）",
+    "fm": {
+     "title": "政府论现代校注本与中译本（Laslett 剑桥校勘本、叶启芳等中译）",
+     "source": "Cambridge / 商务印书馆等"
+    },
+    "note": "现代版权译本，仅登记未下载"
+   }
+  ]
+ }
+}

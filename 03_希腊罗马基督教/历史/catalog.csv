@@ -1,0 +1,4 @@
+﻿id,书目条目,获取状态,文本文件,来源,汉字数,英文词数,备注
+"01","历史（G. C. Macaulay 译本，卷一）","已获取","text/01_历史（G._C._Macaulay_译本，卷一）.md","Project Gutenberg","0","159722","卷一至卷四（原书 9 卷），共 2 册"
+"02","历史（G. C. Macaulay 译本，卷二）","已获取","text/02_历史（G._C._Macaulay_译本，卷二）.md","Project Gutenberg","0","145600","卷五至卷九，续册"
+"03","历史（Herodoti Historiarum Libri IX，拉丁文）","已获取","text/03_历史（Herodoti_Historiarum_Libri_IX，拉丁文）.md","Project Gutenberg","0","187176","拉丁文九卷本，附拉丁注疏"

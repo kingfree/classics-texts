@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "18. [英] 休谟 道德原则研究",
+ "dir": "08_汉译名著/哲学/018_道德原则研究",
+ "texts": [
+  {
+   "id": "01",
+   "title": "休谟：道德原则研究（An Enquiry Concerning the Principles of Morals，英译）",
+   "status": "已获取",
+   "file": "text/01_休谟：道德原则研究（An_Enquiry_Concerning_the_Principles_of_Morals，英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/4320",
+   "note": "英文原著",
+   "cjk": 0,
+   "words": 48197
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "18. [英] 休谟 道德原则研究",
+  "dir": "08_汉译名著/哲学/018_道德原则研究",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 4320,
+    "fm": {
+     "title": "休谟：道德原则研究（An Enquiry Concerning the Principles of Morals，英译）",
+     "author": "休谟",
+     "edition": "Project Gutenberg #4320",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #4320；作者 1776 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 30 年代及以前出版），美国出版满 95 年）",
+     "note": "英文原著"
+    }
+   }
+  ]
+ }
+}

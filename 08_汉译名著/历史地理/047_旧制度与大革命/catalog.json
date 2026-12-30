@@ -1,0 +1,39 @@
+{
+ "stream": "08_汉译名著",
+ "book": "47. [法] 托克维尔 旧制度与大革命",
+ "dir": "08_汉译名著/历史地理/047_旧制度与大革命",
+ "texts": [
+  {
+   "id": "01",
+   "title": "旧制度与大革命（L'Ancien Régime et la Révolution）",
+   "status": "已获取",
+   "file": "text/01_旧制度与大革命（L'Ancien_Régime_et_la_Révolution）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/54339",
+   "note": "法文原文",
+   "cjk": 0,
+   "words": 114331
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "47. [法] 托克维尔 旧制度与大革命",
+  "dir": "08_汉译名著/历史地理/047_旧制度与大革命",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 54339,
+    "fm": {
+     "title": "旧制度与大革命（L'Ancien Régime et la Révolution）",
+     "author": "[法] 托克维尔",
+     "edition": "法文原文（1856 年初版），Project Gutenberg #54339",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg 电子本，开放获取；作者 1859 年卒，逝世满 70 年（英/欧/日）；译本/版本为 20 世纪 20 年代及以前出版，美国出版满 95 年）",
+     "note": "法文原文"
+    },
+    "note": "法文原文"
+   }
+  ]
+ }
+}

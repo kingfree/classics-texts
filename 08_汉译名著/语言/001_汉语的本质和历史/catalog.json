@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "1. [瑞典] 高本汉 汉语的本质和历史",
+ "dir": "08_汉译名著/语言/001_汉语的本质和历史",
+ "texts": [
+  {
+   "id": "01",
+   "title": "高本汉：汉语的本质和历史（Sound and Symbol in Chinese，英文原著）",
+   "status": "已获取",
+   "file": "text/01_高本汉：汉语的本质和历史（Sound_and_Symbol_in_Chinese，英文原著）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/in.ernet.dli.2015.530083/2015.530083.sound-and_djvu.txt",
+   "note": "英文原著",
+   "cjk": 0,
+   "words": 35917
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "1. [瑞典] 高本汉 汉语的本质和历史",
+  "dir": "08_汉译名著/语言/001_汉语的本质和历史",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/in.ernet.dli.2015.530083/2015.530083.sound-and_djvu.txt",
+    "fmt": "txt",
+    "name": "in.ernet.dli.2015.530083",
+    "fm": {
+     "title": "高本汉：汉语的本质和历史（Sound and Symbol in Chinese，英文原著）",
+     "author": "高本汉",
+     "edition": "1923 年英文初版（archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（1923 年英文初版，美国出版满 95 年（2019 年起）；作者 1978 年卒，英/欧未满 70 年，本地自用）",
+     "note": "英文原著"
+    },
+    "path": "（本地源件，未随库发布）"
+   }
+  ]
+ }
+}

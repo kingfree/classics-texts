@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "10. [法] 约瑟夫·房德里耶斯 语言",
+ "dir": "08_汉译名著/语言/010_语言",
+ "texts": [
+  {
+   "id": "01",
+   "title": "房德里耶斯：语言——历史语言学导论（Le langage: introduction linguistique à l'histoire，法文原文）",
+   "status": "已获取",
+   "file": "text/01_房德里耶斯：语言——历史语言学导论（Le_langage__introduction_linguistique_à_l'histoire，法文原文）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/lelangageintrodu00venduoft/lelangageintrodu00venduoft_djvu.txt",
+   "note": "法文原文",
+   "cjk": 0,
+   "words": 157043
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "10. [法] 约瑟夫·房德里耶斯 语言",
+  "dir": "08_汉译名著/语言/010_语言",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/lelangageintrodu00venduoft/lelangageintrodu00venduoft_djvu.txt",
+    "fmt": "txt",
+    "name": "lelangageintrodu00venduoft",
+    "fm": {
+     "title": "房德里耶斯：语言——历史语言学导论（Le langage: introduction linguistique à l'histoire，法文原文）",
+     "author": "约瑟夫·房德里耶斯",
+     "edition": "1921 年初版（archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（1921 年初版，美国出版满 95 年（2017 年起）；作者 1965 年卒，英/欧未满 70 年，本地自用）",
+     "note": "法文原文"
+    },
+    "path": "（本地源件，未随库发布）"
+   }
+  ]
+ }
+}

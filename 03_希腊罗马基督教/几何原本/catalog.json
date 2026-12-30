@@ -1,0 +1,118 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "几何原本",
+ "dir": "03_希腊罗马基督教/几何原本",
+ "texts": [
+  {
+   "id": "01",
+   "title": "几何原本 前六卷（John Casey 注译本）",
+   "status": "已获取",
+   "file": "text/01_几何原本_前六卷（John_Casey_注译本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/cache/epub/21076/pg21076-images.html",
+   "note": "仅第 I–VI 卷（平面几何）；该 ebook 只提供 HTML，由 url/html 任务转换",
+   "cjk": 0,
+   "words": 90287
+  },
+  {
+   "id": "02",
+   "title": "几何原本 卷一（T. L. Heath 英译与注疏：导论及第 I–II 卷）",
+   "status": "已获取",
+   "file": "text/02_几何原本_卷一（T._L._Heath_英译与注疏：导论及第_I–II_卷）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/thirteenbookseu02heibgoog/thirteenbookseu02heibgoog_djvu.txt",
+   "note": "《The Thirteen Books of the Elements》Vol. I：导论 + 第 I–II 卷；OCR 纯文本",
+   "cjk": 0,
+   "words": 211923
+  },
+  {
+   "id": "03",
+   "title": "几何原本 卷二（T. L. Heath 英译与注疏：第 III–IX 卷）",
+   "status": "已获取",
+   "file": "text/03_几何原本_卷二（T._L._Heath_英译与注疏：第_III–IX_卷）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/thirteenbookseu00heibgoog/thirteenbookseu00heibgoog_djvu.txt",
+   "note": "《The Thirteen Books of the Elements》Vol. II：第 III–IX 卷；OCR 纯文本",
+   "cjk": 0,
+   "words": 162807
+  },
+  {
+   "id": "04",
+   "title": "几何原本 卷三（T. L. Heath 英译与注疏：第 X–XIII 卷及附录）",
+   "status": "已获取",
+   "file": "text/04_几何原本_卷三（T._L._Heath_英译与注疏：第_X–XIII_卷及附录）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/thirteenbookseu01heibgoog/thirteenbookseu01heibgoog_djvu.txt",
+   "note": "《The Thirteen Books of the Elements》Vol. III：第 X–XIII 卷 + 附录；OCR 纯文本",
+   "cjk": 0,
+   "words": 183490
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "几何原本",
+  "dir": "03_希腊罗马基督教/几何原本",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "url",
+    "url": "https://www.gutenberg.org/cache/epub/21076/pg21076-images.html",
+    "fmt": "html",
+    "name": "pg21076-images",
+    "fm": {
+     "title": "几何原本 前六卷（John Casey 注译本）",
+     "author": "欧几里得",
+     "edition": "Project Gutenberg #21076（1885，HTML 版）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #21076，John Casey 编注英译）",
+     "note": "仅第 I–VI 卷（平面几何）；该 ebook 只提供 HTML，由 url/html 任务转换"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "url",
+    "url": "https://archive.org/download/thirteenbookseu02heibgoog/thirteenbookseu02heibgoog_djvu.txt",
+    "fmt": "txt",
+    "name": "heath_euclid_vol1",
+    "fm": {
+     "title": "几何原本 卷一（T. L. Heath 英译与注疏：导论及第 I–II 卷）",
+     "author": "欧几里得",
+     "edition": "archive.org 扫描本（Cambridge University Press, 1908）",
+     "source": "archive.org",
+     "license": "公有领域（archive.org 扫描本，T. L. Heath 译注，1908）",
+     "note": "《The Thirteen Books of the Elements》Vol. I：导论 + 第 I–II 卷；OCR 纯文本"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "url",
+    "url": "https://archive.org/download/thirteenbookseu00heibgoog/thirteenbookseu00heibgoog_djvu.txt",
+    "fmt": "txt",
+    "name": "heath_euclid_vol2",
+    "fm": {
+     "title": "几何原本 卷二（T. L. Heath 英译与注疏：第 III–IX 卷）",
+     "author": "欧几里得",
+     "edition": "archive.org 扫描本（Cambridge University Press, 1908）",
+     "source": "archive.org",
+     "license": "公有领域（archive.org 扫描本，T. L. Heath 译注，1908）",
+     "note": "《The Thirteen Books of the Elements》Vol. II：第 III–IX 卷；OCR 纯文本"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "url",
+    "url": "https://archive.org/download/thirteenbookseu01heibgoog/thirteenbookseu01heibgoog_djvu.txt",
+    "fmt": "txt",
+    "name": "heath_euclid_vol3",
+    "fm": {
+     "title": "几何原本 卷三（T. L. Heath 英译与注疏：第 X–XIII 卷及附录）",
+     "author": "欧几里得",
+     "edition": "archive.org 扫描本（Cambridge University Press, 1908）",
+     "source": "archive.org",
+     "license": "公有领域（archive.org 扫描本，T. L. Heath 译注，1908）",
+     "note": "《The Thirteen Books of the Elements》Vol. III：第 X–XIII 卷 + 附录；OCR 纯文本"
+    }
+   }
+  ]
+ }
+}

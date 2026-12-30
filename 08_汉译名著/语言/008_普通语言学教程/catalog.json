@@ -1,0 +1,51 @@
+{
+ "stream": "08_汉译名著",
+ "book": "8. [瑞士] 费尔迪南·德·索绪尔 普通语言学教程",
+ "dir": "08_汉译名著/语言/008_普通语言学教程",
+ "texts": [
+  {
+   "id": "01",
+   "title": "索绪尔：普通语言学教程（Cours de linguistique générale，法文原文）",
+   "status": "已获取",
+   "file": "text/01_索绪尔：普通语言学教程（Cours_de_linguistique_générale，法文原文）.md",
+   "source": "维基文库（法语）",
+   "url": "https://fr.wikisource.org/wiki/Cours%20de%20linguistique%20g%C3%A9n%C3%A9rale",
+   "note": "法文原文；经 lib.mjs fetchJson + rateLimit(\"wikimedia\", 2000) 抓取",
+   "cjk": 0,
+   "words": 95383
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "8. [瑞士] 费尔迪南·德·索绪尔 普通语言学教程",
+  "dir": "08_汉译名著/语言/008_普通语言学教程",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "wikisource-batch",
+    "site": "fr.wikisource.org",
+    "rateMs": 2000,
+    "title": "Cours de linguistique générale",
+    "pages": [
+     "Cours de linguistique générale/Préface 1e ed",
+     "Cours de linguistique générale/Préface 2e ed",
+     "Cours de linguistique générale/Introduction",
+     "Cours de linguistique générale/Première partie",
+     "Cours de linguistique générale/Deuxième partie",
+     "Cours de linguistique générale/Troisième partie",
+     "Cours de linguistique générale/Quatrième partie",
+     "Cours de linguistique générale/Cinquième partie",
+     "Cours de linguistique générale/Appendice"
+    ],
+    "fm": {
+     "title": "索绪尔：普通语言学教程（Cours de linguistique générale，法文原文）",
+     "author": "费尔迪南·德·索绪尔",
+     "edition": "1916 年初版（fr.wikisource.org 据 1922 年第 2 版校本）",
+     "source": "维基文库（法语）",
+     "license": "公有领域（作者 1913 年卒，逝世满 70 年（英/欧/日）；1916 年初版，美国出版满 95 年；维基文库开放校对文本）",
+     "note": "法文原文；经 lib.mjs fetchJson + rateLimit(\"wikimedia\", 2000) 抓取"
+    }
+   }
+  ]
+ }
+}

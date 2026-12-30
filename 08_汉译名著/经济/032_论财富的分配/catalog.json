@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "32. [英] 拉姆塞 论财富的分配",
+ "dir": "08_汉译名著/经济/032_论财富的分配",
+ "texts": [
+  {
+   "id": "01",
+   "title": "拉姆塞：论财富的分配（An Essay on the Distribution of Wealth，英文原著）",
+   "status": "已获取",
+   "file": "text/01_拉姆塞：论财富的分配（An_Essay_on_the_Distribution_of_Wealth，英文原著）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/anessayondistri00ramsgoog/anessayondistri00ramsgoog_djvu.txt",
+   "note": "英文原著",
+   "cjk": 0,
+   "words": 134514
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "32. [英] 拉姆塞 论财富的分配",
+  "dir": "08_汉译名著/经济/032_论财富的分配",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/anessayondistri00ramsgoog/anessayondistri00ramsgoog_djvu.txt",
+    "fmt": "txt",
+    "name": "anessayondistri00ramsgoog",
+    "fm": {
+     "title": "拉姆塞：论财富的分配（An Essay on the Distribution of Wealth，英文原著）",
+     "author": "乔治·拉姆塞",
+     "edition": "1836 年初版（archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（作者 1871 年卒；1836 年初版，美国出版满 95 年）",
+     "note": "英文原著"
+    },
+    "path": "（本地源件，未随库发布）"
+   }
+  ]
+ }
+}

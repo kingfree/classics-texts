@@ -1,0 +1,57 @@
+MIT-NC 1.0 — MIT 许可附加非商业限制
+
+Copyright (c) 2026 kingfree 与《经典文本库》贡献者
+
+兹免费授予任何获得本作品及相关文档（"作品"）副本的人处理本作品的权利，
+包括但不限于使用、复制、修改、合并、发布、分发、再许可及/或出售副本的权利，
+但须遵守以下条件：
+
+1. 上述版权声明与本许可声明应包含在本作品的所有副本或重要部分中。
+
+2. 非商业限制：上述授权仅限非商业用途。未经著作权人事先书面许可，不得将本作品
+   或其任何部分、衍生作品用于任何商业目的，包括但不限于销售、收费授权、嵌入商业
+   产品或服务，以及以获取商业利益为目的的再分发。
+
+本作品按"原样"提供，不附带任何明示或暗示的担保，包括但不限于对适销性、特定用途
+适用性及非侵权性的担保。在任何情况下，作者或著作权人均不就因本作品、其使用或
+其他交易而产生的任何索赔、损害赔偿或其他责任承担责任，无论其基于合同、侵权或
+其他原因。
+
+────────────────────────────────────────────────────────────────────────
+
+MIT-NC 1.0 — MIT License with Non-Commercial Restriction
+
+Copyright (c) 2026 kingfree and the 经典文本库 contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this
+work and associated documentation files (the "Work"), to deal in the Work
+including without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Work, subject to the following
+conditions:
+
+1. The above copyright notice and this permission notice shall be included in all
+   copies or substantial portions of the Work.
+
+2. Non-Commercial Restriction: The rights granted above are granted only for
+   non-commercial purposes. Without prior written permission from the copyright
+   holders, the Work, any part of it, or any derivative work may not be used for
+   any commercial purpose, including but not limited to sale, paid licensing,
+   inclusion in commercial products or services, and redistribution for
+   commercial gain.
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE WORK OR THE USE OR OTHER DEALINGS IN THE WORK.
+
+────────────────────────────────────────────────────────────────────────
+
+补充说明
+
+* MIT-NC 不是 OSI 认定的开源许可：它在 MIT 之上附加了"仅限非商业用途"的限制。
+* 本许可适用于本仓库的**整理成果、目录、报告与脚本**。
+* 库内各文本本身的权利依其原始来源而定，逐条记录在每个文本的 front matter
+  `license` 字段，汇总见 NOTICE.md 与 catalog/许可清单.csv。MIT-NC 不覆盖、
+  也不改变各文本原有的许可条款。

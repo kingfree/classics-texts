@@ -1,0 +1,64 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "一九八四",
+ "dir": "03_希腊罗马基督教/一九八四",
+ "texts": [
+  {
+   "id": "01",
+   "title": "Nineteen Eighty-Four（英文原文，1949）",
+   "status": "已获取",
+   "file": "text/01_Nineteen_Eighty-Four（英文原文，1949）.md",
+   "source": "Faded Page（加拿大公有领域）",
+   "url": "https://www.fadedpage.com/books/20120511/20120511.txt",
+   "note": "长篇小说英文原文全本，含附录《新话原则》；据 1949 加拿大首版校对",
+   "cjk": 0,
+   "words": 103509
+  },
+  {
+   "id": "02",
+   "title": "现代中文译本《一九八四》",
+   "status": "未下载（版权保护）",
+   "file": "",
+   "source": "—",
+   "note": "现代中文全译本（如董乐山、刘绍铭等译本）登记未下载",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "一九八四",
+  "dir": "03_希腊罗马基督教/一九八四",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "path": "03_希腊罗马基督教/一九八四/sources/orwell_nineteen_eighty_four_en.txt",
+    "url": "https://www.fadedpage.com/books/20120511/20120511.txt",
+    "name": "orwell_nineteen_eighty_four_en",
+    "fm": {
+     "title": "Nineteen Eighty-Four（英文原文，1949）",
+     "author": "乔治·奥威尔（George Orwell, 1903–1950）",
+     "edition": "London: Secker & Warburg, 1949（加拿大首版 Toronto: S. J. Reginald Saunders, 1949）；Faded Page eBook #20120511（Distributed Proofreaders Canada）",
+     "source": "Faded Page（加拿大公有领域）",
+     "license": "公有领域（作者 1950 年卒；英/欧 70 年至 2020 年底，2021 起 PD；加/澳/中亦届满；美国 1949 年出版 95 年规则至 2044，尚未届满）",
+     "note": "长篇小说英文原文全本，含附录《新话原则》；据 1949 加拿大首版校对"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "manual",
+    "status": "未下载（版权保护）",
+    "fm": {
+     "title": "现代中文译本《一九八四》",
+     "author": "乔治·奥威尔",
+     "edition": "",
+     "source": "—",
+     "license": "未下载：现代中译本受版权保护",
+     "note": "现代中文全译本（如董乐山、刘绍铭等译本）登记未下载"
+    },
+    "note": "现代中文全译本（如董乐山、刘绍铭等译本）登记未下载"
+   }
+  ]
+ }
+}

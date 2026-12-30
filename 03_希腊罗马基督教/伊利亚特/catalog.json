@@ -1,0 +1,178 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "伊利亚特",
+ "dir": "03_希腊罗马基督教/伊利亚特",
+ "texts": [
+  {
+   "id": "01",
+   "title": "伊利亚特（Samuel Butler 散文译本）",
+   "status": "已获取",
+   "file": "text/01_伊利亚特（Samuel_Butler_散文译本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/2199",
+   "note": "散文体全译本，24 卷",
+   "cjk": 0,
+   "words": 153684
+  },
+  {
+   "id": "02",
+   "title": "伊利亚特（Lang–Leaf–Myers 散文译本）",
+   "status": "已获取",
+   "file": "text/02_伊利亚特（Lang–Leaf–Myers_散文译本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/3059",
+   "note": "1883 年散文译本，24 卷",
+   "cjk": 0,
+   "words": 158245
+  },
+  {
+   "id": "03",
+   "title": "伊利亚特（Alexander Pope 诗体译本）",
+   "status": "已获取",
+   "file": "text/03_伊利亚特（Alexander_Pope_诗体译本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/6130",
+   "note": "英雄双韵体诗译本，24 卷",
+   "cjk": 0,
+   "words": 194349
+  },
+  {
+   "id": "04",
+   "title": "伊利亚特（George Chapman 诗体译本）",
+   "status": "已获取",
+   "file": "text/04_伊利亚特（George_Chapman_诗体译本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/51355",
+   "note": "1611/1616 年文艺复兴英译，24 卷",
+   "cjk": 0,
+   "words": 180540
+  },
+  {
+   "id": "05",
+   "title": "伊利亚特（William Cowper 无韵诗译本）",
+   "status": "已获取",
+   "file": "text/05_伊利亚特（William_Cowper_无韵诗译本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/16452",
+   "note": "1791 年无韵诗译本，24 卷",
+   "cjk": 0,
+   "words": 175326
+  },
+  {
+   "id": "06",
+   "title": "伊利亚特（希腊文原文，Perseus 校本）",
+   "status": "已获取",
+   "file": "text/06_伊利亚特（希腊文原文，Perseus_校本）.md",
+   "source": "Perseus Digital Library",
+   "url": "",
+   "note": "24 卷希腊文原文；TEI XML 转为纯文本",
+   "cjk": 0,
+   "words": 1
+  },
+  {
+   "id": "07",
+   "title": "伊利亚特（Loeb Classical Library 新版 / Penguin Classics 等现代译本）",
+   "status": "未下载（现代版权译本，版权保护）",
+   "file": "",
+   "source": "Harvard University Press / Penguin",
+   "note": "现代版权译本（Loeb 新版、企鹅等），仅登记未下载",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "伊利亚特",
+  "dir": "03_希腊罗马基督教/伊利亚特",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 2199,
+    "fm": {
+     "title": "伊利亚特（Samuel Butler 散文译本）",
+     "author": "荷马",
+     "edition": "Project Gutenberg #2199",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #2199，Samuel Butler 译）",
+     "note": "散文体全译本，24 卷"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 3059,
+    "fm": {
+     "title": "伊利亚特（Lang–Leaf–Myers 散文译本）",
+     "author": "荷马",
+     "edition": "Project Gutenberg #3059",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #3059，Andrew Lang、Walter Leaf、Ernest Myers 译）",
+     "note": "1883 年散文译本，24 卷"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "gutenberg",
+    "ebook": 6130,
+    "fm": {
+     "title": "伊利亚特（Alexander Pope 诗体译本）",
+     "author": "荷马",
+     "edition": "Project Gutenberg #6130",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #6130，Alexander Pope 译）",
+     "note": "英雄双韵体诗译本，24 卷"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "gutenberg",
+    "ebook": 51355,
+    "fm": {
+     "title": "伊利亚特（George Chapman 诗体译本）",
+     "author": "荷马",
+     "edition": "Project Gutenberg #51355",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #51355，George Chapman 译）",
+     "note": "1611/1616 年文艺复兴英译，24 卷"
+    }
+   },
+   {
+    "id": "05",
+    "kind": "gutenberg",
+    "ebook": 16452,
+    "fm": {
+     "title": "伊利亚特（William Cowper 无韵诗译本）",
+     "author": "荷马",
+     "edition": "Project Gutenberg #16452",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #16452，William Cowper 译）",
+     "note": "1791 年无韵诗译本，24 卷"
+    }
+   },
+   {
+    "id": "06",
+    "kind": "txt",
+    "path": "03_希腊罗马基督教/伊利亚特/sources/perseus_iliad_grc.txt",
+    "fm": {
+     "title": "伊利亚特（希腊文原文，Perseus 校本）",
+     "author": "荷马",
+     "edition": "Perseus Digital Library（canonical-greekLit: tlg0012.tlg001）",
+     "source": "Perseus Digital Library",
+     "license": "CC BY-SA 3.0（Perseus Digital Library，古希腊文校本）",
+     "note": "24 卷希腊文原文；TEI XML 转为纯文本"
+    }
+   },
+   {
+    "id": "07",
+    "kind": "manual",
+    "status": "未下载（现代版权译本，版权保护）",
+    "fm": {
+     "title": "伊利亚特（Loeb Classical Library 新版 / Penguin Classics 等现代译本）",
+     "source": "Harvard University Press / Penguin"
+    },
+    "note": "现代版权译本（Loeb 新版、企鹅等），仅登记未下载"
+   }
+  ]
+ }
+}

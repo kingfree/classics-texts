@@ -1,0 +1,600 @@
+{
+  "generated": "2026-12-30",
+  "counts": {
+    "total": 32,
+    "obtained": 14,
+    "substitute": 5,
+    "notDownloaded": 13,
+    "modernCopyrighted": 11,
+    "textFiles": 27
+  },
+  "bibliography": [
+    {
+      "id": "EX-01",
+      "cat": "出土文献",
+      "title": "池田知久《郭店楚简〈老子〉新研究》",
+      "status": "未下载（现代专著，版权保护）",
+      "files": "替代文本：01_郭店楚簡老子_釋文_CC0.md；02_郭店楚簡老子_張光裕2001研究_文字層.md",
+      "source": "",
+      "note": "原书为现代译注专著，未找到开放合法全文；郭店简原文已收。"
+    },
+    {
+      "id": "EX-02",
+      "cat": "出土文献",
+      "title": "高明校注《帛书老子校注》",
+      "status": "未下载（现代专著，版权保护）",
+      "files": "替代文本：03–08（帛书甲、乙本释文；校勘版；汇校版）",
+      "source": "",
+      "note": "原书为现代校注专著；马王堆帛书原文及校勘文本已收。"
+    },
+    {
+      "id": "EX-03",
+      "cat": "出土文献",
+      "title": "吴文文《北大汉简老子译注》（中华书局）",
+      "status": "未下载（现代专著，版权保护）",
+      "files": "替代文本：09_北大漢簡老子_釋文_CC0.md",
+      "source": "",
+      "note": "原书为现代译注；北大汉简老子释文已收（CC0 四种原文表）。"
+    },
+    {
+      "id": "CH-01",
+      "cat": "传世本",
+      "title": "楼宇烈校释《老子道德经注校释》（中华书局新编诸子集成）",
+      "status": "校释本未下载；王弼注全文已获取",
+      "files": "10_王弼本_老子道德經注_維基文庫.md；11_道德真經注_王弼_道藏本.md；27_老子微旨例略_王弼_道藏本.md",
+      "source": "维基文库；道藏文本整理",
+      "note": "楼宇烈校释本受版权保护；王弼注文本与《老子微旨例略》已收，可对照使用。"
+    },
+    {
+      "id": "CH-02",
+      "cat": "传世本",
+      "title": "河上公本",
+      "status": "已获取并转为 Markdown",
+      "files": "12_老子河上公章句_維基文庫.md；13_道德真經注_河上公_道藏本.md",
+      "source": "维基文库；道藏文本整理",
+      "note": "维基文库本（道经、德经）与道藏本（四卷）两种。"
+    },
+    {
+      "id": "CH-03",
+      "cat": "传世本",
+      "title": "严遵本",
+      "status": "已获取并转为 Markdown",
+      "files": "14_老子指歸_嚴遵_維基文庫.md；15_道德真經指歸_嚴遵_道藏本.md",
+      "source": "维基文库；道藏文本整理",
+      "note": "维基文库七卷本；道藏本含补遗。"
+    },
+    {
+      "id": "CH-04",
+      "cat": "传世本",
+      "title": "想尔注本（敦煌整理本）",
+      "status": "已获取并转为 Markdown",
+      "files": "16_老子想爾注_敦煌殘卷.md",
+      "source": "维基文库",
+      "note": "敦煌残卷本，据维基文库转录。"
+    },
+    {
+      "id": "CH-05",
+      "cat": "传世本",
+      "title": "傅奕本",
+      "status": "已获取并转为 Markdown",
+      "files": "17_道德經古本篇_傅奕_維基文庫.md；18_道德經古本篇_傅奕_道藏本.md",
+      "source": "维基文库；道藏文本整理",
+      "note": "《道德经古本篇》，维基文库本与道藏文本整理本。"
+    },
+    {
+      "id": "CH-06",
+      "cat": "传世本",
+      "title": "景龙碑本",
+      "status": "已获取并转为 Markdown（本地 VLM OCR）",
+      "files": "19_景龍碑本_易州龍興觀道德經碑_VLM_OCR.md",
+      "source": "Internet Archive / 中国国家图书馆数字古籍（NLC892-002319087-361612）",
+      "note": "清刻本《易州龙兴观道德经碑》（版心题非见斋碑录），31页；本地 PaddleOCR-VL 1.6 模型 OCR。"
+    },
+    {
+      "id": "AN-01",
+      "cat": "古注",
+      "title": "《老子河上公章句》",
+      "status": "已获取并转为 Markdown",
+      "files": "12_老子河上公章句_維基文庫.md；13_道德真經注_河上公_道藏本.md",
+      "source": "维基文库；道藏文本整理",
+      "note": "与传世本河上公本条同源。"
+    },
+    {
+      "id": "AN-02",
+      "cat": "古注",
+      "title": "严遵《老子指归》",
+      "status": "已获取并转为 Markdown",
+      "files": "14_老子指歸_嚴遵_維基文庫.md；15_道德真經指歸_嚴遵_道藏本.md",
+      "source": "维基文库；道藏文本整理",
+      "note": "与传世本严遵本条同源。"
+    },
+    {
+      "id": "AN-03",
+      "cat": "古注",
+      "title": "《老子想尔注》",
+      "status": "已获取并转为 Markdown",
+      "files": "16_老子想爾注_敦煌殘卷.md",
+      "source": "维基文库",
+      "note": "与传世本想尔注本条同源。"
+    },
+    {
+      "id": "AN-04",
+      "cat": "古注",
+      "title": "王弼注（楼宇烈校释本）",
+      "status": "校释本未下载；王弼注全文已获取",
+      "files": "10_王弼本_老子道德經注_維基文庫.md；11_道德真經注_王弼_道藏本.md；27_老子微旨例略_王弼_道藏本.md",
+      "source": "维基文库；道藏文本整理",
+      "note": "与传世本楼宇烈校释本条同源；楼宇烈校释本未下载。"
+    },
+    {
+      "id": "AN-05",
+      "cat": "古注",
+      "title": "蒙文通《晋唐老子古注四十家辑存》",
+      "status": "未下载（未找到开放合法全文）",
+      "files": "—",
+      "source": "",
+      "note": "现代辑本；本次检索未在开放古籍库发现全文，未下载。"
+    },
+    {
+      "id": "AN-06",
+      "cat": "古注",
+      "title": "杜光庭《道德真经广圣义》",
+      "status": "已获取并转为 Markdown",
+      "files": "25_道德真經廣聖義_杜光庭_道藏本.md",
+      "source": "道藏文本整理（DaimaRuge/daozang-text）",
+      "note": "正統道藏洞神部玉訣類，五十卷；全文约27万字。"
+    },
+    {
+      "id": "AN-07",
+      "cat": "古注",
+      "title": "陈景元《道德真经藏室纂微篇》",
+      "status": "已获取并转为 Markdown",
+      "files": "26_道德真經藏室纂微篇_陳景元_道藏本.md",
+      "source": "道藏文本整理（DaimaRuge/daozang-text）",
+      "note": "正統道藏洞神部玉訣類，十卷。"
+    },
+    {
+      "id": "AN-08",
+      "cat": "古注",
+      "title": "黄元吉《道德经注释》",
+      "status": "已获取并转为 Markdown",
+      "files": "22_道德經注釋_黃元吉.md",
+      "source": "维基文库",
+      "note": "维基文库整理本（简体）。"
+    },
+    {
+      "id": "AN-09",
+      "cat": "古注",
+      "title": "憨山德清《老子道德经解》",
+      "status": "已获取并转为 Markdown",
+      "files": "21_老子道德經註_憨山德清.md",
+      "source": "维基文库",
+      "note": "维基文库《老子道德经注》（序、上篇、下篇）。"
+    },
+    {
+      "id": "AN-10",
+      "cat": "古注",
+      "title": "王夫之《老子衍》",
+      "status": "已获取并转为 Markdown",
+      "files": "23_老子衍_王夫之.md",
+      "source": "维基文库",
+      "note": "《船山遗书》本。"
+    },
+    {
+      "id": "AN-11",
+      "cat": "古注",
+      "title": "韩非子《解老》《喻老》",
+      "status": "已获取并转为 Markdown",
+      "files": "24_韓非子_解老_喻老.md",
+      "source": "维基文库",
+      "note": "《韩非子》两篇。"
+    },
+    {
+      "id": "MD-01",
+      "cat": "今注",
+      "title": "陈鼓应《老子今注今译》/《老子译注及评介》/《老子导读及译注》",
+      "status": "未下载（现代专著，版权保护）",
+      "files": "—",
+      "source": "",
+      "note": "通行现代注译本，受版权保护，未下载。"
+    },
+    {
+      "id": "MD-02",
+      "cat": "今注",
+      "title": "李零《人往低处走：老子天下第一》",
+      "status": "未下载（现代专著，版权保护）",
+      "files": "—",
+      "source": "",
+      "note": "现代讲义，受版权保护，未下载。"
+    },
+    {
+      "id": "MD-03",
+      "cat": "今注",
+      "title": "马叙伦《老子校诂》（浙江古籍出版社）",
+      "status": "未下载（未找到开放合法全文）",
+      "files": "—",
+      "source": "",
+      "note": "民国旧著；本次未在开放古籍库发现可用全文。"
+    },
+    {
+      "id": "MD-04",
+      "cat": "今注",
+      "title": "吴根友《老子》（岳麓书社）",
+      "status": "未下载（现代专著，版权保护）",
+      "files": "—",
+      "source": "",
+      "note": "现代注本，受版权保护，未下载。"
+    },
+    {
+      "id": "MD-05",
+      "cat": "今注",
+      "title": "郭永秉《老子通识》",
+      "status": "未下载（现代专著，版权保护）",
+      "files": "—",
+      "source": "",
+      "note": "现代通识著作，受版权保护，未下载。"
+    },
+    {
+      "id": "MD-06",
+      "cat": "今注",
+      "title": "董平《老子研读》",
+      "status": "未下载（现代专著，版权保护）",
+      "files": "—",
+      "source": "",
+      "note": "现代研读著作，受版权保护，未下载。"
+    },
+    {
+      "id": "MD-07",
+      "cat": "今注",
+      "title": "杨国荣《老子讲演录》",
+      "status": "未下载（现代专著，版权保护）",
+      "files": "—",
+      "source": "",
+      "note": "现代讲演录，受版权保护，未下载。"
+    },
+    {
+      "id": "MD-08",
+      "cat": "今注",
+      "title": "郑开《道家形而上学研究》",
+      "status": "未下载（现代专著，版权保护）",
+      "files": "—",
+      "source": "",
+      "note": "现代学术专著，受版权保护，未下载。"
+    },
+    {
+      "id": "MD-09",
+      "cat": "今注",
+      "title": "王博《虚无与自然：道家哲学的精神》",
+      "status": "未下载（现代专著，版权保护）",
+      "files": "—",
+      "source": "",
+      "note": "现代学术专著，受版权保护，未下载。"
+    },
+    {
+      "id": "MD-10",
+      "cat": "今注",
+      "title": "刘笑敢《老子之自然与无为概念新诠》（《中国社会科学》1996年第6期）",
+      "status": "未下载（期刊论文，版权保护）",
+      "files": "—",
+      "source": "",
+      "note": "原页面注明有全文转载，但本次未定位到可直接下载的开放全文；未下载。"
+    },
+    {
+      "id": "MD-11",
+      "cat": "今注",
+      "title": "Hans-Georg Moeller, The Philosophy of the Daodejing (2006)",
+      "status": "未下载（现代专著，版权保护）",
+      "files": "—",
+      "source": "",
+      "note": "英文专著，受版权保护，未下载。"
+    },
+    {
+      "id": "MD-12",
+      "cat": "今注",
+      "title": "Harold D. Roth, The Contemplative Foundations of Classical Daoism (2021)",
+      "status": "未下载（现代专著，版权保护）",
+      "files": "—",
+      "source": "",
+      "note": "英文专著，受版权保护，未下载。"
+    }
+  ],
+  "files": [
+    {
+      "file": "text/01_郭店楚簡老子_釋文_CC0.md",
+      "cat": "出土文献",
+      "title": "郭店楚简《老子》释文（甲、乙、丙本）",
+      "source": "GitHub tt24h/daodejing（CC0 1.0）",
+      "method": "typst2md（规则转换）",
+      "chars": 3696,
+      "cjk": 2216,
+      "lines": 157,
+      "headings": 37
+    },
+    {
+      "file": "text/02_郭店楚簡老子_張光裕2001研究_文字層.md",
+      "cat": "出土文献·研究",
+      "title": "张光裕《郭店楚简老子》（2001）",
+      "source": "Internet Archive 20230525_20230525_0830",
+      "method": "pdf2txt 文本层（PyMuPDF）",
+      "chars": 56002,
+      "cjk": 16521,
+      "lines": 2073,
+      "headings": 3
+    },
+    {
+      "file": "text/03_帛書老子_甲本_圖版釋文.md",
+      "cat": "出土文献",
+      "title": "老子（帛书甲本·图版释文）",
+      "source": "维基文库（转录《长沙马王堆汉墓简帛集成》）",
+      "method": "wiki2md（cheerio 抽取）",
+      "chars": 6979,
+      "cjk": 4375,
+      "lines": 331,
+      "headings": 84
+    },
+    {
+      "file": "text/04_帛書老子_甲本_CC0釋文.md",
+      "cat": "出土文献",
+      "title": "老子（帛书甲本·CC0释文）",
+      "source": "GitHub tt24h/daodejing（CC0 1.0）",
+      "method": "typst2md（规则转换）",
+      "chars": 7962,
+      "cjk": 5053,
+      "lines": 327,
+      "headings": 82
+    },
+    {
+      "file": "text/05_帛書老子_乙本_圖版釋文.md",
+      "cat": "出土文献",
+      "title": "老子（帛书乙本·图版释文）",
+      "source": "维基文库（转录《长沙马王堆汉墓简帛集成》）",
+      "method": "wiki2md（cheerio 抽取）",
+      "chars": 6875,
+      "cjk": 5029,
+      "lines": 335,
+      "headings": 84
+    },
+    {
+      "file": "text/06_帛書老子_乙本_CC0釋文.md",
+      "cat": "出土文献",
+      "title": "老子（帛书乙本·CC0释文）",
+      "source": "GitHub tt24h/daodejing（CC0 1.0）",
+      "method": "typst2md（规则转换）",
+      "chars": 8016,
+      "cjk": 5788,
+      "lines": 327,
+      "headings": 82
+    },
+    {
+      "file": "text/07_帛書老子_校勘版_維基文庫.md",
+      "cat": "出土文献",
+      "title": "老子（帛书校勘版）",
+      "source": "维基文库",
+      "method": "wiki2md（Turndown）",
+      "chars": 8888,
+      "cjk": 6044,
+      "lines": 977,
+      "headings": 84
+    },
+    {
+      "file": "text/08_帛書老子_匯校版_維基文庫.md",
+      "cat": "出土文献",
+      "title": "老子（帛书汇校版）",
+      "source": "维基文库",
+      "method": "wiki2md（Turndown）",
+      "chars": 9457,
+      "cjk": 6027,
+      "lines": 350,
+      "headings": 84
+    },
+    {
+      "file": "text/09_北大漢簡老子_釋文_CC0.md",
+      "cat": "出土文献",
+      "title": "北京大学藏西汉竹书《老子》释文",
+      "source": "GitHub tt24h/daodejing（CC0 1.0）",
+      "method": "typst2md（规则转换）",
+      "chars": 7902,
+      "cjk": 6109,
+      "lines": 327,
+      "headings": 82
+    },
+    {
+      "file": "text/10_王弼本_老子道德經注_維基文庫.md",
+      "cat": "传世本",
+      "title": "老子道德经注（王弼本）",
+      "source": "维基文库",
+      "method": "wiki2md（Turndown）",
+      "chars": 35018,
+      "cjk": 21909,
+      "lines": 4080,
+      "headings": 91
+    },
+    {
+      "file": "text/11_道德真經注_王弼_道藏本.md",
+      "cat": "传世本/古注",
+      "title": "道德真经注（王弼·道藏本）",
+      "source": "道藏文本整理（DaimaRuge/daozang-text）",
+      "method": "dz2md（规则转换）",
+      "chars": 23931,
+      "cjk": 18253,
+      "lines": 1887,
+      "headings": 7
+    },
+    {
+      "file": "text/12_老子河上公章句_維基文庫.md",
+      "cat": "传世本/古注",
+      "title": "老子河上公章句",
+      "source": "维基文库",
+      "method": "wiki2md（Turndown）",
+      "chars": 32721,
+      "cjk": 20656,
+      "lines": 3893,
+      "headings": 84
+    },
+    {
+      "file": "text/13_道德真經注_河上公_道藏本.md",
+      "cat": "传世本/古注",
+      "title": "道德真经注（河上公章句·道藏本）",
+      "source": "道藏文本整理（DaimaRuge/daozang-text）",
+      "method": "dz2md（规则转换）",
+      "chars": 30486,
+      "cjk": 21656,
+      "lines": 3921,
+      "headings": 7
+    },
+    {
+      "file": "text/14_老子指歸_嚴遵_維基文庫.md",
+      "cat": "传世本/古注",
+      "title": "老子指归",
+      "source": "维基文库",
+      "method": "wiki2md（Turndown）",
+      "chars": 52941,
+      "cjk": 42279,
+      "lines": 631,
+      "headings": 48
+    },
+    {
+      "file": "text/15_道德真經指歸_嚴遵_道藏本.md",
+      "cat": "传世本/古注",
+      "title": "道德真经指归（老子指归·道藏本）",
+      "source": "道藏文本整理（DaimaRuge/daozang-text）",
+      "method": "dz2md（规则转换）",
+      "chars": 78256,
+      "cjk": 63925,
+      "lines": 599,
+      "headings": 9
+    },
+    {
+      "file": "text/16_老子想爾注_敦煌殘卷.md",
+      "cat": "传世本/古注",
+      "title": "老子想尔注（敦煌残卷）",
+      "source": "维基文库",
+      "method": "wiki2md（Turndown）",
+      "chars": 14401,
+      "cjk": 10145,
+      "lines": 115,
+      "headings": 1
+    },
+    {
+      "file": "text/17_道德經古本篇_傅奕_維基文庫.md",
+      "cat": "传世本",
+      "title": "道德经古本篇（傅奕本）",
+      "source": "维基文库",
+      "method": "wiki2md（Turndown）",
+      "chars": 10256,
+      "cjk": 6759,
+      "lines": 356,
+      "headings": 3
+    },
+    {
+      "file": "text/18_道德經古本篇_傅奕_道藏本.md",
+      "cat": "传世本",
+      "title": "道德经古本篇（傅奕·道藏本）",
+      "source": "道藏文本整理（DaimaRuge/daozang-text）",
+      "method": "dz2md（规则转换）",
+      "chars": 8034,
+      "cjk": 6366,
+      "lines": 341,
+      "headings": 1
+    },
+    {
+      "file": "text/19_景龍碑本_易州龍興觀道德經碑_VLM_OCR.md",
+      "cat": "传世本",
+      "title": "景龙碑本（易州龙兴观道德经碑）",
+      "source": "Internet Archive / NLC 数字古籍（NLC892-002319087-361612）",
+      "method": "pdf2txt --engine vlm（PaddleOCR-VL 1.6，本地 Vulkan）",
+      "chars": 17466,
+      "cjk": 13338,
+      "lines": 1787,
+      "headings": 2
+    },
+    {
+      "file": "text/20_道德真經_道藏無註本_標點本.md",
+      "cat": "传世本·参考",
+      "title": "道德真经（道藏无注本·标点整理）",
+      "source": "道藏文本整理（DaimaRuge/daozang-text）",
+      "method": "dz2md（规则转换）",
+      "chars": 7507,
+      "cjk": 5917,
+      "lines": 337,
+      "headings": 4
+    },
+    {
+      "file": "text/21_老子道德經註_憨山德清.md",
+      "cat": "古注",
+      "title": "老子道德经注（憨山德清）",
+      "source": "维基文库",
+      "method": "wiki2md（Turndown）",
+      "chars": 60902,
+      "cjk": 50772,
+      "lines": 415,
+      "headings": 20
+    },
+    {
+      "file": "text/22_道德經注釋_黃元吉.md",
+      "cat": "古注",
+      "title": "道德经注释（黄元吉）",
+      "source": "维基文库",
+      "method": "wiki2md（Turndown）",
+      "chars": 121444,
+      "cjk": 101264,
+      "lines": 693,
+      "headings": 83
+    },
+    {
+      "file": "text/23_老子衍_王夫之.md",
+      "cat": "古注",
+      "title": "老子衍（王夫之）",
+      "source": "维基文库",
+      "method": "wiki2md（Turndown）",
+      "chars": 24724,
+      "cjk": 19616,
+      "lines": 509,
+      "headings": 6
+    },
+    {
+      "file": "text/24_韓非子_解老_喻老.md",
+      "cat": "古注",
+      "title": "韩非子·解老、喻老",
+      "source": "维基文库",
+      "method": "wiki2md（Turndown）",
+      "chars": 10425,
+      "cjk": 8403,
+      "lines": 121,
+      "headings": 3
+    },
+    {
+      "file": "text/25_道德真經廣聖義_杜光庭_道藏本.md",
+      "cat": "古注",
+      "title": "道德真经广圣义（杜光庭）",
+      "source": "道藏文本整理（DaimaRuge/daozang-text）",
+      "method": "dz2md（规则转换）",
+      "chars": 276035,
+      "cjk": 222819,
+      "lines": 6275,
+      "headings": 27
+    },
+    {
+      "file": "text/26_道德真經藏室纂微篇_陳景元_道藏本.md",
+      "cat": "古注",
+      "title": "道德真经藏室纂微篇（陈景元）",
+      "source": "道藏文本整理（DaimaRuge/daozang-text）",
+      "method": "dz2md（规则转换）",
+      "chars": 73615,
+      "cjk": 60390,
+      "lines": 1487,
+      "headings": 11
+    },
+    {
+      "file": "text/27_老子微旨例略_王弼_道藏本.md",
+      "cat": "古注·参考",
+      "title": "老子微旨例略（王弼）",
+      "source": "道藏文本整理（DaimaRuge/daozang-text）",
+      "method": "dz2md（规则转换）",
+      "chars": 3577,
+      "cjk": 2849,
+      "lines": 15,
+      "headings": 1
+    }
+  ]
+}

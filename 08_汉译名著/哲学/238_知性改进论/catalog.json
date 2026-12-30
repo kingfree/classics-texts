@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "238. [荷兰] 斯宾诺莎 知性改进论",
+ "dir": "08_汉译名著/哲学/238_知性改进论",
+ "texts": [
+  {
+   "id": "01",
+   "title": "斯宾诺莎：知性改进论（On the Improvement of the Understanding，英译）",
+   "status": "已获取",
+   "file": "text/01_斯宾诺莎：知性改进论（On_the_Improvement_of_the_Understanding，英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/1016",
+   "note": "英译",
+   "cjk": 0,
+   "words": 15832
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "238. [荷兰] 斯宾诺莎 知性改进论",
+  "dir": "08_汉译名著/哲学/238_知性改进论",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 1016,
+    "fm": {
+     "title": "斯宾诺莎：知性改进论（On the Improvement of the Understanding，英译）",
+     "author": "斯宾诺莎",
+     "edition": "Project Gutenberg #1016",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #1016；作者 1677 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 30 年代及以前出版），美国出版满 95 年）",
+     "note": "英译"
+    }
+   }
+  ]
+ }
+}

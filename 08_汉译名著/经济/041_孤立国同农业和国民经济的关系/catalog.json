@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "41. [德] 杜能 孤立国同农业和国民经济的关系",
+ "dir": "08_汉译名著/经济/041_孤立国同农业和国民经济的关系",
+ "texts": [
+  {
+   "id": "01",
+   "title": "杜能：孤立国同农业和国民经济的关系（Der isolierte Staat，德文原文）",
+   "status": "已获取",
+   "file": "text/01_杜能：孤立国同农业和国民经济的关系（Der_isolierte_Staat，德文原文）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/derisoliertestaa01thuoft/derisoliertestaa01thuoft_djvu.txt",
+   "note": "德文原文",
+   "cjk": 0,
+   "words": 118367
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "41. [德] 杜能 孤立国同农业和国民经济的关系",
+  "dir": "08_汉译名著/经济/041_孤立国同农业和国民经济的关系",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/derisoliertestaa01thuoft/derisoliertestaa01thuoft_djvu.txt",
+    "fmt": "txt",
+    "name": "derisoliertestaa01thuoft",
+    "fm": {
+     "title": "杜能：孤立国同农业和国民经济的关系（Der isolierte Staat，德文原文）",
+     "author": "杜能",
+     "edition": "1875 年德文版（archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（作者 1850 年卒；1826 年初版，此据 1875 年德文本，美国出版满 95 年）",
+     "note": "德文原文"
+    },
+    "path": "（本地源件，未随库发布）"
+   }
+  ]
+ }
+}

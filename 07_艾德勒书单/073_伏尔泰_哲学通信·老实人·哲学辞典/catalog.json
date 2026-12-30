@@ -1,0 +1,86 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "73. 伏尔泰 《哲学通信》《老实人》《哲学辞典》",
+ "dir": "07_艾德勒书单/073_伏尔泰_哲学通信·老实人·哲学辞典",
+ "texts": [
+  {
+   "id": "01",
+   "title": "伏尔泰：哲学通信（Letters on England）",
+   "status": "已获取",
+   "file": "text/01_伏尔泰：哲学通信（Letters_on_England）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/2445",
+   "note": "英译",
+   "cjk": 0,
+   "words": 37785
+  },
+  {
+   "id": "02",
+   "title": "伏尔泰：哲学辞典（Voltaire's Philosophical Dictionary）",
+   "status": "已获取",
+   "file": "text/02_伏尔泰：哲学辞典（Voltaire's_Philosophical_Dictionary）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/18569",
+   "note": "英译",
+   "cjk": 0,
+   "words": 85960
+  },
+  {
+   "id": "03",
+   "title": "伏尔泰：老实人 法文（Candide, ou l'optimisme）",
+   "status": "已获取",
+   "file": "text/03_伏尔泰：老实人_法文（Candide,_ou_l'optimisme）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/4650",
+   "note": "法文原文",
+   "cjk": 0,
+   "words": 38101
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "73. 伏尔泰 《哲学通信》《老实人》《哲学辞典》",
+  "dir": "07_艾德勒书单/073_伏尔泰_哲学通信·老实人·哲学辞典",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 2445,
+    "fm": {
+     "title": "伏尔泰：哲学通信（Letters on England）",
+     "author": "伏尔泰",
+     "edition": "Project Gutenberg #2445",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #2445；作者 1778 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英译"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 18569,
+    "fm": {
+     "title": "伏尔泰：哲学辞典（Voltaire's Philosophical Dictionary）",
+     "author": "伏尔泰",
+     "edition": "Project Gutenberg #18569",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #18569；作者 1778 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英译"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "gutenberg",
+    "ebook": 4650,
+    "fm": {
+     "title": "伏尔泰：老实人 法文（Candide, ou l'optimisme）",
+     "author": "伏尔泰",
+     "edition": "Project Gutenberg #4650",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #4650；作者 1778 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "法文原文"
+    }
+   }
+  ]
+ }
+}

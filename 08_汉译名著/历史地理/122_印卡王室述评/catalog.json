@@ -1,0 +1,73 @@
+{
+ "stream": "08_汉译名著",
+ "book": "122. [秘鲁] 印卡·加西拉索·德拉维加 印卡王室述评",
+ "dir": "08_汉译名著/历史地理/122_印卡王室述评",
+ "texts": [
+  {
+   "id": "01",
+   "title": "印卡王室述评 第一部（Comentarios reales, Primera parte）",
+   "status": "已获取",
+   "file": "text/01_印卡王室述评_第一部（Comentarios_reales,_Primera_parte）.md",
+   "source": "西班牙文维基文库（es.wikisource.org）",
+   "url": "https://es.wikisource.org/wiki/Comentarios%20reales%20(Primera%20parte)%2FI",
+   "note": "西班牙文原文（第一部）；第二部《秘鲁通史》未收",
+   "cjk": 0,
+   "words": 33107
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "122. [秘鲁] 印卡·加西拉索·德拉维加 印卡王室述评",
+  "dir": "08_汉译名著/历史地理/122_印卡王室述评",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "wikisource-batch",
+    "site": "es.wikisource.org",
+    "rateMs": 2000,
+    "pages": [
+     "Comentarios reales (Primera parte)/I",
+     "Comentarios reales (Primera parte)/II",
+     "Comentarios reales (Primera parte)/III",
+     "Comentarios reales (Primera parte)/IV",
+     "Comentarios reales (Primera parte)/IX",
+     "Comentarios reales (Primera parte)/Proemio",
+     "Comentarios reales (Primera parte)/V",
+     "Comentarios reales (Primera parte)/VI",
+     "Comentarios reales (Primera parte)/VII",
+     "Comentarios reales (Primera parte)/VIII",
+     "Comentarios reales (Primera parte)/X",
+     "Comentarios reales (Primera parte)/XI",
+     "Comentarios reales (Primera parte)/XII",
+     "Comentarios reales (Primera parte)/XIII",
+     "Comentarios reales (Primera parte)/XIV",
+     "Comentarios reales (Primera parte)/XIX",
+     "Comentarios reales (Primera parte)/XV",
+     "Comentarios reales (Primera parte)/XVI",
+     "Comentarios reales (Primera parte)/XVII",
+     "Comentarios reales (Primera parte)/XVIII",
+     "Comentarios reales (Primera parte)/XX",
+     "Comentarios reales (Primera parte)/XXI",
+     "Comentarios reales (Primera parte)/XXII",
+     "Comentarios reales (Primera parte)/XXIII",
+     "Comentarios reales (Primera parte)/XXIV",
+     "Comentarios reales (Primera parte)/XXIX",
+     "Comentarios reales (Primera parte)/XXV",
+     "Comentarios reales (Primera parte)/XXVI",
+     "Comentarios reales (Primera parte)/XXVII",
+     "Comentarios reales (Primera parte)/XXVIII",
+     "Comentarios reales (Primera parte)/XXX"
+    ],
+    "fm": {
+     "title": "印卡王室述评 第一部（Comentarios reales, Primera parte）",
+     "author": "[秘鲁] 印卡·加西拉索·德拉维加",
+     "edition": "西班牙文原文，西班牙文维基文库校本",
+     "source": "西班牙文维基文库（es.wikisource.org）",
+     "license": "公有领域（作者 1616 年卒，逝世满 70 年，原文各法域均属公有领域；维基文库转录文本以 CC BY-SA 3.0 授权）",
+     "note": "西班牙文原文（第一部）；第二部《秘鲁通史》未收"
+    },
+    "note": "西班牙文原文（第一部）；第二部《秘鲁通史》未收"
+   }
+  ]
+ }
+}

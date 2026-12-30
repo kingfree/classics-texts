@@ -1,0 +1,4 @@
+﻿id,书目条目,获取状态,文本文件,来源,汉字数,英文词数,备注
+"01","沉思录（George Long 译本）","已获取","text/01_沉思录（George_Long_译本）.md","Project Gutenberg","0","71757","12 卷全译，附导论、注与索引"
+"02","沉思录（George W. Chrystal 译本，据 1742 Foulis 版）","已获取","text/02_沉思录（George_W._Chrystal_译本，据_1742_Foulis_版）.md","Project Gutenberg","0","40930","12 卷全译"
+"03","沉思录（Loeb Classical Library / Penguin Classics 等现代译本）","未下载（现代版权译本，版权保护）","","Harvard University Press / Penguin","0","0","现代版权译本，仅登记未下载"

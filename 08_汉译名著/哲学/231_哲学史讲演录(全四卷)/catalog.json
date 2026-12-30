@@ -1,0 +1,86 @@
+{
+ "stream": "08_汉译名著",
+ "book": "231. [德] 黑格尔 哲学史讲演录 ( 全四卷 )",
+ "dir": "08_汉译名著/哲学/231_哲学史讲演录(全四卷)",
+ "texts": [
+  {
+   "id": "01",
+   "title": "黑格尔：哲学史讲演录 卷一（Hegel's Lectures on the History of Philosophy, vol. 1，Haldane 英译）",
+   "status": "已获取",
+   "file": "text/01_黑格尔：哲学史讲演录_卷一（Hegel's_Lectures_on_the_History_of_Philosophy,_vol._1，Haldane_英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/51635",
+   "note": "英译 3 卷本 卷一",
+   "cjk": 0,
+   "words": 166801
+  },
+  {
+   "id": "02",
+   "title": "黑格尔：哲学史讲演录 卷二（vol. 2）",
+   "status": "已获取",
+   "file": "text/02_黑格尔：哲学史讲演录_卷二（vol._2）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/51636",
+   "note": "英译 3 卷本 卷二",
+   "cjk": 0,
+   "words": 154729
+  },
+  {
+   "id": "03",
+   "title": "黑格尔：哲学史讲演录 卷三（vol. 3）",
+   "status": "已获取",
+   "file": "text/03_黑格尔：哲学史讲演录_卷三（vol._3）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/58169",
+   "note": "英译 3 卷本 卷三",
+   "cjk": 0,
+   "words": 185865
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "231. [德] 黑格尔 哲学史讲演录 ( 全四卷 )",
+  "dir": "08_汉译名著/哲学/231_哲学史讲演录(全四卷)",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 51635,
+    "fm": {
+     "title": "黑格尔：哲学史讲演录 卷一（Hegel's Lectures on the History of Philosophy, vol. 1，Haldane 英译）",
+     "author": "黑格尔",
+     "edition": "Project Gutenberg #51635",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #51635；作者 1831 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 30 年代及以前出版），美国出版满 95 年）",
+     "note": "英译 3 卷本 卷一"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 51636,
+    "fm": {
+     "title": "黑格尔：哲学史讲演录 卷二（vol. 2）",
+     "author": "黑格尔",
+     "edition": "Project Gutenberg #51636",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #51636；作者 1831 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 30 年代及以前出版），美国出版满 95 年）",
+     "note": "英译 3 卷本 卷二"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "gutenberg",
+    "ebook": 58169,
+    "fm": {
+     "title": "黑格尔：哲学史讲演录 卷三（vol. 3）",
+     "author": "黑格尔",
+     "edition": "Project Gutenberg #58169",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #58169；作者 1831 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 30 年代及以前出版），美国出版满 95 年）",
+     "note": "英译 3 卷本 卷三"
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,170 @@
+{
+ "stream": "02_印度佛教",
+ "book": "八章书",
+ "dir": "02_印度佛教/八章书",
+ "texts": [
+  {
+   "id": "01",
+   "title": "Pāṇini: Aṣṭādhyāyī（八章书，梵文）",
+   "status": "已获取",
+   "file": "text/01_Pāṇini__Aṣṭādhyāyī（八章书，梵文）.md",
+   "source": "GRETIL",
+   "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_pANini-aSTAdhyAyI.txt",
+   "note": "GRETIL 文件：sa_pANini-aSTAdhyAyI.txt；含 8 章全部经句，以 ps_8,4.61 等编号标注",
+   "cjk": 0,
+   "words": 21057
+  },
+  {
+   "id": "02",
+   "title": "The Ashtadhyayi of Panini, Book I（Srisa Chandra Vasu 英译）",
+   "status": "已获取",
+   "file": "text/02_The_Ashtadhyayi_of_Panini,_Book_I（Srisa_Chandra_Vasu_英译）.md",
+   "source": "archive.org（Digital Library of India / IGNCA 扫描，in.gov.ignca.27182）",
+   "url": "https://archive.org/download/in.gov.ignca.27182/27182_djvu.txt",
+   "note": "OCR 文本：天城文经句多有讹误，英文译文与释文可读；卷一含导论",
+   "cjk": 0,
+   "words": 79279
+  },
+  {
+   "id": "03",
+   "title": "The Ashtadhyayi of Panini, Book II（Srisa Chandra Vasu 英译）",
+   "status": "已获取",
+   "file": "text/03_The_Ashtadhyayi_of_Panini,_Book_II（Srisa_Chandra_Vasu_英译）.md",
+   "source": "archive.org（Digital Library of India / IGNCA 扫描，in.gov.ignca.27183）",
+   "url": "https://archive.org/download/in.gov.ignca.27183/27183_djvu.txt",
+   "note": "OCR 文本：天城文经句多有讹误，英文译文与释文可读",
+   "cjk": 0,
+   "words": 40412
+  },
+  {
+   "id": "04",
+   "title": "The Ashtadhyayi of Panini, Book III（Srisa Chandra Vasu 英译）",
+   "status": "已获取",
+   "file": "text/04_The_Ashtadhyayi_of_Panini,_Book_III（Srisa_Chandra_Vasu_英译）.md",
+   "source": "archive.org（Digital Library of India / IGNCA 扫描，in.gov.ignca.27184）",
+   "url": "https://archive.org/download/in.gov.ignca.27184/27184_djvu.txt",
+   "note": "OCR 文本：天城文经句多有讹误，英文译文与释文可读",
+   "cjk": 0,
+   "words": 86164
+  },
+  {
+   "id": "05",
+   "title": "The Ashtadhyayi of Panini, Book IV（Srisa Chandra Vasu 英译）",
+   "status": "已获取",
+   "file": "text/05_The_Ashtadhyayi_of_Panini,_Book_IV（Srisa_Chandra_Vasu_英译）.md",
+   "source": "archive.org（Digital Library of India 扫描，in.ernet.dli.2015.195971）",
+   "url": "https://archive.org/download/in.ernet.dli.2015.195971/2015.195971.The-Ashtadhyayi-Of-Panini--Vol-4_djvu.txt",
+   "note": "OCR 文本：天城文经句多有讹误，英文译文与释文可读",
+   "cjk": 0,
+   "words": 136645
+  },
+  {
+   "id": "06",
+   "title": "The Ashtadhyayi of Panini, Books V–VIII（Srisa Chandra Vasu 英译）",
+   "status": "已获取",
+   "file": "text/06_The_Ashtadhyayi_of_Panini,_Books_V–VIII（Srisa_Chandra_Vasu_英译）.md",
+   "source": "archive.org（Digital Library of India 扫描，in.ernet.dli.2015.47708）",
+   "url": "https://archive.org/download/in.ernet.dli.2015.47708/2015.47708.The-Ashtadhyayi-Of-Panini--Vol-5-8_djvu.txt",
+   "note": "OCR 文本：天城文经句多有讹误，英文译文与释文可读；第五至八章合卷",
+   "cjk": 0,
+   "words": 291639
+  }
+ ],
+ "manifest": {
+  "stream": "02_印度佛教",
+  "book": "八章书",
+  "dir": "02_印度佛教/八章书",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "url",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_pANini-aSTAdhyAyI.txt",
+    "fmt": "txt",
+    "name": "gretil_astadhyayi",
+    "fm": {
+     "title": "Pāṇini: Aṣṭādhyāyī（八章书，梵文）",
+     "author": "Pāṇini（巴尼尼）",
+     "edition": "GRETIL 电子文本（据 Aryendra Sharma 编《Kāśikā》等；Mari Minamino 录校，2020-07-31）",
+     "source": "GRETIL",
+     "license": "CC BY-NC-SA 4.0（GRETIL 文件头声明；需注明出处，仅限非商业本地研究）",
+     "note": "GRETIL 文件：sa_pANini-aSTAdhyAyI.txt；含 8 章全部经句，以 ps_8,4.61 等编号标注"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "url",
+    "url": "https://archive.org/download/in.gov.ignca.27182/27182_djvu.txt",
+    "fmt": "txt",
+    "name": "vasu_ashtadhyayi_bk1",
+    "fm": {
+     "title": "The Ashtadhyayi of Panini, Book I（Srisa Chandra Vasu 英译）",
+     "author": "Pāṇini 著／Srisa Chandra Vasu 译",
+     "edition": "Allahabad: Indian Press, 1891",
+     "source": "archive.org（Digital Library of India / IGNCA 扫描，in.gov.ignca.27182）",
+     "license": "公有领域（1891 年出版；美国出版已满 95 年）",
+     "note": "OCR 文本：天城文经句多有讹误，英文译文与释文可读；卷一含导论"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "url",
+    "url": "https://archive.org/download/in.gov.ignca.27183/27183_djvu.txt",
+    "fmt": "txt",
+    "name": "vasu_ashtadhyayi_bk2",
+    "fm": {
+     "title": "The Ashtadhyayi of Panini, Book II（Srisa Chandra Vasu 英译）",
+     "author": "Pāṇini 著／Srisa Chandra Vasu 译",
+     "edition": "Allahabad: Indian Press, 1891",
+     "source": "archive.org（Digital Library of India / IGNCA 扫描，in.gov.ignca.27183）",
+     "license": "公有领域（1891 年出版；美国出版已满 95 年）",
+     "note": "OCR 文本：天城文经句多有讹误，英文译文与释文可读"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "url",
+    "url": "https://archive.org/download/in.gov.ignca.27184/27184_djvu.txt",
+    "fmt": "txt",
+    "name": "vasu_ashtadhyayi_bk3",
+    "fm": {
+     "title": "The Ashtadhyayi of Panini, Book III（Srisa Chandra Vasu 英译）",
+     "author": "Pāṇini 著／Srisa Chandra Vasu 译",
+     "edition": "Allahabad: Indian Press, 1894",
+     "source": "archive.org（Digital Library of India / IGNCA 扫描，in.gov.ignca.27184）",
+     "license": "公有领域（1894 年出版；美国出版已满 95 年）",
+     "note": "OCR 文本：天城文经句多有讹误，英文译文与释文可读"
+    }
+   },
+   {
+    "id": "05",
+    "kind": "url",
+    "url": "https://archive.org/download/in.ernet.dli.2015.195971/2015.195971.The-Ashtadhyayi-Of-Panini--Vol-4_djvu.txt",
+    "fmt": "txt",
+    "name": "vasu_ashtadhyayi_bk4",
+    "fm": {
+     "title": "The Ashtadhyayi of Panini, Book IV（Srisa Chandra Vasu 英译）",
+     "author": "Pāṇini 著／Srisa Chandra Vasu 译",
+     "edition": "Allahabad: Indian Press, 1896",
+     "source": "archive.org（Digital Library of India 扫描，in.ernet.dli.2015.195971）",
+     "license": "公有领域（1896 年出版；美国出版已满 95 年）",
+     "note": "OCR 文本：天城文经句多有讹误，英文译文与释文可读"
+    }
+   },
+   {
+    "id": "06",
+    "kind": "url",
+    "url": "https://archive.org/download/in.ernet.dli.2015.47708/2015.47708.The-Ashtadhyayi-Of-Panini--Vol-5-8_djvu.txt",
+    "fmt": "txt",
+    "name": "vasu_ashtadhyayi_bk5_8",
+    "fm": {
+     "title": "The Ashtadhyayi of Panini, Books V–VIII（Srisa Chandra Vasu 英译）",
+     "author": "Pāṇini 著／Srisa Chandra Vasu 译",
+     "edition": "Allahabad: Indian Press, 1897",
+     "source": "archive.org（Digital Library of India 扫描，in.ernet.dli.2015.47708）",
+     "license": "公有领域（1897 年出版；美国出版已满 95 年）",
+     "note": "OCR 文本：天城文经句多有讹误，英文译文与释文可读；第五至八章合卷"
+    }
+   }
+  ]
+ }
+}

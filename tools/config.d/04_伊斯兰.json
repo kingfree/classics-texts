@@ -1,0 +1,9 @@
+{
+  "books": [
+    {
+      "match": "玛斯纳维/text/02_Teachings_of_Rumi",
+      "disable": ["reflow"],
+      "note": "Whinfield 英译玛斯纳维是韵文（双行押韵），reflow 把无句末标点的诗行合并成散文（如『Let me go… Whence you will see…』被并成一行）"
+    }
+  ]
+}

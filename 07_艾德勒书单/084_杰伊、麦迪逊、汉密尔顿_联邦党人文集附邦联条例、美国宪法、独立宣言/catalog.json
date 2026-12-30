@@ -1,0 +1,60 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "84. 杰伊、麦迪逊、汉密尔顿 《联邦党人文集》（附邦联条例、美国宪法、独立宣言）",
+ "dir": "07_艾德勒书单/084_杰伊、麦迪逊、汉密尔顿_联邦党人文集附邦联条例、美国宪法、独立宣言",
+ "texts": [
+  {
+   "id": "01",
+   "title": "联邦党人文集（The Federalist Papers）",
+   "status": "已获取",
+   "file": "text/01_联邦党人文集（The_Federalist_Papers）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/1404",
+   "note": "英文",
+   "cjk": 0,
+   "words": 191975
+  },
+  {
+   "id": "02",
+   "title": "杰伊、麦迪逊、汉密尔顿 《联邦党人文集》（附邦联条例、美国宪法、独立宣言）（未获取部分）",
+   "status": "未获取（附《邦联条例》《美国宪法》《独立宣言》未单独抓取）",
+   "file": "",
+   "source": "Project Gutenberg",
+   "note": "Gutenberg（Declaration of Independence United States Constitution 检索无对应单行本）；已抓《联邦党人文集》",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "84. 杰伊、麦迪逊、汉密尔顿 《联邦党人文集》（附邦联条例、美国宪法、独立宣言）",
+  "dir": "07_艾德勒书单/084_杰伊、麦迪逊、汉密尔顿_联邦党人文集附邦联条例、美国宪法、独立宣言",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 1404,
+    "fm": {
+     "title": "联邦党人文集（The Federalist Papers）",
+     "author": "杰伊、麦迪逊、汉密尔顿",
+     "edition": "Project Gutenberg #1404",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #1404；作者 1804 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "manual",
+    "status": "未获取（附《邦联条例》《美国宪法》《独立宣言》未单独抓取）",
+    "fm": {
+     "title": "杰伊、麦迪逊、汉密尔顿 《联邦党人文集》（附邦联条例、美国宪法、独立宣言）（未获取部分）",
+     "author": "杰伊、麦迪逊、汉密尔顿",
+     "source": "Project Gutenberg",
+     "note": "Gutenberg（Declaration of Independence United States Constitution 检索无对应单行本）；已抓《联邦党人文集》"
+    },
+    "note": "Gutenberg（Declaration of Independence United States Constitution 检索无对应单行本）；已抓《联邦党人文集》"
+   }
+  ]
+ }
+}

@@ -1,0 +1,138 @@
+{
+ "stream": "02_印度佛教",
+ "book": "梨俱吠陀",
+ "dir": "02_印度佛教/梨俱吠陀",
+ "texts": [
+  {
+   "id": "01",
+   "title": "The Hymns of the Rigveda（Griffith 英译，全二卷）",
+   "status": "已获取",
+   "file": "text/01_The_Hymns_of_the_Rigveda（Griffith_英译，全二卷）.md",
+   "source": "Internet Archive（扫描本 OCR 全文）",
+   "url": "https://archive.org/download/hymns-of-the-rigveda-english-translation-of-the-rigveda-complete-2-volumes/Hymns%20of%20the%20Rigveda%2C%20English%20Translation%20of%20the%20Rigveda%2C%20Complete%202%20Volumes_djvu.txt",
+   "note": "10 曼陀罗 1028 首颂诗全译；OCR 文本存在识别噪声，个别字符需对照纸本",
+   "cjk": 0,
+   "words": 665701
+  },
+  {
+   "id": "02",
+   "title": "梨俱吠陀中文选译（巫白慧《梨俱吠陀神曲选》、金克木选译等）",
+   "status": "未下载（现代译本，版权保护）",
+   "file": "",
+   "source": "商务印书馆 / 中国社会科学出版社等",
+   "note": "现代中文全译或选译本均受版权保护，仅登记",
+   "cjk": 0,
+   "words": 0
+  },
+  {
+   "id": "03",
+   "title": "Ṛgveda（梨俱吠陀，Aufrecht 校本，梵文）",
+   "status": "已获取",
+   "file": "text/03_Ṛgveda（梨俱吠陀，Aufrecht_校本，梵文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_Rgveda-edAufrecht.txt",
+   "note": "GRETIL 文件：sa_Rgveda-edAufrecht.txt；10 曼陀羅 1028 頌，頌後附 RV_ 編號",
+   "cjk": 0,
+   "words": 242397
+  },
+  {
+   "id": "04",
+   "title": "Ṛgveda Saṃhitā – Padapāṭha（梨俱吠陀集·逐詞本，梵文）",
+   "status": "已获取",
+   "file": "text/04_Ṛgveda_Saṃhitā_–_Padapāṭha（梨俱吠陀集·逐詞本，梵文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_RgvedasaMhitApadapATha.txt",
+   "note": "GRETIL 文件：sa_RgvedasaMhitApadapATha.txt；逐詞本（Padapāṭha）",
+   "cjk": 0,
+   "words": 250174
+  },
+  {
+   "id": "05",
+   "title": "Ṛgveda Khilāni（梨俱吠陀附錄，梵文）",
+   "status": "已获取",
+   "file": "text/05_Ṛgveda_Khilāni（梨俱吠陀附錄，梵文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_RgvedakhilAni.txt",
+   "note": "GRETIL 文件：sa_RgvedakhilAni.txt；附錄（Khila）文本",
+   "cjk": 0,
+   "words": 20182
+  }
+ ],
+ "manifest": {
+  "stream": "02_印度佛教",
+  "book": "梨俱吠陀",
+  "dir": "02_印度佛教/梨俱吠陀",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "url",
+    "url": "https://archive.org/download/hymns-of-the-rigveda-english-translation-of-the-rigveda-complete-2-volumes/Hymns%20of%20the%20Rigveda%2C%20English%20Translation%20of%20the%20Rigveda%2C%20Complete%202%20Volumes_djvu.txt",
+    "fmt": "txt",
+    "name": "rigveda_griffith",
+    "fm": {
+     "title": "The Hymns of the Rigveda（Griffith 英译，全二卷）",
+     "author": "Ralph T. H. Griffith 译",
+     "edition": "Third Edition, Complete in Two Volumes（1896）",
+     "source": "Internet Archive（扫描本 OCR 全文）",
+     "license": "公有领域（Archive.org 扫描本，1896）",
+     "note": "10 曼陀罗 1028 首颂诗全译；OCR 文本存在识别噪声，个别字符需对照纸本"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "manual",
+    "status": "未下载（现代译本，版权保护）",
+    "fm": {
+     "title": "梨俱吠陀中文选译（巫白慧《梨俱吠陀神曲选》、金克木选译等）",
+     "source": "商务印书馆 / 中国社会科学出版社等"
+    },
+    "note": "现代中文全译或选译本均受版权保护，仅登记"
+   },
+   {
+    "id": "03",
+    "kind": "url",
+    "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_Rgveda-edAufrecht.txt",
+    "fmt": "txt",
+    "name": "gretil_rgveda_aufrecht",
+    "fm": {
+     "title": "Ṛgveda（梨俱吠陀，Aufrecht 校本，梵文）",
+     "author": "古代仙人（Ṛṣi）",
+     "edition": "據 Theodor Aufrecht 校本（Bonn 1877）；Barend A. Van Nooten & Gary B. Holland 錄入，Detlef Eichler 貢獻（GRETIL）",
+     "note": "GRETIL 文件：sa_Rgveda-edAufrecht.txt；10 曼陀羅 1028 頌，頌後附 RV_ 編號",
+     "source": "GRETIL",
+     "license": "CC BY-NC-SA 4.0（Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International；GRETIL 纯文本文件头部 Licence 声明）"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "url",
+    "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_RgvedasaMhitApadapATha.txt",
+    "fmt": "txt",
+    "name": "gretil_rgveda_padapatha",
+    "fm": {
+     "title": "Ṛgveda Saṃhitā – Padapāṭha（梨俱吠陀集·逐詞本，梵文）",
+     "author": "古代仙人（Ṛṣi）",
+     "edition": "Sansknet 項目錄入（GRETIL）",
+     "note": "GRETIL 文件：sa_RgvedasaMhitApadapATha.txt；逐詞本（Padapāṭha）",
+     "source": "GRETIL",
+     "license": "CC BY-NC-SA 4.0（Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International；GRETIL 纯文本文件头部 Licence 声明）"
+    }
+   },
+   {
+    "id": "05",
+    "kind": "url",
+    "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_RgvedakhilAni.txt",
+    "fmt": "txt",
+    "name": "gretil_rgveda_khilani",
+    "fm": {
+     "title": "Ṛgveda Khilāni（梨俱吠陀附錄，梵文）",
+     "author": "古代仙人（Ṛṣi）",
+     "edition": "據 J. Scheftelowitz 校訂本（Die Apokryphen des Rgveda, Breslau 1906）；Muneo Tokunaga 錄入（GRETIL）",
+     "note": "GRETIL 文件：sa_RgvedakhilAni.txt；附錄（Khila）文本",
+     "source": "GRETIL",
+     "license": "CC BY-NC-SA 4.0（Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International；GRETIL 纯文本文件头部 Licence 声明）"
+    }
+   }
+  ]
+ }
+}

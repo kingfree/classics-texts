@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "15. [德] 康德 单纯理性限度内的宗教",
+ "dir": "08_汉译名著/哲学/015_单纯理性限度内的宗教",
+ "texts": [
+  {
+   "id": "01",
+   "title": "康德：单纯理性限度内的宗教 德文原文（Die Religion innerhalb der Grenzen der bloßen Vernunft）",
+   "status": "已获取",
+   "file": "text/01_康德：单纯理性限度内的宗教_德文原文（Die_Religion_innerhalb_der_Grenzen_der_bloßen_Vernunft）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/56182",
+   "note": "德文原文",
+   "cjk": 0,
+   "words": 86223
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "15. [德] 康德 单纯理性限度内的宗教",
+  "dir": "08_汉译名著/哲学/015_单纯理性限度内的宗教",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 56182,
+    "fm": {
+     "title": "康德：单纯理性限度内的宗教 德文原文（Die Religion innerhalb der Grenzen der bloßen Vernunft）",
+     "author": "康德",
+     "edition": "Project Gutenberg #56182",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #56182；作者 1804 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 30 年代及以前出版），美国出版满 95 年）",
+     "note": "德文原文"
+    }
+   }
+  ]
+ }
+}

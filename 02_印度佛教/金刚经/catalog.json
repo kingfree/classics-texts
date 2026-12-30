@@ -1,0 +1,522 @@
+{
+ "stream": "02_印度佛教",
+ "book": "金刚经",
+ "dir": "02_印度佛教/金刚经",
+ "texts": [
+  {
+   "id": "01",
+   "title": "金剛般若波羅蜜經（鳩摩羅什譯）",
+   "status": "已获取",
+   "file": "text/01_金剛般若波羅蜜經（鳩摩羅什譯）.md",
+   "source": "CBETA（大正藏 T08n0235）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T08/T08n0235.xml",
+   "note": "T08n0235，1卷，约5730字；底本，姚秦鳩摩羅什译",
+   "cjk": 5676,
+   "words": 150
+  },
+  {
+   "id": "02",
+   "title": "金剛般若波羅蜜經（菩提流支譯）",
+   "status": "已获取",
+   "file": "text/02_金剛般若波羅蜜經（菩提流支譯）.md",
+   "source": "CBETA（大正藏 T08n0236a）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T08/T08n0236a.xml",
+   "note": "T08n0236a，1卷，约7255字；元魏菩提流支译，异译",
+   "cjk": 7051,
+   "words": 21
+  },
+  {
+   "id": "03",
+   "title": "金剛般若波羅蜜經（菩提流支譯·別本）",
+   "status": "已获取",
+   "file": "text/03_金剛般若波羅蜜經（菩提流支譯·別本）.md",
+   "source": "CBETA（大正藏 T08n0236b）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T08/T08n0236b.xml",
+   "note": "T08n0236b，1卷，约6538字；CBETA 收录之 236 号第二本录文",
+   "cjk": 6530,
+   "words": 12
+  },
+  {
+   "id": "04",
+   "title": "金剛般若波羅蜜經（真諦譯）",
+   "status": "已获取",
+   "file": "text/04_金剛般若波羅蜜經（真諦譯）.md",
+   "source": "CBETA（大正藏 T08n0237）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T08/T08n0237.xml",
+   "note": "T08n0237，1卷，约7579字；陈真谛译，异译",
+   "cjk": 7465,
+   "words": 25
+  },
+  {
+   "id": "05",
+   "title": "金剛能斷般若波羅蜜經（笈多譯）",
+   "status": "已获取",
+   "file": "text/05_金剛能斷般若波羅蜜經（笈多譯）.md",
+   "source": "CBETA（大正藏 T08n0238）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T08/T08n0238.xml",
+   "note": "T08n0238，1卷，约7680字；隋达摩笈多译，异译",
+   "cjk": 7589,
+   "words": 25
+  },
+  {
+   "id": "06",
+   "title": "佛說能斷金剛般若波羅蜜多經（義淨譯）",
+   "status": "已获取",
+   "file": "text/06_佛說能斷金剛般若波羅蜜多經（義淨譯）.md",
+   "source": "CBETA（大正藏 T08n0239）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T08/T08n0239.xml",
+   "note": "T08n0239，1卷，约5490字；唐义净译，异译",
+   "cjk": 5453,
+   "words": 32
+  },
+  {
+   "id": "07",
+   "title": "金剛般若波羅蜜經論（世親造·菩提流支譯）",
+   "status": "已获取",
+   "file": "text/07_金剛般若波羅蜜經論（世親造·菩提流支譯）.md",
+   "source": "CBETA（大正藏 T25n1511）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T25/T25n1511.xml",
+   "note": "T25n1511，3卷，约22161字；世亲菩萨造论，元魏菩提流支译",
+   "cjk": 22001,
+   "words": 26
+  },
+  {
+   "id": "08",
+   "title": "能斷金剛般若波羅蜜多經論釋（無著頌·世親釋·義淨譯）",
+   "status": "已获取",
+   "file": "text/08_能斷金剛般若波羅蜜多經論釋（無著頌·世親釋·義淨譯）.md",
+   "source": "CBETA（大正藏 T25n1513）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T25/T25n1513.xml",
+   "note": "T25n1513，3卷，约13255字；无著造颂、世亲释，唐义净译",
+   "cjk": 13188,
+   "words": 17
+  },
+  {
+   "id": "09",
+   "title": "金剛般若經疏（智顗說）",
+   "status": "已获取",
+   "file": "text/09_金剛般若經疏（智顗說）.md",
+   "source": "CBETA（大正藏 T33n1698）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T33/T33n1698.xml",
+   "note": "T33n1698，1卷，约22282字；隋智顗说，注疏",
+   "cjk": 21453,
+   "words": 4
+  },
+  {
+   "id": "10",
+   "title": "金剛般若疏（吉藏撰）",
+   "status": "已获取",
+   "file": "text/10_金剛般若疏（吉藏撰）.md",
+   "source": "CBETA（大正藏 T33n1699）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T33/T33n1699.xml",
+   "note": "T33n1699，4卷，约59087字；隋吉藏撰，注疏",
+   "cjk": 59038,
+   "words": 81
+  },
+  {
+   "id": "11",
+   "title": "金剛般若經贊述（窺基撰）",
+   "status": "已获取",
+   "file": "text/11_金剛般若經贊述（窺基撰）.md",
+   "source": "CBETA（大正藏 T33n1700）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T33/T33n1700.xml",
+   "note": "T33n1700，2卷，约48243字；唐窥基撰，注疏",
+   "cjk": 47705,
+   "words": 98
+  },
+  {
+   "id": "12",
+   "title": "金剛般若經疏論纂要（宗密述·子璿治定）",
+   "status": "已获取",
+   "file": "text/12_金剛般若經疏論纂要（宗密述·子璿治定）.md",
+   "source": "CBETA（大正藏 T33n1701）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T33/T33n1701.xml",
+   "note": "T33n1701，2卷，约21067字；唐宗密述、宋子璿治定",
+   "cjk": 21043,
+   "words": 51
+  },
+  {
+   "id": "13",
+   "title": "金剛經纂要刊定記（子璿錄）",
+   "status": "已获取",
+   "file": "text/13_金剛經纂要刊定記（子璿錄）.md",
+   "source": "CBETA（大正藏 T33n1702）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T33/T33n1702.xml",
+   "note": "T33n1702，7卷，约85383字；宗密《纂要》之刊定记",
+   "cjk": 85356,
+   "words": 96
+  },
+  {
+   "id": "14",
+   "title": "金剛般若波羅蜜經註解（宗泐等註）",
+   "status": "已获取",
+   "file": "text/14_金剛般若波羅蜜經註解（宗泐等註）.md",
+   "source": "CBETA（大正藏 T33n1703）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T33/T33n1703.xml",
+   "note": "T33n1703，1卷，约20610字；明宗泐、如玘同注",
+   "cjk": 19529,
+   "words": 10
+  },
+  {
+   "id": "15",
+   "title": "金剛般若波羅蜜經略疏（智儼述）",
+   "status": "已获取",
+   "file": "text/15_金剛般若波羅蜜經略疏（智儼述）.md",
+   "source": "CBETA（大正藏 T33n1704）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T33/T33n1704.xml",
+   "note": "T33n1704，2卷，约17867字；唐智俨述，注疏",
+   "cjk": 17865,
+   "words": 6
+  },
+  {
+   "id": "16",
+   "title": "金剛般若論會釋（窺基撰）",
+   "status": "已获取",
+   "file": "text/16_金剛般若論會釋（窺基撰）.md",
+   "source": "CBETA（大正藏 T40n1816）",
+   "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T40/T40n1816.xml",
+   "note": "T40n1816，3卷，约132424字；窥基会释世亲《金刚般若论》",
+   "cjk": 126886,
+   "words": 507
+  },
+  {
+   "id": "17",
+   "title": "玄奘譯《能斷金剛般若波羅蜜多經》（《大般若波羅蜜多經》第九會，卷五七七，T07n0220）",
+   "status": "未单独抽取（见《大般若经》全本卷 577）",
+   "file": "",
+   "source": "CBETA 大正藏 T07n0220（大般若经全本）",
+   "note": "玄奘译本嵌于六百卷《大般若经》第九会，本目录未单独抽卷下载",
+   "cjk": 0,
+   "words": 0
+  },
+  {
+   "id": "18",
+   "title": "Vajracchedikā Prajñāpāramitā（金剛般若波羅蜜多經，梵文）",
+   "status": "已获取",
+   "file": "text/18_Vajracchedikā_Prajñāpāramitā（金剛般若波羅蜜多經，梵文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_vajracchedikA-prajJApAramitA.txt",
+   "note": "GRETIL 文件：sa_vajracchedikA-prajJApAramitA.txt；金剛經主體梵本",
+   "cjk": 0,
+   "words": 6611
+  },
+  {
+   "id": "19",
+   "title": "Vajracchedikā Prajñāpāramitā（吉爾吉特本，梵文）",
+   "status": "已获取",
+   "file": "text/19_Vajracchedikā_Prajñāpāramitā（吉爾吉特本，梵文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_vajracchedikA-prajJApAramitA-gilgit.txt",
+   "note": "GRETIL 文件：sa_vajracchedikA-prajJApAramitA-gilgit.txt；吉爾吉特（Gilgit）出土寫本系統",
+   "cjk": 0,
+   "words": 3248
+  },
+  {
+   "id": "20",
+   "title": "Vajracchedikā Prajñāpāramitā（殘片，梵文）",
+   "status": "已获取",
+   "file": "text/20_Vajracchedikā_Prajñāpāramitā（殘片，梵文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_vajracchedikA-prajJApAramitA-frag.txt",
+   "note": "GRETIL 文件：sa_vajracchedikA-prajJApAramitA-frag.txt；梵文殘片（fragments）",
+   "cjk": 0,
+   "words": 4182
+  },
+  {
+   "id": "21",
+   "title": "Kamalaśīla: Vajracchedikāṭīkā（金剛般若經注，梵文）",
+   "status": "已获取",
+   "file": "text/21_Kamalaśīla__Vajracchedikāṭīkā（金剛般若經注，梵文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_kamalazIla-vajracchedikATIkA.txt",
+   "note": "GRETIL 文件：sa_kamalazIla-vajracchedikATIkA.txt；梵文注疏",
+   "cjk": 0,
+   "words": 29276
+  }
+ ],
+ "manifest": {
+  "stream": "02_印度佛教",
+  "book": "金刚经",
+  "dir": "02_印度佛教/金刚经",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "cbeta",
+    "cbeta": "T08n0235",
+    "fm": {
+     "title": "金剛般若波羅蜜經（鳩摩羅什譯）",
+     "author": "後秦 鳩摩羅什譯",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T08n0235）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T08n0235，1卷，约5730字；底本，姚秦鳩摩羅什译"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "cbeta",
+    "cbeta": "T08n0236a",
+    "fm": {
+     "title": "金剛般若波羅蜜經（菩提流支譯）",
+     "author": "元魏 菩提流支譯",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T08n0236a）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T08n0236a，1卷，约7255字；元魏菩提流支译，异译"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "cbeta",
+    "cbeta": "T08n0236b",
+    "fm": {
+     "title": "金剛般若波羅蜜經（菩提流支譯·別本）",
+     "author": "元魏 菩提流支譯",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T08n0236b）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T08n0236b，1卷，约6538字；CBETA 收录之 236 号第二本录文"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "cbeta",
+    "cbeta": "T08n0237",
+    "fm": {
+     "title": "金剛般若波羅蜜經（真諦譯）",
+     "author": "陳 真諦譯",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T08n0237）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T08n0237，1卷，约7579字；陈真谛译，异译"
+    }
+   },
+   {
+    "id": "05",
+    "kind": "cbeta",
+    "cbeta": "T08n0238",
+    "fm": {
+     "title": "金剛能斷般若波羅蜜經（笈多譯）",
+     "author": "隋 笈多譯",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T08n0238）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T08n0238，1卷，约7680字；隋达摩笈多译，异译"
+    }
+   },
+   {
+    "id": "06",
+    "kind": "cbeta",
+    "cbeta": "T08n0239",
+    "fm": {
+     "title": "佛說能斷金剛般若波羅蜜多經（義淨譯）",
+     "author": "唐 義淨譯",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T08n0239）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T08n0239，1卷，约5490字；唐义净译，异译"
+    }
+   },
+   {
+    "id": "07",
+    "kind": "cbeta",
+    "cbeta": "T25n1511",
+    "fm": {
+     "title": "金剛般若波羅蜜經論（世親造·菩提流支譯）",
+     "author": "天親菩薩造　元魏 菩提流支譯",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T25n1511）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T25n1511，3卷，约22161字；世亲菩萨造论，元魏菩提流支译"
+    }
+   },
+   {
+    "id": "08",
+    "kind": "cbeta",
+    "cbeta": "T25n1513",
+    "fm": {
+     "title": "能斷金剛般若波羅蜜多經論釋（無著頌·世親釋·義淨譯）",
+     "author": "無著菩薩造頌　世親菩薩釋　唐 義淨譯",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T25n1513）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T25n1513，3卷，约13255字；无著造颂、世亲释，唐义净译"
+    }
+   },
+   {
+    "id": "09",
+    "kind": "cbeta",
+    "cbeta": "T33n1698",
+    "fm": {
+     "title": "金剛般若經疏（智顗說）",
+     "author": "隋 智顗說",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T33n1698）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T33n1698，1卷，约22282字；隋智顗说，注疏"
+    }
+   },
+   {
+    "id": "10",
+    "kind": "cbeta",
+    "cbeta": "T33n1699",
+    "fm": {
+     "title": "金剛般若疏（吉藏撰）",
+     "author": "隋 吉藏撰",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T33n1699）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T33n1699，4卷，约59087字；隋吉藏撰，注疏"
+    }
+   },
+   {
+    "id": "11",
+    "kind": "cbeta",
+    "cbeta": "T33n1700",
+    "fm": {
+     "title": "金剛般若經贊述（窺基撰）",
+     "author": "唐 窺基撰",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T33n1700）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T33n1700，2卷，约48243字；唐窥基撰，注疏"
+    }
+   },
+   {
+    "id": "12",
+    "kind": "cbeta",
+    "cbeta": "T33n1701",
+    "fm": {
+     "title": "金剛般若經疏論纂要（宗密述·子璿治定）",
+     "author": "唐 宗密述　宋 子璿治定",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T33n1701）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T33n1701，2卷，约21067字；唐宗密述、宋子璿治定"
+    }
+   },
+   {
+    "id": "13",
+    "kind": "cbeta",
+    "cbeta": "T33n1702",
+    "fm": {
+     "title": "金剛經纂要刊定記（子璿錄）",
+     "author": "宋 子璿錄",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T33n1702）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T33n1702，7卷，约85383字；宗密《纂要》之刊定记"
+    }
+   },
+   {
+    "id": "14",
+    "kind": "cbeta",
+    "cbeta": "T33n1703",
+    "fm": {
+     "title": "金剛般若波羅蜜經註解（宗泐等註）",
+     "author": "明 宗泐．如󰃗同註",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T33n1703）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T33n1703，1卷，约20610字；明宗泐、如玘同注"
+    }
+   },
+   {
+    "id": "15",
+    "kind": "cbeta",
+    "cbeta": "T33n1704",
+    "fm": {
+     "title": "金剛般若波羅蜜經略疏（智儼述）",
+     "author": "唐 智儼述",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T33n1704）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T33n1704，2卷，约17867字；唐智俨述，注疏"
+    }
+   },
+   {
+    "id": "16",
+    "kind": "cbeta",
+    "cbeta": "T40n1816",
+    "fm": {
+     "title": "金剛般若論會釋（窺基撰）",
+     "author": "唐 窺基撰",
+     "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+     "source": "CBETA（大正藏 T40n1816）",
+     "license": "CBETA 授权（非营利使用，需注明出处）",
+     "note": "T40n1816，3卷，约132424字；窥基会释世亲《金刚般若论》"
+    }
+   },
+   {
+    "id": "17",
+    "kind": "manual",
+    "status": "未单独抽取（见《大般若经》全本卷 577）",
+    "fm": {
+     "title": "玄奘譯《能斷金剛般若波羅蜜多經》（《大般若波羅蜜多經》第九會，卷五七七，T07n0220）",
+     "source": "CBETA 大正藏 T07n0220（大般若经全本）"
+    },
+    "note": "玄奘译本嵌于六百卷《大般若经》第九会，本目录未单独抽卷下载"
+   },
+   {
+    "id": "18",
+    "kind": "url",
+    "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_vajracchedikA-prajJApAramitA.txt",
+    "fmt": "txt",
+    "name": "gretil_vajracchedika",
+    "fm": {
+     "title": "Vajracchedikā Prajñāpāramitā（金剛般若波羅蜜多經，梵文）",
+     "author": "佚名（大乘般若部）",
+     "edition": "GRETIL 梵文校本（Digital Sanskrit Buddhist Canon 錄入，legacy: bsu051_u.htm）",
+     "note": "GRETIL 文件：sa_vajracchedikA-prajJApAramitA.txt；金剛經主體梵本",
+     "source": "GRETIL",
+     "license": "CC BY-NC-SA 4.0（Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International；GRETIL 纯文本文件头部 Licence 声明）"
+    }
+   },
+   {
+    "id": "19",
+    "kind": "url",
+    "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_vajracchedikA-prajJApAramitA-gilgit.txt",
+    "fmt": "txt",
+    "name": "gretil_vajracchedika_gilgit",
+    "fm": {
+     "title": "Vajracchedikā Prajñāpāramitā（吉爾吉特本，梵文）",
+     "author": "佚名（大乘般若部）",
+     "edition": "Gilgit 寫本；Klaus Wille 校錄（legacy: vchedpgu.htm）",
+     "note": "GRETIL 文件：sa_vajracchedikA-prajJApAramitA-gilgit.txt；吉爾吉特（Gilgit）出土寫本系統",
+     "source": "GRETIL",
+     "license": "CC BY-NC-SA 4.0（Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International；GRETIL 纯文本文件头部 Licence 声明）"
+    }
+   },
+   {
+    "id": "20",
+    "kind": "url",
+    "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_vajracchedikA-prajJApAramitA-frag.txt",
+    "fmt": "txt",
+    "name": "gretil_vajracchedika_frag",
+    "fm": {
+     "title": "Vajracchedikā Prajñāpāramitā（殘片，梵文）",
+     "author": "佚名（大乘般若部）",
+     "edition": "Klaus Wille 校錄；據 Paul Harrison & Shogo Watanabe 校本（legacy: vchedppu.htm）",
+     "note": "GRETIL 文件：sa_vajracchedikA-prajJApAramitA-frag.txt；梵文殘片（fragments）",
+     "source": "GRETIL",
+     "license": "CC BY-NC-SA 4.0（Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International；GRETIL 纯文本文件头部 Licence 声明）"
+    }
+   },
+   {
+    "id": "21",
+    "kind": "url",
+    "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_kamalazIla-vajracchedikATIkA.txt",
+    "fmt": "txt",
+    "name": "gretil_vajracchedika_tika",
+    "fm": {
+     "title": "Kamalaśīla: Vajracchedikāṭīkā（金剛般若經注，梵文）",
+     "author": "Kamalaśīla（蓮華戒）",
+     "edition": "GRETIL 梵文校本（Digital Sanskrit Buddhist Canon 錄入，legacy: kamvchtu.htm）",
+     "note": "GRETIL 文件：sa_kamalazIla-vajracchedikATIkA.txt；梵文注疏",
+     "source": "GRETIL",
+     "license": "CC BY-NC-SA 4.0（Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International；GRETIL 纯文本文件头部 Licence 声明）"
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,138 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "资本论第一卷",
+ "dir": "03_希腊罗马基督教/资本论第一卷",
+ "texts": [
+  {
+   "id": "01",
+   "title": "资本论 第一卷（Capital: A Critical Analysis of Capitalist Production，Moore & Aveling 英译，1887）",
+   "status": "已获取",
+   "file": "text/01_资本论_第一卷（Capital__A_Critical_Analysis_of_Capitalist_Production，Moore_&_Aveling_英译，1887）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/in.ernet.dli.2015.237003/2015.237003.Capital-Vol-i_djvu.txt",
+   "note": "首个英译本全本；OCR 纯文本",
+   "cjk": 0,
+   "words": 362469
+  },
+  {
+   "id": "02",
+   "title": "资本论 第一卷（Capital: A Critique of Political Economy, Vol. I，Moore & Aveling 英译，1906）",
+   "status": "已获取",
+   "file": "text/02_资本论_第一卷（Capital__A_Critique_of_Political_Economy,_Vol._I，Moore_&_Aveling_英译，1906）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/capitalcritiqueo00marxuoft/capitalcritiqueo00marxuoft_djvu.txt",
+   "note": "美国版英译；OCR 纯文本",
+   "cjk": 0,
+   "words": 352005
+  },
+  {
+   "id": "03",
+   "title": "资本论 第一卷（Das Kapital. Kritik der politischen Oekonomie，德文初版，1867）",
+   "status": "已获取",
+   "file": "text/03_资本论_第一卷（Das_Kapital._Kritik_der_politischen_Oekonomie，德文初版，1867）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/kapital-1-1867/Kapital1_1867_djvu.txt",
+   "note": "德文原文初版（Buch I）；OCR 纯文本",
+   "cjk": 0,
+   "words": 307290
+  },
+  {
+   "id": "04",
+   "title": "资本论 第一卷（Das Kapital，德文第二版，1872）",
+   "status": "已获取",
+   "file": "text/04_资本论_第一卷（Das_Kapital，德文第二版，1872）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/bub_gb_xCMpAAAAYAAJ/bub_gb_xCMpAAAAYAAJ_djvu.txt",
+   "note": "德文原文第二版；OCR 纯文本",
+   "cjk": 0,
+   "words": 293852
+  },
+  {
+   "id": "05",
+   "title": "资本论现代译本（Fowkes/Penguin 1976；人民出版社中译等）",
+   "status": "未下载（现代版权译本，版权保护）",
+   "file": "",
+   "source": "Penguin / 人民出版社等",
+   "note": "现代版权译本，仅登记未下载",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "资本论第一卷",
+  "dir": "03_希腊罗马基督教/资本论第一卷",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "url",
+    "url": "https://archive.org/download/in.ernet.dli.2015.237003/2015.237003.Capital-Vol-i_djvu.txt",
+    "fmt": "txt",
+    "name": "marx_capital_1887_moore_aveling",
+    "fm": {
+     "title": "资本论 第一卷（Capital: A Critical Analysis of Capitalist Production，Moore & Aveling 英译，1887）",
+     "author": "马克思",
+     "edition": "Swan Sonnenschein 1887（恩格斯编，Moore & Aveling 译，首个英译本）",
+     "source": "archive.org",
+     "license": "公有领域（archive.org / Digital Library of India 扫描本，Samuel Moore、Edward Aveling 译，1887）",
+     "note": "首个英译本全本；OCR 纯文本"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "url",
+    "url": "https://archive.org/download/capitalcritiqueo00marxuoft/capitalcritiqueo00marxuoft_djvu.txt",
+    "fmt": "txt",
+    "name": "marx_capital_1906_kerr",
+    "fm": {
+     "title": "资本论 第一卷（Capital: A Critique of Political Economy, Vol. I，Moore & Aveling 英译，1906）",
+     "author": "马克思",
+     "edition": "Charles H. Kerr 1906（International Library）",
+     "source": "archive.org",
+     "license": "公有领域（archive.org 扫描本，Moore & Aveling 译，1906）",
+     "note": "美国版英译；OCR 纯文本"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "url",
+    "url": "https://archive.org/download/kapital-1-1867/Kapital1_1867_djvu.txt",
+    "fmt": "txt",
+    "name": "marx_kapital_1867",
+    "fm": {
+     "title": "资本论 第一卷（Das Kapital. Kritik der politischen Oekonomie，德文初版，1867）",
+     "author": "马克思",
+     "edition": "Otto Meissner, Hamburg 1867（初版）",
+     "source": "archive.org",
+     "license": "公有领域（archive.org 扫描本，德文初版，1867）",
+     "note": "德文原文初版（Buch I）；OCR 纯文本"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "url",
+    "url": "https://archive.org/download/bub_gb_xCMpAAAAYAAJ/bub_gb_xCMpAAAAYAAJ_djvu.txt",
+    "fmt": "txt",
+    "name": "marx_kapital_1872",
+    "fm": {
+     "title": "资本论 第一卷（Das Kapital，德文第二版，1872）",
+     "author": "马克思",
+     "edition": "Otto Meissner, Hamburg 1872（第二版）",
+     "source": "archive.org",
+     "license": "公有领域（archive.org 扫描本，德文第二版，1872）",
+     "note": "德文原文第二版；OCR 纯文本"
+    }
+   },
+   {
+    "id": "05",
+    "kind": "manual",
+    "status": "未下载（现代版权译本，版权保护）",
+    "fm": {
+     "title": "资本论现代译本（Fowkes/Penguin 1976；人民出版社中译等）",
+     "source": "Penguin / 人民出版社等"
+    },
+    "note": "现代版权译本，仅登记未下载"
+   }
+  ]
+ }
+}

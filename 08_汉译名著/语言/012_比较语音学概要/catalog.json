@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "12. [法] 保尔·巴西 比较语音学概要",
+ "dir": "08_汉译名著/语言/012_比较语音学概要",
+ "texts": [
+  {
+   "id": "01",
+   "title": "保尔·巴西：比较语音学概要（Petite phonétique comparée des principales langues européennes，法文原文）",
+   "status": "已获取",
+   "file": "text/01_保尔·巴西：比较语音学概要（Petite_phonétique_comparée_des_principales_langues_européennes，法文原文）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/petitephontiqu00passuoft/petitephontiqu00passuoft_djvu.txt",
+   "note": "法文原文",
+   "cjk": 0,
+   "words": 40749
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "12. [法] 保尔·巴西 比较语音学概要",
+  "dir": "08_汉译名著/语言/012_比较语音学概要",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/petitephontiqu00passuoft/petitephontiqu00passuoft_djvu.txt",
+    "fmt": "txt",
+    "name": "petitephontiqu00passuoft",
+    "fm": {
+     "title": "保尔·巴西：比较语音学概要（Petite phonétique comparée des principales langues européennes，法文原文）",
+     "author": "保尔·巴西",
+     "edition": "1906 年初版（archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（作者 1940 年卒，逝世满 70 年（英/欧）；1906 年初版，美国出版满 95 年）",
+     "note": "法文原文"
+    },
+    "path": "（本地源件，未随库发布）"
+   }
+  ]
+ }
+}

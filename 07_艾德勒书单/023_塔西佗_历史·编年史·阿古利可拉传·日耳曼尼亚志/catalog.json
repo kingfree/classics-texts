@@ -1,0 +1,86 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "23. 塔西佗 《历史》《编年史》《阿古利可拉传》《日耳曼尼亚志》",
+ "dir": "07_艾德勒书单/023_塔西佗_历史·编年史·阿古利可拉传·日耳曼尼亚志",
+ "texts": [
+  {
+   "id": "01",
+   "title": "塔西佗：历史 卷一至二（Tacitus: The Histories, Volumes I and II）",
+   "status": "已获取",
+   "file": "text/01_塔西佗：历史_卷一至二（Tacitus__The_Histories,_Volumes_I_and_II）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/16927",
+   "note": "英译",
+   "cjk": 0,
+   "words": 113826
+  },
+  {
+   "id": "02",
+   "title": "塔西佗：日耳曼尼亚志与阿古利可拉传（The Germany and the Agricola of Tacitus）",
+   "status": "已获取",
+   "file": "text/02_塔西佗：日耳曼尼亚志与阿古利可拉传（The_Germany_and_the_Agricola_of_Tacitus）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/7524",
+   "note": "英译",
+   "cjk": 0,
+   "words": 47678
+  },
+  {
+   "id": "03",
+   "title": "塔西佗：编年史 卷首六卷节译（The Reign of Tiberius, Out of the First Six Annals of Tacitus）",
+   "status": "已获取",
+   "file": "text/03_塔西佗：编年史_卷首六卷节译（The_Reign_of_Tiberius,_Out_of_the_First_Six_Annals_of_Tacitus）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/7959",
+   "note": "编年史摘译",
+   "cjk": 0,
+   "words": 104884
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "23. 塔西佗 《历史》《编年史》《阿古利可拉传》《日耳曼尼亚志》",
+  "dir": "07_艾德勒书单/023_塔西佗_历史·编年史·阿古利可拉传·日耳曼尼亚志",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 16927,
+    "fm": {
+     "title": "塔西佗：历史 卷一至二（Tacitus: The Histories, Volumes I and II）",
+     "author": "塔西佗",
+     "edition": "Project Gutenberg #16927",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #16927；作者 120 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英译"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 7524,
+    "fm": {
+     "title": "塔西佗：日耳曼尼亚志与阿古利可拉传（The Germany and the Agricola of Tacitus）",
+     "author": "塔西佗",
+     "edition": "Project Gutenberg #7524",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #7524；作者 120 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英译"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "gutenberg",
+    "ebook": 7959,
+    "fm": {
+     "title": "塔西佗：编年史 卷首六卷节译（The Reign of Tiberius, Out of the First Six Annals of Tacitus）",
+     "author": "塔西佗",
+     "edition": "Project Gutenberg #7959",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #7959；作者 120 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "编年史摘译"
+    }
+   }
+  ]
+ }
+}

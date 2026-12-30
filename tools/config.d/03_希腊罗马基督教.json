@@ -1,0 +1,99 @@
+{
+  "books": [
+    {
+      "match": "莎士比亚全集/text/01_莎士比亚全集",
+      "disable": ["pageMarker"],
+      "note": "十四行诗每首的编号（2/3/4…）是独立成行的诗题编号，被误当页码删除；该文件韵文已由韵文保护跳过重排"
+    },
+    {
+      "match": "神曲/text/03_La_Divina_Commedia",
+      "disable": ["reflow"],
+      "note": "意大利文原文诗体（Campi 校本），reflow 把三行诗节连成散文（如 Purgatorio 卷三『Ed un di loro incominciò…』三行被并成一行），保留原行结构"
+    },
+    {
+      "match": "神曲/text/04_La_Divina_Commedia",
+      "disable": ["reflow"],
+      "note": "同上：意大利文原文诗体，reflow 会合并诗行"
+    },
+    {
+      "match": "神曲/text/05_La_Divina_Commedia",
+      "disable": ["reflow"],
+      "note": "同上：意大利文原文诗体，reflow 会合并诗行"
+    },
+    {
+      "match": "物性论/text/03_物性论",
+      "disable": ["reflow"],
+      "note": "卢克莱修拉丁文诗体（Wakefield 校本），reflow 会把六音步诗行连成一行"
+    },
+    {
+      "match": "物性论/text/04_物性论_卷一",
+      "disable": ["reflow"],
+      "note": "Munro 拉丁文与英译对照诗体，reflow 把拉丁文六音步诗行合并（如『concelebras, per te…』）"
+    },
+    {
+      "match": "物性论/text/05_物性论_卷二",
+      "disable": ["reflow"],
+      "note": "Munro 拉丁文与英译对照诗体，reflow 会合并诗行"
+    },
+    {
+      "match": "审判/text/01_Der_Prozess",
+      "disable": ["mojibake"],
+      "note": "德语词尾 ß 紧跟弯引号（如 groß/das Schloß）被 mojibake 误判为 UTF-8 字节对，改成 U+07D3 等生僻字符；全为误报，关闭 mojibake"
+    },
+    {
+      "match": "城堡/text/01_Das_Schloß",
+      "disable": ["mojibake"],
+      "note": "同上：ß+弯引号 被误判（Gewiß, Schloß），改成 U+07D3；全为误报"
+    },
+    {
+      "match": "梦的解析/text/01_梦的解析（Die_Traumdeutung，德文原著）",
+      "disable": ["mojibake"],
+      "note": "德语 ß+引号 被 mojibake 误判；误报"
+    },
+    {
+      "match": "梦的解析/text/02_梦的解析（Die_Traumdeutung，德文，第_3_版增订本",
+      "disable": ["mojibake"],
+      "note": "德语 ß+引号/ß+¬ 被 mojibake 误判为 UTF-8 字节对（12 处误报）"
+    },
+    {
+      "match": "沉思集/text/27532_沉思集",
+      "disable": ["mojibake"],
+      "note": "德语 »weiß« 的 ß+« 被 mojibake 误判，改成 U+07EB；误报"
+    },
+    {
+      "match": "浮士德/text/2229_浮士德_第一部",
+      "disable": ["mojibake"],
+      "note": "德语 Ließ’ 的 ß+’ 被 mojibake 误判，改成 U+07D2；误报"
+    },
+    {
+      "match": "资本论第一卷/text/02_资本论_第一卷",
+      "disable": ["mojibake"],
+      "note": "法语 difficulté”— 的 é+” 被 mojibake 误判改成「锗」；误报"
+    },
+    {
+      "match": "伊利亚特/text/03_伊利亚特（Alexander_Pope",
+      "disable": ["mojibake", "pageMarker"],
+      "note": "mojibake 把 ‚GRÆCIÆ’ 的 Æ+” 误改；pageMarker 把 Pope 注[N] 的脚注编号行（[116] 等 24 处）当页码删，保留脚注编号"
+    },
+    {
+      "match": "随笔集/text/05_Essais_de_Montaigne_卷四",
+      "disable": ["mojibake"],
+      "note": "法语 Ç’a esté 的 Ç’ 被 mojibake 误改「ǒ」；误报"
+    },
+    {
+      "match": "哲学的慰藉/text/03_哲学的慰藉（Chaucer",
+      "disable": ["mojibake", "pageMarker"],
+      "note": "mojibake 把 ‚PHILOSOPHIÆ’ 的 Æ” 误改；pageMarker 把 Boethius 引诗的节次号（136/137/138…）当页码删，保留韵文编号"
+    },
+    {
+      "match": "奥德赛/text/05_奥德赛（William_Cowper",
+      "disable": ["pageMarker"],
+      "note": "pageMarker 把脚注编号行 [25]/[36]/[77]/[111]/[112] 当页码删，破坏脚注编号；保留"
+    },
+    {
+      "match": "资本论第一卷/text/01_资本论_第一卷",
+      "disable": ["pageMarker"],
+      "note": "pageMarker 删了索引条目里的页码引用（—359— / —523— / 803 等 8 处），索引引用是正文表格单元格；保留"
+    }
+  ]
+}

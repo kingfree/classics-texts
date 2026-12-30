@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "246. [英] 休谟 自然宗教对话录",
+ "dir": "08_汉译名著/哲学/246_自然宗教对话录",
+ "texts": [
+  {
+   "id": "01",
+   "title": "休谟：自然宗教对话录（Dialogues Concerning Natural Religion，英文原著）",
+   "status": "已获取",
+   "file": "text/01_休谟：自然宗教对话录（Dialogues_Concerning_Natural_Religion，英文原著）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/4583",
+   "note": "英文原著",
+   "cjk": 0,
+   "words": 35919
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "246. [英] 休谟 自然宗教对话录",
+  "dir": "08_汉译名著/哲学/246_自然宗教对话录",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 4583,
+    "fm": {
+     "title": "休谟：自然宗教对话录（Dialogues Concerning Natural Religion，英文原著）",
+     "author": "休谟",
+     "edition": "Project Gutenberg #4583",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #4583；作者 1776 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 30 年代及以前出版），美国出版满 95 年）",
+     "note": "英文原著"
+    }
+   }
+  ]
+ }
+}

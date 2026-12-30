@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "141_政府片论",
+ "dir": "08_汉译名著/政治法律社会学/141_政府片论",
+ "texts": [
+  {
+   "id": "01",
+   "title": "边沁：政府片论（A Fragment on Government，英文原文）",
+   "status": "已获取",
+   "file": "text/01_边沁：政府片论（A_Fragment_on_Government，英文原文）.md",
+   "source": "维基文库",
+   "url": "https://en.wikisource.org/wiki/A%20fragment%20on%20government",
+   "note": "",
+   "cjk": 0,
+   "words": 43906
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "141_政府片论",
+  "dir": "08_汉译名著/政治法律社会学/141_政府片论",
+  "texts": [
+   {
+    "kind": "wikisource-batch",
+    "site": "en.wikisource.org",
+    "title": "A fragment on government",
+    "index": "A fragment on government",
+    "prefix": "A fragment on government/",
+    "fm": {
+     "author": "[英] 边沁",
+     "source": "维基文库",
+     "license": "公有领域（作者逝世逾 70 年；维基文库开放校对文本）",
+     "edition": "1776 年英文原刊本（维基文库校本）",
+     "note": "",
+     "title": "边沁：政府片论（A Fragment on Government，英文原文）"
+    },
+    "id": "01"
+   }
+  ]
+ }
+}

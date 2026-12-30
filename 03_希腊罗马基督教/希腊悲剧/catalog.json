@@ -1,0 +1,322 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "希腊悲剧",
+ "dir": "03_希腊罗马基督教/希腊悲剧",
+ "texts": [
+  {
+   "id": "01",
+   "title": "埃斯库罗斯悲剧集（E. H. Plumptre 诗体译本）",
+   "status": "已获取",
+   "file": "text/01_埃斯库罗斯悲剧集（E._H._Plumptre_诗体译本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/53174",
+   "note": "存世七剧及残篇，按年代排列",
+   "cjk": 0,
+   "words": 102488
+  },
+  {
+   "id": "02",
+   "title": "埃斯库罗斯四剧（E. D. A. Morshead 诗体译本）",
+   "status": "已获取",
+   "file": "text/02_埃斯库罗斯四剧（E._D._A._Morshead_诗体译本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/8714",
+   "note": "《乞援人》《波斯人》《七将攻忒拜》《被缚的普罗米修斯》",
+   "cjk": 0,
+   "words": 41414
+  },
+  {
+   "id": "03",
+   "title": "索福克勒斯七剧（Lewis Campbell 诗体译本）",
+   "status": "已获取",
+   "file": "text/03_索福克勒斯七剧（Lewis_Campbell_诗体译本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/14484",
+   "note": "存世七剧全译",
+   "cjk": 0,
+   "words": 92648
+  },
+  {
+   "id": "04",
+   "title": "索福克勒斯：俄狄浦斯三部曲（F. Storr 译本）",
+   "status": "已获取",
+   "file": "text/04_索福克勒斯：俄狄浦斯三部曲（F._Storr_译本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/31",
+   "note": "《俄狄浦斯王》《俄狄浦斯在科罗诺斯》《安提戈涅》",
+   "cjk": 0,
+   "words": 37794
+  },
+  {
+   "id": "05",
+   "title": "欧里庇得斯悲剧集 卷一（T. A. Buckley 译本）",
+   "status": "已获取",
+   "file": "text/05_欧里庇得斯悲剧集_卷一（T._A._Buckley_译本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/15081",
+   "note": "10 剧：赫卡柏、俄瑞斯忒斯、腓尼基妇女、美狄亚、希波吕托斯、阿尔刻提斯、酒神的伴侣、赫拉克勒斯的儿女、伊菲革涅亚在奥利斯、伊菲革涅亚在陶洛斯",
+   "cjk": 0,
+   "words": 150713
+  },
+  {
+   "id": "06",
+   "title": "欧里庇得斯：赫卡柏及其他剧作（Michael Wodhull 诗体译本）",
+   "status": "已获取",
+   "file": "text/06_欧里庇得斯：赫卡柏及其他剧作（Michael_Wodhull_诗体译本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/77336",
+   "note": "Morley's Universal Library 选本，诗体译本",
+   "cjk": 0,
+   "words": 93666
+  },
+  {
+   "id": "07",
+   "title": "阿里斯托芬喜剧十一种 卷一",
+   "status": "已获取",
+   "file": "text/07_阿里斯托芬喜剧十一种_卷一.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/8688",
+   "note": "《十一种喜剧》卷一：阿卡奈人、骑士、云、黄蜂、和平、鸟",
+   "cjk": 0,
+   "words": 87848
+  },
+  {
+   "id": "08",
+   "title": "阿里斯托芬喜剧十一种 卷二",
+   "status": "已获取",
+   "file": "text/08_阿里斯托芬喜剧十一种_卷二.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/8689",
+   "note": "《十一种喜剧》卷二：吕西斯特拉塔、地母节妇女、蛙、议会妇女、财神",
+   "cjk": 0,
+   "words": 103758
+  },
+  {
+   "id": "09",
+   "title": "埃斯库罗斯存世七剧（希腊文原文，Perseus 校本）",
+   "status": "已获取",
+   "file": "text/09_埃斯库罗斯存世七剧（希腊文原文，Perseus_校本）.md",
+   "source": "Perseus Digital Library",
+   "url": "",
+   "note": "七剧希腊文原文：乞援人、波斯人、被缚的普罗米修斯、七将攻忒拜、阿伽门农、奠酒人、复仇女神",
+   "cjk": 0,
+   "words": 11
+  },
+  {
+   "id": "10",
+   "title": "索福克勒斯存世七剧（希腊文原文，Perseus 校本）",
+   "status": "已获取",
+   "file": "text/10_索福克勒斯存世七剧（希腊文原文，Perseus_校本）.md",
+   "source": "Perseus Digital Library",
+   "url": "",
+   "note": "七剧希腊文原文：特拉基斯少女、安提戈涅、埃阿斯、俄狄浦斯王、厄勒克特拉、菲罗克忒忒斯、俄狄浦斯在科罗诺斯",
+   "cjk": 0,
+   "words": 10
+  },
+  {
+   "id": "11",
+   "title": "欧里庇得斯存世剧本（希腊文原文，Perseus 校本）",
+   "status": "已获取",
+   "file": "text/11_欧里庇得斯存世剧本（希腊文原文，Perseus_校本）.md",
+   "source": "Perseus Digital Library",
+   "url": "",
+   "note": "19 种希腊文原文：独眼巨人、阿尔刻提斯、美狄亚、赫拉克勒斯的儿女、希波吕托斯、安德洛玛刻、赫卡柏、乞援人、赫拉克勒斯、伊翁、特洛伊妇女、厄勒克特拉、伊菲革涅亚在陶洛斯、海伦、腓尼基妇女、俄瑞斯忒斯、酒神的伴侣、伊菲革涅亚在奥利斯、瑞索斯",
+   "cjk": 0,
+   "words": 28
+  },
+  {
+   "id": "12",
+   "title": "阿里斯托芬喜剧十一种（希腊文原文，Perseus 校本）",
+   "status": "已获取",
+   "file": "text/12_阿里斯托芬喜剧十一种（希腊文原文，Perseus_校本）.md",
+   "source": "Perseus Digital Library",
+   "url": "",
+   "note": "存世 11 部喜剧希腊文原文",
+   "cjk": 0,
+   "words": 12
+  },
+  {
+   "id": "13",
+   "title": "希腊悲剧现代译本（Loeb 新版、Penguin Classics、Chicago 等）",
+   "status": "未下载（现代版权译本，版权保护）",
+   "file": "",
+   "source": "Harvard University Press / Penguin / University of Chicago Press",
+   "note": "现代版权译本，仅登记未下载",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "希腊悲剧",
+  "dir": "03_希腊罗马基督教/希腊悲剧",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 53174,
+    "fm": {
+     "title": "埃斯库罗斯悲剧集（E. H. Plumptre 诗体译本）",
+     "author": "埃斯库罗斯",
+     "edition": "Project Gutenberg #53174（1901）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #53174，E. H. Plumptre 译）",
+     "note": "存世七剧及残篇，按年代排列"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 8714,
+    "fm": {
+     "title": "埃斯库罗斯四剧（E. D. A. Morshead 诗体译本）",
+     "author": "埃斯库罗斯",
+     "edition": "Project Gutenberg #8714",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #8714，E. D. A. Morshead 译）",
+     "note": "《乞援人》《波斯人》《七将攻忒拜》《被缚的普罗米修斯》"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "gutenberg",
+    "ebook": 14484,
+    "fm": {
+     "title": "索福克勒斯七剧（Lewis Campbell 诗体译本）",
+     "author": "索福克勒斯",
+     "edition": "Project Gutenberg #14484（1906）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #14484，Lewis Campbell 译）",
+     "note": "存世七剧全译"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "gutenberg",
+    "ebook": 31,
+    "fm": {
+     "title": "索福克勒斯：俄狄浦斯三部曲（F. Storr 译本）",
+     "author": "索福克勒斯",
+     "edition": "Project Gutenberg #31",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #31，F. Storr 译）",
+     "note": "《俄狄浦斯王》《俄狄浦斯在科罗诺斯》《安提戈涅》"
+    }
+   },
+   {
+    "id": "05",
+    "kind": "gutenberg",
+    "ebook": 15081,
+    "fm": {
+     "title": "欧里庇得斯悲剧集 卷一（T. A. Buckley 译本）",
+     "author": "欧里庇得斯",
+     "edition": "Project Gutenberg #15081（1892）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #15081，Theodore Alois Buckley 译）",
+     "note": "10 剧：赫卡柏、俄瑞斯忒斯、腓尼基妇女、美狄亚、希波吕托斯、阿尔刻提斯、酒神的伴侣、赫拉克勒斯的儿女、伊菲革涅亚在奥利斯、伊菲革涅亚在陶洛斯"
+    }
+   },
+   {
+    "id": "06",
+    "kind": "gutenberg",
+    "ebook": 77336,
+    "fm": {
+     "title": "欧里庇得斯：赫卡柏及其他剧作（Michael Wodhull 诗体译本）",
+     "author": "欧里庇得斯",
+     "edition": "Project Gutenberg #77336（1888）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #77336，Michael Wodhull 译）",
+     "note": "Morley's Universal Library 选本，诗体译本"
+    }
+   },
+   {
+    "id": "07",
+    "kind": "gutenberg",
+    "ebook": 8688,
+    "fm": {
+     "title": "阿里斯托芬喜剧十一种 卷一",
+     "author": "阿里斯托芬",
+     "edition": "Project Gutenberg #8688",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #8688，Athenian Society 译本（1912））",
+     "note": "《十一种喜剧》卷一：阿卡奈人、骑士、云、黄蜂、和平、鸟"
+    }
+   },
+   {
+    "id": "08",
+    "kind": "gutenberg",
+    "ebook": 8689,
+    "fm": {
+     "title": "阿里斯托芬喜剧十一种 卷二",
+     "author": "阿里斯托芬",
+     "edition": "Project Gutenberg #8689",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #8689，Athenian Society 译本（1912））",
+     "note": "《十一种喜剧》卷二：吕西斯特拉塔、地母节妇女、蛙、议会妇女、财神"
+    }
+   },
+   {
+    "id": "09",
+    "kind": "txt",
+    "path": "03_希腊罗马基督教/希腊悲剧/sources/perseus_aeschylus_grc.txt",
+    "fm": {
+     "title": "埃斯库罗斯存世七剧（希腊文原文，Perseus 校本）",
+     "author": "埃斯库罗斯",
+     "edition": "Perseus Digital Library（canonical-greekLit: tlg0085）",
+     "source": "Perseus Digital Library",
+     "license": "CC BY-SA 3.0（Perseus Digital Library，古希腊文校本）",
+     "note": "七剧希腊文原文：乞援人、波斯人、被缚的普罗米修斯、七将攻忒拜、阿伽门农、奠酒人、复仇女神"
+    }
+   },
+   {
+    "id": "10",
+    "kind": "txt",
+    "path": "03_希腊罗马基督教/希腊悲剧/sources/perseus_sophocles_grc.txt",
+    "fm": {
+     "title": "索福克勒斯存世七剧（希腊文原文，Perseus 校本）",
+     "author": "索福克勒斯",
+     "edition": "Perseus Digital Library（canonical-greekLit: tlg0011）",
+     "source": "Perseus Digital Library",
+     "license": "CC BY-SA 3.0（Perseus Digital Library，古希腊文校本）",
+     "note": "七剧希腊文原文：特拉基斯少女、安提戈涅、埃阿斯、俄狄浦斯王、厄勒克特拉、菲罗克忒忒斯、俄狄浦斯在科罗诺斯"
+    }
+   },
+   {
+    "id": "11",
+    "kind": "txt",
+    "path": "03_希腊罗马基督教/希腊悲剧/sources/perseus_euripides_grc.txt",
+    "fm": {
+     "title": "欧里庇得斯存世剧本（希腊文原文，Perseus 校本）",
+     "author": "欧里庇得斯",
+     "edition": "Perseus Digital Library（canonical-greekLit: tlg0006）",
+     "source": "Perseus Digital Library",
+     "license": "CC BY-SA 3.0（Perseus Digital Library，古希腊文校本）",
+     "note": "19 种希腊文原文：独眼巨人、阿尔刻提斯、美狄亚、赫拉克勒斯的儿女、希波吕托斯、安德洛玛刻、赫卡柏、乞援人、赫拉克勒斯、伊翁、特洛伊妇女、厄勒克特拉、伊菲革涅亚在陶洛斯、海伦、腓尼基妇女、俄瑞斯忒斯、酒神的伴侣、伊菲革涅亚在奥利斯、瑞索斯"
+    }
+   },
+   {
+    "id": "12",
+    "kind": "txt",
+    "path": "03_希腊罗马基督教/希腊悲剧/sources/perseus_aristophanes_grc.txt",
+    "fm": {
+     "title": "阿里斯托芬喜剧十一种（希腊文原文，Perseus 校本）",
+     "author": "阿里斯托芬",
+     "edition": "Perseus Digital Library（canonical-greekLit: tlg0019）",
+     "source": "Perseus Digital Library",
+     "license": "CC BY-SA 3.0（Perseus Digital Library，古希腊文校本）",
+     "note": "存世 11 部喜剧希腊文原文"
+    }
+   },
+   {
+    "id": "13",
+    "kind": "manual",
+    "status": "未下载（现代版权译本，版权保护）",
+    "fm": {
+     "title": "希腊悲剧现代译本（Loeb 新版、Penguin Classics、Chicago 等）",
+     "source": "Harvard University Press / Penguin / University of Chicago Press"
+    },
+    "note": "现代版权译本，仅登记未下载"
+   }
+  ]
+ }
+}

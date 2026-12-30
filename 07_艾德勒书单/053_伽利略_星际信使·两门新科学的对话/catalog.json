@@ -1,0 +1,60 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "53. 伽利略 《星际信使》《两门新科学的对话》",
+ "dir": "07_艾德勒书单/053_伽利略_星际信使·两门新科学的对话",
+ "texts": [
+  {
+   "id": "01",
+   "title": "伽利略：星际信使（The sidereal messenger of Galileo Galilei）",
+   "status": "已获取",
+   "file": "text/01_伽利略：星际信使（The_sidereal_messenger_of_Galileo_Galilei）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/46036",
+   "note": "附开普勒《屈光学》序",
+   "cjk": 0,
+   "words": 25949
+  },
+  {
+   "id": "02",
+   "title": "伽利略 《星际信使》《两门新科学的对话》（未获取部分）",
+   "status": "未获取（《两门新科学的对话》Gutenberg 未检出）",
+   "file": "",
+   "source": "Project Gutenberg",
+   "note": "尝试来源：Project Gutenberg（Galileo / two new sciences 无结果）；archive.org（Crew & de Salvio 1914 英译）；维基文库（无）",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "53. 伽利略 《星际信使》《两门新科学的对话》",
+  "dir": "07_艾德勒书单/053_伽利略_星际信使·两门新科学的对话",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 46036,
+    "fm": {
+     "title": "伽利略：星际信使（The sidereal messenger of Galileo Galilei）",
+     "author": "伽利略",
+     "edition": "Project Gutenberg #46036",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #46036；作者 1642 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "附开普勒《屈光学》序"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "manual",
+    "status": "未获取（《两门新科学的对话》Gutenberg 未检出）",
+    "fm": {
+     "title": "伽利略 《星际信使》《两门新科学的对话》（未获取部分）",
+     "author": "伽利略",
+     "source": "Project Gutenberg",
+     "note": "尝试来源：Project Gutenberg（Galileo / two new sciences 无结果）；archive.org（Crew & de Salvio 1914 英译）；维基文库（无）"
+    },
+    "note": "尝试来源：Project Gutenberg（Galileo / two new sciences 无结果）；archive.org（Crew & de Salvio 1914 英译）；维基文库（无）"
+   }
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "113_托克维尔回忆录",
+ "dir": "08_汉译名著/政治法律社会学/113_托克维尔回忆录",
+ "texts": [
+  {
+   "id": "01",
+   "title": "托克维尔：托克维尔回忆录（The Recollections of Alexis de Tocqueville，英译）",
+   "status": "已获取",
+   "file": "text/01_托克维尔：托克维尔回忆录（The_Recollections_of_Alexis_de_Tocqueville，英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/37892",
+   "note": "原文为法文",
+   "cjk": 0,
+   "words": 102750
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "113_托克维尔回忆录",
+  "dir": "08_汉译名著/政治法律社会学/113_托克维尔回忆录",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 37892,
+    "fm": {
+     "title": "托克维尔：托克维尔回忆录（The Recollections of Alexis de Tocqueville，英译）",
+     "author": "[法] 托克维尔",
+     "edition": "英译 Alexander Teixeira de Mattos, 1896",
+     "source": "Project Gutenberg",
+     "license": "公有领域：作者逝世逾 70 年（英/欧/日），出版满 95 年（美国），逝世逾 50 年（中国口径）；Project Gutenberg 公有领域电子书",
+     "note": "原文为法文"
+    }
+   }
+  ]
+ }
+}

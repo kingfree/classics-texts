@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "49. [法] 瓦尔拉斯 纯粹经济学要义",
+ "dir": "08_汉译名著/经济/049_纯粹经济学要义",
+ "texts": [
+  {
+   "id": "01",
+   "title": "瓦尔拉斯：纯粹经济学要义（Éléments d'économie politique pure，法文原文）",
+   "status": "已获取",
+   "file": "text/01_瓦尔拉斯：纯粹经济学要义（Éléments_d'économie_politique_pure，法文原文）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/lmentsdconomiep01walrgoog/lmentsdconomiep01walrgoog_djvu.txt",
+   "note": "法文原文",
+   "cjk": 0,
+   "words": 131141
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "49. [法] 瓦尔拉斯 纯粹经济学要义",
+  "dir": "08_汉译名著/经济/049_纯粹经济学要义",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/lmentsdconomiep01walrgoog/lmentsdconomiep01walrgoog_djvu.txt",
+    "fmt": "txt",
+    "name": "lmentsdconomiep01walrgoog",
+    "fm": {
+     "title": "瓦尔拉斯：纯粹经济学要义（Éléments d'économie politique pure，法文原文）",
+     "author": "瓦尔拉斯",
+     "edition": "1874 年初版（archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（作者 1910 年卒，逝世满 70 年；1874 年初版，美国出版满 95 年）",
+     "note": "法文原文"
+    },
+    "path": "（本地源件，未随库发布）"
+   }
+  ]
+ }
+}

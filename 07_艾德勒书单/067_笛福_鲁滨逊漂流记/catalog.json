@@ -1,0 +1,38 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "67. 笛福 《鲁滨逊漂流记》",
+ "dir": "07_艾德勒书单/067_笛福_鲁滨逊漂流记",
+ "texts": [
+  {
+   "id": "01",
+   "title": "笛福：鲁滨逊漂流记（The Life and Adventures of Robinson Crusoe）",
+   "status": "已获取",
+   "file": "text/01_笛福：鲁滨逊漂流记（The_Life_and_Adventures_of_Robinson_Crusoe）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/521",
+   "note": "英文全本",
+   "cjk": 0,
+   "words": 121400
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "67. 笛福 《鲁滨逊漂流记》",
+  "dir": "07_艾德勒书单/067_笛福_鲁滨逊漂流记",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 521,
+    "fm": {
+     "title": "笛福：鲁滨逊漂流记（The Life and Adventures of Robinson Crusoe）",
+     "author": "笛福",
+     "edition": "Project Gutenberg #521",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #521；作者 1731 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文全本"
+    }
+   }
+  ]
+ }
+}

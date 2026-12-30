@@ -1,0 +1,5 @@
+﻿id,书目条目,获取状态,文本文件,来源,汉字数,英文词数,备注
+"01","The Mesnevi（Redhouse 英译）","已获取","text/01_The_Mesnevi（Redhouse_英译）.md","Project Gutenberg","0","131527",""
+"02","Teachings of Rumi: The Masnavi（Whinfield 英译）","已获取","text/02_Teachings_of_Rumi__The_Masnavi（Whinfield_英译）.md","Internet Archive: in.ernet.dli.2015.65659","0","106508","OCR 文本，引用前请对照扫描件"
+"03","The Persian Mystics: Jalálu'd-dín Rúmí","已获取","text/03_The_Persian_Mystics__Jalálu'd-dín_Rúmí.md","Project Gutenberg","0","17760","鲁米诗文选译"
+"04","Nicholson 英译 The Masnavi","未下载（版权状态需逐卷核）","","archive.org","0","0","1926—1940 年分卷出版，末卷在美国仍受版权保护，未下载"

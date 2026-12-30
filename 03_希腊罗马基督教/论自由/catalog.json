@@ -1,0 +1,112 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "论自由",
+ "dir": "03_希腊罗马基督教/论自由",
+ "texts": [
+  {
+   "id": 34901,
+   "title": "论自由（On Liberty）",
+   "status": "已获取",
+   "file": "text/34901_论自由（On_Liberty）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/34901",
+   "note": "五章全本",
+   "cjk": 3,
+   "words": 52008
+  },
+  {
+   "id": "02",
+   "title": "论自由（On Liberty，1880 年 People's Edition）",
+   "status": "已获取",
+   "file": "text/02_论自由（On_Liberty，1880_年_People's_Edition）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/onliberty00mill/onliberty00mill_djvu.txt",
+   "note": "英文旧版 OCR 纯文本",
+   "cjk": 4,
+   "words": 54556
+  },
+  {
+   "id": "03",
+   "title": "论自由（群己權界論，严复 1903 年中译）",
+   "status": "已获取",
+   "file": "text/03_论自由（群己權界論，严复_1903_年中译）.md",
+   "source": "中文维基文库",
+   "url": "https://zh.wikisource.org/wiki/%E7%BE%A4%E5%B7%B1%E6%AC%8A%E7%95%8C%E8%AB%96",
+   "note": "严复文言旧译，含译者序、译凡例、穆勒自序及正文五篇",
+   "cjk": 35544,
+   "words": 232
+  },
+  {
+   "id": "04",
+   "title": "论自由现代译本与中译本（剑桥版、程崇华中译等）",
+   "status": "未下载（现代版权译本，版权保护）",
+   "file": "",
+   "source": "Cambridge / 商务印书馆等",
+   "note": "现代版权整理本/译本，仅登记未下载",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "论自由",
+  "dir": "03_希腊罗马基督教/论自由",
+  "texts": [
+   {
+    "id": 34901,
+    "kind": "gutenberg",
+    "ebook": 34901,
+    "fm": {
+     "title": "论自由（On Liberty）",
+     "author": "密尔",
+     "edition": "Project Gutenberg #34901（1859 年英文原本）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #34901，1859 年英文原本）",
+     "note": "五章全本"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "url",
+    "url": "https://archive.org/download/onliberty00mill/onliberty00mill_djvu.txt",
+    "fmt": "txt",
+    "name": "mill_on_liberty_1880",
+    "fm": {
+     "title": "论自由（On Liberty，1880 年 People's Edition）",
+     "author": "密尔",
+     "edition": "Longmans 1880（People's Edition）",
+     "source": "archive.org",
+     "license": "公有领域（archive.org 扫描本，1880）",
+     "note": "英文旧版 OCR 纯文本"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "wikisource-batch",
+    "site": "zh.wikisource.org",
+    "title": "群己權界論",
+    "index": "群己權界論",
+    "prefix": "群己權界論/",
+    "rateMs": 2000,
+    "fm": {
+     "title": "论自由（群己權界論，严复 1903 年中译）",
+     "author": "密尔（穆勒）",
+     "edition": "严复译，1903 年（商务印书馆）",
+     "source": "中文维基文库",
+     "license": "公有领域（严复 1921 年去世；1903 年译本）",
+     "note": "严复文言旧译，含译者序、译凡例、穆勒自序及正文五篇"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "manual",
+    "status": "未下载（现代版权译本，版权保护）",
+    "fm": {
+     "title": "论自由现代译本与中译本（剑桥版、程崇华中译等）",
+     "source": "Cambridge / 商务印书馆等"
+    },
+    "note": "现代版权整理本/译本，仅登记未下载"
+   }
+  ]
+ }
+}

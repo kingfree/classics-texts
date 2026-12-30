@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "52. [英] 伊丽莎白·拉蒙德 论英国本土的公共福利",
+ "dir": "08_汉译名著/经济/052_论英国本土的公共福利",
+ "texts": [
+  {
+   "id": "01",
+   "title": "论英国本土的公共福利（A Discourse of the Common Weal of this Realm of England，英文原著）",
+   "status": "已获取",
+   "file": "text/01_论英国本土的公共福利（A_Discourse_of_the_Common_Weal_of_this_Realm_of_England，英文原著）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/discourseofcommo00cambiala/discourseofcommo00cambiala_djvu.txt",
+   "note": "英文原著，1893 年校注本",
+   "cjk": 0,
+   "words": 95146
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "52. [英] 伊丽莎白·拉蒙德 论英国本土的公共福利",
+  "dir": "08_汉译名著/经济/052_论英国本土的公共福利",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/discourseofcommo00cambiala/discourseofcommo00cambiala_djvu.txt",
+    "fmt": "txt",
+    "name": "discourseofcommo00cambiala",
+    "fm": {
+     "title": "论英国本土的公共福利（A Discourse of the Common Weal of this Realm of England，英文原著）",
+     "author": "伊丽莎白·拉蒙德 编",
+     "edition": "1581 年初刊，此据 1893 年 Lamond 校注本（archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（原著 1581 年出版；1893 年 Lamond 校注本，美国出版满 95 年）",
+     "note": "英文原著，1893 年校注本"
+    },
+    "path": "（本地源件，未随库发布）"
+   }
+  ]
+ }
+}

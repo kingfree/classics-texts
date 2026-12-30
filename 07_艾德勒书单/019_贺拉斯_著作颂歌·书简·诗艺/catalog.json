@@ -1,0 +1,62 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "19. 贺拉斯 著作（《颂歌》《书简》《诗艺》）",
+ "dir": "07_艾德勒书单/019_贺拉斯_著作颂歌·书简·诗艺",
+ "texts": [
+  {
+   "id": "01",
+   "title": "贺拉斯：颂歌与世纪之歌（The Odes and Carmen Saeculare of Horace）",
+   "status": "已获取",
+   "file": "text/01_贺拉斯：颂歌与世纪之歌（The_Odes_and_Carmen_Saeculare_of_Horace）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/5432",
+   "note": "英译",
+   "cjk": 0,
+   "words": 29256
+  },
+  {
+   "id": "02",
+   "title": "贺拉斯：颂歌与长短句 拉丁文原文（Horace: Odes and Epodes）",
+   "status": "已获取",
+   "file": "text/02_贺拉斯：颂歌与长短句_拉丁文原文（Horace__Odes_and_Epodes）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/9646",
+   "note": "拉丁文原文",
+   "cjk": 0,
+   "words": 16348
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "19. 贺拉斯 著作（《颂歌》《书简》《诗艺》）",
+  "dir": "07_艾德勒书单/019_贺拉斯_著作颂歌·书简·诗艺",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 5432,
+    "fm": {
+     "title": "贺拉斯：颂歌与世纪之歌（The Odes and Carmen Saeculare of Horace）",
+     "author": "贺拉斯",
+     "edition": "Project Gutenberg #5432",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #5432；古代作品，作者逝世逾两千年，各法域均属公有领域）",
+     "note": "英译"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 9646,
+    "fm": {
+     "title": "贺拉斯：颂歌与长短句 拉丁文原文（Horace: Odes and Epodes）",
+     "author": "贺拉斯",
+     "edition": "Project Gutenberg #9646",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #9646；古代作品，作者逝世逾两千年，各法域均属公有领域）",
+     "note": "拉丁文原文"
+    }
+   }
+  ]
+ }
+}

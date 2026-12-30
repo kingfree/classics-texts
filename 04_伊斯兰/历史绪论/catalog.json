@@ -1,0 +1,139 @@
+{
+ "stream": "04_伊斯兰",
+ "book": "历史绪论",
+ "dir": "04_伊斯兰/历史绪论",
+ "texts": [
+  {
+   "id": "01",
+   "title": "مقدمة ابن خلدون（历史绪论，阿拉伯文）",
+   "status": "已获取",
+   "file": "text/01_مقدمة_ابن_خلدون（历史绪论，阿拉伯文）.md",
+   "source": "阿拉伯文维基文库（ar.wikisource.org）",
+   "url": "https://ar.wikisource.org/wiki/مقدمة_ابن_خلدون",
+   "note": "由 ar.wikisource.org「مقدمة ابن خلدون」及其子页合并为单一文本；经脚本 增补_印度伊斯兰日本/fetch_ar_ws.mjs 抓取转换",
+   "cjk": 0,
+   "words": 1
+  },
+  {
+   "id": "02",
+   "title": "Les Prolégomènes d'Ibn Khaldoun, Tome I（De Slane 法译）",
+   "status": "已获取",
+   "file": "text/02_Les_Prolégomènes_d'Ibn_Khaldoun,_Tome_I（De_Slane_法译）.md",
+   "source": "archive.org（University of Toronto 扫描，lesprolgomne01abdauoft）",
+   "url": "https://archive.org/download/lesprolgomne01abdauoft/lesprolgomne01abdauoft_djvu.txt",
+   "note": "法译第一册；OCR 可读",
+   "cjk": 0,
+   "words": 240813
+  },
+  {
+   "id": "03",
+   "title": "Les Prolégomènes d'Ibn Khaldoun, Tome II（De Slane 法译）",
+   "status": "已获取",
+   "file": "text/03_Les_Prolégomènes_d'Ibn_Khaldoun,_Tome_II（De_Slane_法译）.md",
+   "source": "archive.org（University of Toronto 扫描，lesprolgomne02abdauoft）",
+   "url": "https://archive.org/download/lesprolgomne02abdauoft/lesprolgomne02abdauoft_djvu.txt",
+   "note": "法译第二册；OCR 可读",
+   "cjk": 0,
+   "words": 199172
+  },
+  {
+   "id": "04",
+   "title": "Les Prolégomènes d'Ibn Khaldoun, Tome III（De Slane 法译）",
+   "status": "已获取",
+   "file": "text/04_Les_Prolégomènes_d'Ibn_Khaldoun,_Tome_III（De_Slane_法译）.md",
+   "source": "archive.org（University of Toronto 扫描，lesprolgomne03abdauoft）",
+   "url": "https://archive.org/download/lesprolgomne03abdauoft/lesprolgomne03abdauoft_djvu.txt",
+   "note": "法译第三册；OCR 可读",
+   "cjk": 0,
+   "words": 239968
+  },
+  {
+   "id": "05",
+   "title": "The Muqaddimah: An Introduction to History（Franz Rosenthal 英译）",
+   "status": "未下载（现代译本，版权保护）",
+   "file": "",
+   "source": "Princeton University Press / Bollingen Series XLIII（1958）",
+   "note": "Rosenthal 1958 年英译三卷本仍在保护期（美国出版未满 95 年；译者 Rosenthal 卒于 2003 年）；archive.org 条目 muqaddimah0003ibnk 为借阅制，无公开文本层",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "04_伊斯兰",
+  "book": "历史绪论",
+  "dir": "04_伊斯兰/历史绪论",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "path": "04_伊斯兰/历史绪论/sources/ar_wikisource/muqaddima_ar.txt",
+    "url": "https://ar.wikisource.org/wiki/مقدمة_ابن_خلدون",
+    "fm": {
+     "title": "مقدمة ابن خلدون（历史绪论，阿拉伯文）",
+     "author": "ابن خلدون（伊本·赫勒敦）",
+     "edition": "阿拉伯文维基文库校录本（分六部分；第一、二部分按章分页，第三至六部分整页）",
+     "source": "阿拉伯文维基文库（ar.wikisource.org）",
+     "license": "公有领域（原作者卒于 1406 年）；维基文库文本以 CC BY-SA 4.0 发布",
+     "note": "由 ar.wikisource.org「مقدمة ابن خلدون」及其子页合并为单一文本；经脚本 增补_印度伊斯兰日本/fetch_ar_ws.mjs 抓取转换"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "url",
+    "url": "https://archive.org/download/lesprolgomne01abdauoft/lesprolgomne01abdauoft_djvu.txt",
+    "fmt": "txt",
+    "name": "prolegomenes_de_slane_t1",
+    "fm": {
+     "title": "Les Prolégomènes d'Ibn Khaldoun, Tome I（De Slane 法译）",
+     "author": "Ibn Khaldūn 著／William MacGuckin de Slane 译",
+     "edition": "Paris: Imprimerie Impériale, 1863",
+     "source": "archive.org（University of Toronto 扫描，lesprolgomne01abdauoft）",
+     "license": "公有领域（1863 年出版，美国出版已满 95 年；译者 De Slane 卒于 1878 年，欧日已满 70 年）",
+     "note": "法译第一册；OCR 可读"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "url",
+    "url": "https://archive.org/download/lesprolgomne02abdauoft/lesprolgomne02abdauoft_djvu.txt",
+    "fmt": "txt",
+    "name": "prolegomenes_de_slane_t2",
+    "fm": {
+     "title": "Les Prolégomènes d'Ibn Khaldoun, Tome II（De Slane 法译）",
+     "author": "Ibn Khaldūn 著／William MacGuckin de Slane 译",
+     "edition": "Paris: Imprimerie Impériale, 1865",
+     "source": "archive.org（University of Toronto 扫描，lesprolgomne02abdauoft）",
+     "license": "公有领域（1865 年出版，美国出版已满 95 年；译者 De Slane 卒于 1878 年，欧日已满 70 年）",
+     "note": "法译第二册；OCR 可读"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "url",
+    "url": "https://archive.org/download/lesprolgomne03abdauoft/lesprolgomne03abdauoft_djvu.txt",
+    "fmt": "txt",
+    "name": "prolegomenes_de_slane_t3",
+    "fm": {
+     "title": "Les Prolégomènes d'Ibn Khaldoun, Tome III（De Slane 法译）",
+     "author": "Ibn Khaldūn 著／William MacGuckin de Slane 译",
+     "edition": "Paris: Imprimerie Impériale, 1868",
+     "source": "archive.org（University of Toronto 扫描，lesprolgomne03abdauoft）",
+     "license": "公有领域（1868 年出版，美国出版已满 95 年；译者 De Slane 卒于 1878 年，欧日已满 70 年）",
+     "note": "法译第三册；OCR 可读"
+    }
+   },
+   {
+    "id": "05",
+    "kind": "manual",
+    "status": "未下载（现代译本，版权保护）",
+    "fm": {
+     "title": "The Muqaddimah: An Introduction to History（Franz Rosenthal 英译）",
+     "author": "Ibn Khaldūn 著／Franz Rosenthal 译",
+     "source": "Princeton University Press / Bollingen Series XLIII（1958）",
+     "license": "版权保护"
+    },
+    "note": "Rosenthal 1958 年英译三卷本仍在保护期（美国出版未满 95 年；译者 Rosenthal 卒于 2003 年）；archive.org 条目 muqaddimah0003ibnk 为借阅制，无公开文本层"
+   }
+  ]
+ }
+}

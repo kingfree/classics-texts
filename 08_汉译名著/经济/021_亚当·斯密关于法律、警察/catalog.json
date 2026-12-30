@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "21. [英] 坎南 编 亚当·斯密关于法律、警察、",
+ "dir": "08_汉译名著/经济/021_亚当·斯密关于法律、警察",
+ "texts": [
+  {
+   "id": "01",
+   "title": "亚当·斯密：关于法律、警察、岁入及军备的演讲（Lectures on Justice, Police, Revenue and Arms，坎南编，英译）",
+   "status": "已获取",
+   "file": "text/01_亚当·斯密：关于法律、警察、岁入及军备的演讲（Lectures_on_Justice,_Police,_Revenue_and_Arms，坎南编，英译）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/in.ernet.dli.2015.54129/2015.54129.Lectures-On-Justice-Police-Revenue-And-Arms_djvu.txt",
+   "note": "英文（学生笔记整理本）",
+   "cjk": 0,
+   "words": 112493
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "21. [英] 坎南 编 亚当·斯密关于法律、警察、",
+  "dir": "08_汉译名著/经济/021_亚当·斯密关于法律、警察",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/in.ernet.dli.2015.54129/2015.54129.Lectures-On-Justice-Police-Revenue-And-Arms_djvu.txt",
+    "fmt": "txt",
+    "name": "in.ernet.dli.2015.54129",
+    "fm": {
+     "title": "亚当·斯密：关于法律、警察、岁入及军备的演讲（Lectures on Justice, Police, Revenue and Arms，坎南编，英译）",
+     "author": "亚当·斯密",
+     "edition": "坎南（Edwin Cannan）编，1896 年（archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（作者 1790 年卒；1896 年学生笔记整理本，美国出版满 95 年）",
+     "note": "英文（学生笔记整理本）"
+    },
+    "path": "（本地源件，未随库发布）、警察\\sources\\url\\in.ernet.dli.2015.54129.txt"
+   }
+  ]
+ }
+}

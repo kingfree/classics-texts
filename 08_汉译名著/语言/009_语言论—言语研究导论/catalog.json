@@ -1,0 +1,38 @@
+{
+ "stream": "08_汉译名著",
+ "book": "9. [美] 爱德华·萨丕尔 语言论—言语研究导论",
+ "dir": "08_汉译名著/语言/009_语言论—言语研究导论",
+ "texts": [
+  {
+   "id": "01",
+   "title": "萨丕尔：语言论——言语研究导论（Language: An Introduction to the Study of Speech，英文原著）",
+   "status": "已获取",
+   "file": "text/01_萨丕尔：语言论——言语研究导论（Language__An_Introduction_to_the_Study_of_Speech，英文原著）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/12629",
+   "note": "英文原著",
+   "cjk": 0,
+   "words": 77267
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "9. [美] 爱德华·萨丕尔 语言论—言语研究导论",
+  "dir": "08_汉译名著/语言/009_语言论—言语研究导论",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 12629,
+    "fm": {
+     "title": "萨丕尔：语言论——言语研究导论（Language: An Introduction to the Study of Speech，英文原著）",
+     "author": "爱德华·萨丕尔",
+     "edition": "1921 年初版（Project Gutenberg 校本）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（作者 1939 年卒，逝世满 70 年（英/欧/日）；1921 年初版，美国出版满 95 年）",
+     "note": "英文原著"
+    }
+   }
+  ]
+ }
+}

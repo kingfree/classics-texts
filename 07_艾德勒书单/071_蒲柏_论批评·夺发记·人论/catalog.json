@@ -1,0 +1,86 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "71. 蒲柏 《论批评》《夺发记》《人论》",
+ "dir": "07_艾德勒书单/071_蒲柏_论批评·夺发记·人论",
+ "texts": [
+  {
+   "id": "01",
+   "title": "蒲柏：论批评（An Essay on Criticism）",
+   "status": "已获取",
+   "file": "text/01_蒲柏：论批评（An_Essay_on_Criticism）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/7409",
+   "note": "英诗",
+   "cjk": 0,
+   "words": 8938
+  },
+  {
+   "id": "02",
+   "title": "蒲柏：夺发记及其他诗作（The Rape of the Lock, and Other Poems）",
+   "status": "已获取",
+   "file": "text/02_蒲柏：夺发记及其他诗作（The_Rape_of_the_Lock,_and_Other_Poems）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/9800",
+   "note": "英诗",
+   "cjk": 0,
+   "words": 54812
+  },
+  {
+   "id": "03",
+   "title": "蒲柏：人论（An Essay on Man; Moral Essays and Satires）",
+   "status": "已获取",
+   "file": "text/03_蒲柏：人论（An_Essay_on_Man;_Moral_Essays_and_Satires）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/2428",
+   "note": "英诗",
+   "cjk": 0,
+   "words": 46813
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "71. 蒲柏 《论批评》《夺发记》《人论》",
+  "dir": "07_艾德勒书单/071_蒲柏_论批评·夺发记·人论",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 7409,
+    "fm": {
+     "title": "蒲柏：论批评（An Essay on Criticism）",
+     "author": "蒲柏",
+     "edition": "Project Gutenberg #7409",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #7409；作者 1744 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英诗"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 9800,
+    "fm": {
+     "title": "蒲柏：夺发记及其他诗作（The Rape of the Lock, and Other Poems）",
+     "author": "蒲柏",
+     "edition": "Project Gutenberg #9800",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #9800；作者 1744 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英诗"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "gutenberg",
+    "ebook": 2428,
+    "fm": {
+     "title": "蒲柏：人论（An Essay on Man; Moral Essays and Satires）",
+     "author": "蒲柏",
+     "edition": "Project Gutenberg #2428",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #2428；作者 1744 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英诗"
+    }
+   }
+  ]
+ }
+}

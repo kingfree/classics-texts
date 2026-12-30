@@ -1,0 +1,89 @@
+{
+ "stream": "08_汉译名著",
+ "book": "36. [古罗马] 凯撒 高卢战记",
+ "dir": "08_汉译名著/历史地理/036_高卢战记",
+ "texts": [
+  {
+   "id": "01",
+   "title": "高卢战记（De Bello Gallico and Other Commentaries）",
+   "status": "已获取",
+   "file": "text/01_高卢战记（De_Bello_Gallico_and_Other_Commentaries）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/10657",
+   "note": "英译，合集另含《内战记》等战记",
+   "cjk": 0,
+   "words": 160776
+  },
+  {
+   "id": "02",
+   "title": "高卢战记 卷一至四 拉丁文原文（C. Iuli Caesaris De Bello Gallico, I-IV）",
+   "status": "已获取",
+   "file": "text/02_高卢战记_卷一至四_拉丁文原文（C._Iuli_Caesaris_De_Bello_Gallico,_I-IV）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/218",
+   "note": "拉丁文原文",
+   "cjk": 0,
+   "words": 20539
+  },
+  {
+   "id": "03",
+   "title": "高卢战记 卷五至八 拉丁文原文（Commentarii de Bello Gallico, Libri V-VIII）",
+   "status": "已获取",
+   "file": "text/03_高卢战记_卷五至八_拉丁文原文（Commentarii_de_Bello_Gallico,_Libri_V-VIII）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/18837",
+   "note": "拉丁文原文",
+   "cjk": 0,
+   "words": 30877
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "36. [古罗马] 凯撒 高卢战记",
+  "dir": "08_汉译名著/历史地理/036_高卢战记",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 10657,
+    "fm": {
+     "title": "高卢战记（De Bello Gallico and Other Commentaries）",
+     "author": "[古罗马] 凯撒",
+     "edition": "英译（Thomas De Quincey 译），Project Gutenberg #10657",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg 电子本，开放获取；古代作品，作者逝世逾两千年，各法域均属公有领域）",
+     "note": "英译，合集另含《内战记》等战记"
+    },
+    "note": "英译，合集另含《内战记》等战记"
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 218,
+    "fm": {
+     "title": "高卢战记 卷一至四 拉丁文原文（C. Iuli Caesaris De Bello Gallico, I-IV）",
+     "author": "[古罗马] 凯撒",
+     "edition": "拉丁文原文，Project Gutenberg #218",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg 电子本，开放获取；古代作品，作者逝世逾两千年，各法域均属公有领域）",
+     "note": "拉丁文原文"
+    },
+    "note": "拉丁文原文"
+   },
+   {
+    "id": "03",
+    "kind": "gutenberg",
+    "ebook": 18837,
+    "fm": {
+     "title": "高卢战记 卷五至八 拉丁文原文（Commentarii de Bello Gallico, Libri V-VIII）",
+     "author": "[古罗马] 凯撒",
+     "edition": "拉丁文原文，Project Gutenberg #18837",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg 电子本，开放获取；古代作品，作者逝世逾两千年，各法域均属公有领域）",
+     "note": "拉丁文原文"
+    },
+    "note": "拉丁文原文"
+   }
+  ]
+ }
+}

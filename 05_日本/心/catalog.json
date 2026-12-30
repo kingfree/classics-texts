@@ -1,0 +1,62 @@
+{
+ "stream": "05_日本",
+ "book": "心",
+ "dir": "05_日本/心",
+ "texts": [
+  {
+   "id": "01",
+   "title": "こころ（新字新仮名）",
+   "status": "已获取",
+   "file": "text/01_こころ（新字新仮名）.md",
+   "source": "青空文庫",
+   "url": "https://www.aozora.gr.jp/cards/000148/files/773_14560.html",
+   "note": "底本：「こころ」集英社文庫、集英社、1991（平成3）年2月25日第1刷。初出「朝日新聞」1914年4～8月。振假名は除去。",
+   "cjk": 44567,
+   "words": 7
+  },
+  {
+   "id": "02",
+   "title": "Kokoro（英译）",
+   "status": "未下载（版权保护或无全文）",
+   "file": "",
+   "source": "Tuttle, 1957",
+   "note": "McClellan 1957 年译本版权保护；Hartmann 1918 年英译未见可下载全文。",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "05_日本",
+  "book": "心",
+  "dir": "05_日本/心",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "aozora",
+    "encoding": "ShiftJIS",
+    "name": "aozora_000773",
+    "fm": {
+     "title": "こころ（新字新仮名）",
+     "author": "夏目漱石",
+     "edition": "青空文庫入力（底本：集英社文庫）",
+     "source": "青空文庫",
+     "license": "青空文庫（著作権消滅・自由に利用可）",
+     "note": "底本：「こころ」集英社文庫、集英社、1991（平成3）年2月25日第1刷。初出「朝日新聞」1914年4～8月。振假名は除去。"
+    },
+    "url": "https://www.aozora.gr.jp/cards/000148/files/773_14560.html"
+   },
+   {
+    "id": "02",
+    "kind": "manual",
+    "status": "未下载（版权保护或无全文）",
+    "fm": {
+     "title": "Kokoro（英译）",
+     "author": "夏目漱石 著／Edwin McClellan 译",
+     "source": "Tuttle, 1957",
+     "license": "版权保护"
+    },
+    "note": "McClellan 1957 年译本版权保护；Hartmann 1918 年英译未见可下载全文。"
+   }
+  ]
+ }
+}

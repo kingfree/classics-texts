@@ -1,0 +1,178 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "希腊罗马名人传",
+ "dir": "03_希腊罗马基督教/希腊罗马名人传",
+ "texts": [
+  {
+   "id": "01",
+   "title": "希腊罗马名人传（Plutarch's Lives，John Dryden 英译，Arthur Hugh Clough 编）",
+   "status": "已获取",
+   "file": "text/01_希腊罗马名人传（Plutarch's_Lives，John_Dryden_英译，Arthur_Hugh_Clough_编）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/674",
+   "note": "比较列传英译全本",
+   "cjk": 0,
+   "words": 740381
+  },
+  {
+   "id": "02",
+   "title": "普鲁塔克名人传 卷一（Plutarch's Lives，George Long、Aubrey Stewart 英译）",
+   "status": "已获取",
+   "file": "text/02_普鲁塔克名人传_卷一（Plutarch's_Lives，George_Long、Aubrey_Stewart_英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/14033",
+   "note": "有注英译本卷一",
+   "cjk": 0,
+   "words": 184360
+  },
+  {
+   "id": "03",
+   "title": "普鲁塔克名人传 卷二（Plutarch's Lives，George Long、Aubrey Stewart 英译）",
+   "status": "已获取",
+   "file": "text/03_普鲁塔克名人传_卷二（Plutarch's_Lives，George_Long、Aubrey_Stewart_英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/14114",
+   "note": "有注英译本卷二",
+   "cjk": 0,
+   "words": 195845
+  },
+  {
+   "id": "04",
+   "title": "普鲁塔克名人传 卷三（Plutarch's Lives，George Long、Aubrey Stewart 英译）",
+   "status": "已获取",
+   "file": "text/04_普鲁塔克名人传_卷三（Plutarch's_Lives，George_Long、Aubrey_Stewart_英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/14140",
+   "note": "有注英译本卷三",
+   "cjk": 0,
+   "words": 233655
+  },
+  {
+   "id": "05",
+   "title": "普鲁塔克名人传 卷四（Plutarch's Lives，George Long、Aubrey Stewart 英译）",
+   "status": "已获取",
+   "file": "text/05_普鲁塔克名人传_卷四（Plutarch's_Lives，George_Long、Aubrey_Stewart_英译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/44315",
+   "note": "有注英译本卷四",
+   "cjk": 0,
+   "words": 269327
+  },
+  {
+   "id": "06",
+   "title": "希腊罗马名人传（Βίοι Παράλληλοι，希腊文原文，Perseus 校本，62 篇）",
+   "status": "已获取",
+   "file": "text/06_希腊罗马名人传（Βίοι_Παράλληλοι，希腊文原文，Perseus_校本，62_篇）.md",
+   "source": "Perseus Digital Library",
+   "url": "",
+   "note": "自 Theseus 至 Comparison of Dion and Brutus 共 62 篇（含比较篇）；TEI XML 转为纯文本",
+   "cjk": 0,
+   "words": 156
+  },
+  {
+   "id": "07",
+   "title": "希腊罗马名人传现代中译本（席代岳译，吉林出版集团；陆永庭等译，商务印书馆等）",
+   "status": "未下载（现代中译本，版权保护）",
+   "file": "",
+   "source": "吉林出版集团 / 商务印书馆等",
+   "note": "现代版权中译本，仅登记未下载",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "希腊罗马名人传",
+  "dir": "03_希腊罗马基督教/希腊罗马名人传",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 674,
+    "fm": {
+     "title": "希腊罗马名人传（Plutarch's Lives，John Dryden 英译，Arthur Hugh Clough 编）",
+     "author": "普鲁塔克",
+     "edition": "Project Gutenberg #674（Clough 编订本，1859）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #674，John Dryden 译、Arthur Hugh Clough 编校）",
+     "note": "比较列传英译全本"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 14033,
+    "fm": {
+     "title": "普鲁塔克名人传 卷一（Plutarch's Lives，George Long、Aubrey Stewart 英译）",
+     "author": "普鲁塔克",
+     "edition": "Project Gutenberg #14033（4 卷本 Vol. 1）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #14033，George Long、Aubrey Stewart 译，19 世纪）",
+     "note": "有注英译本卷一"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "gutenberg",
+    "ebook": 14114,
+    "fm": {
+     "title": "普鲁塔克名人传 卷二（Plutarch's Lives，George Long、Aubrey Stewart 英译）",
+     "author": "普鲁塔克",
+     "edition": "Project Gutenberg #14114（4 卷本 Vol. 2）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #14114，George Long、Aubrey Stewart 译，19 世纪）",
+     "note": "有注英译本卷二"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "gutenberg",
+    "ebook": 14140,
+    "fm": {
+     "title": "普鲁塔克名人传 卷三（Plutarch's Lives，George Long、Aubrey Stewart 英译）",
+     "author": "普鲁塔克",
+     "edition": "Project Gutenberg #14140（4 卷本 Vol. 3）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #14140，George Long、Aubrey Stewart 译，19 世纪）",
+     "note": "有注英译本卷三"
+    }
+   },
+   {
+    "id": "05",
+    "kind": "gutenberg",
+    "ebook": 44315,
+    "fm": {
+     "title": "普鲁塔克名人传 卷四（Plutarch's Lives，George Long、Aubrey Stewart 英译）",
+     "author": "普鲁塔克",
+     "edition": "Project Gutenberg #44315（4 卷本 Vol. 4）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #44315，George Long、Aubrey Stewart 译，19 世纪）",
+     "note": "有注英译本卷四"
+    }
+   },
+   {
+    "id": "06",
+    "kind": "txt",
+    "path": "03_希腊罗马基督教/希腊罗马名人传/sources/perseus_plutarch_lives_grc.txt",
+    "fm": {
+     "title": "希腊罗马名人传（Βίοι Παράλληλοι，希腊文原文，Perseus 校本，62 篇）",
+     "author": "普鲁塔克",
+     "edition": "Perseus Digital Library（canonical-greekLit: tlg0007，tlg001–tlg062）",
+     "source": "Perseus Digital Library",
+     "license": "CC BY-SA 3.0（Perseus Digital Library，古希腊文校本）",
+     "note": "自 Theseus 至 Comparison of Dion and Brutus 共 62 篇（含比较篇）；TEI XML 转为纯文本"
+    }
+   },
+   {
+    "id": "07",
+    "kind": "manual",
+    "status": "未下载（现代中译本，版权保护）",
+    "fm": {
+     "title": "希腊罗马名人传现代中译本（席代岳译，吉林出版集团；陆永庭等译，商务印书馆等）",
+     "source": "吉林出版集团 / 商务印书馆等"
+    },
+    "note": "现代版权中译本，仅登记未下载"
+   }
+  ]
+ }
+}

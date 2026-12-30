@@ -1,0 +1,86 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "104. 达尔文 《物种起源》《人类的由来》自传",
+ "dir": "07_艾德勒书单/104_达尔文_物种起源·人类的由来自传",
+ "texts": [
+  {
+   "id": "01",
+   "title": "达尔文：物种起源（On the Origin of Species By Means of Natural Selection）",
+   "status": "已获取",
+   "file": "text/01_达尔文：物种起源（On_the_Origin_of_Species_By_Means_of_Natural_Selection）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/1228",
+   "note": "英文",
+   "cjk": 0,
+   "words": 155029
+  },
+  {
+   "id": "02",
+   "title": "达尔文：人类的由来（The Descent of Man, and Selection in Relation to Sex）",
+   "status": "已获取",
+   "file": "text/02_达尔文：人类的由来（The_Descent_of_Man,_and_Selection_in_Relation_to_Sex）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/2300",
+   "note": "英文",
+   "cjk": 0,
+   "words": 304348
+  },
+  {
+   "id": "03",
+   "title": "达尔文自传（The Autobiography of Charles Darwin）",
+   "status": "已获取",
+   "file": "text/03_达尔文自传（The_Autobiography_of_Charles_Darwin）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/2010",
+   "note": "英文",
+   "cjk": 0,
+   "words": 22654
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "104. 达尔文 《物种起源》《人类的由来》自传",
+  "dir": "07_艾德勒书单/104_达尔文_物种起源·人类的由来自传",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 1228,
+    "fm": {
+     "title": "达尔文：物种起源（On the Origin of Species By Means of Natural Selection）",
+     "author": "达尔文",
+     "edition": "Project Gutenberg #1228",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #1228；作者 1882 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 2300,
+    "fm": {
+     "title": "达尔文：人类的由来（The Descent of Man, and Selection in Relation to Sex）",
+     "author": "达尔文",
+     "edition": "Project Gutenberg #2300",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #2300；作者 1882 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "gutenberg",
+    "ebook": 2010,
+    "fm": {
+     "title": "达尔文自传（The Autobiography of Charles Darwin）",
+     "author": "达尔文",
+     "edition": "Project Gutenberg #2010",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #2010；作者 1882 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   }
+  ]
+ }
+}

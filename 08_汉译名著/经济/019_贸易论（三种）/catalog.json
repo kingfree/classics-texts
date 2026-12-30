@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "19. [英] 托马斯·孟 [英] 巴尔本 贸易论（三种）",
+ "dir": "08_汉译名著/经济/019_贸易论（三种）",
+ "texts": [
+  {
+   "id": "01",
+   "title": "巴尔本：贸易论（A Discourse of Trade，1690，英文原著）",
+   "status": "已获取",
+   "file": "text/01_巴尔本：贸易论（A_Discourse_of_Trade，1690，英文原著）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/discourseoftrade00barbuoft/discourseoftrade00barbuoft_djvu.txt",
+   "note": "《贸易论（三种）》仅得巴尔本一种；托马斯·孟《英国得自对外贸易的财富》另条已抓",
+   "cjk": 0,
+   "words": 14091
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "19. [英] 托马斯·孟 [英] 巴尔本 贸易论（三种）",
+  "dir": "08_汉译名著/经济/019_贸易论（三种）",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/discourseoftrade00barbuoft/discourseoftrade00barbuoft_djvu.txt",
+    "fmt": "txt",
+    "name": "discourseoftrade00barbuoft",
+    "fm": {
+     "title": "巴尔本：贸易论（A Discourse of Trade，1690，英文原著）",
+     "author": "巴尔本",
+     "edition": "1690 年初版；此据 1903 年重印本（archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（作者 1698 年卒；原著 1690 年出版，美国出版满 95 年；1903 年重印本亦满 95 年）",
+     "note": "《贸易论（三种）》仅得巴尔本一种；托马斯·孟《英国得自对外贸易的财富》另条已抓"
+    },
+    "path": "（本地源件，未随库发布）（三种）\\sources\\url\\discourseoftrade00barbuoft.txt"
+   }
+  ]
+ }
+}

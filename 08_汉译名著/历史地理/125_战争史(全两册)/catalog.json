@@ -1,0 +1,89 @@
+{
+ "stream": "08_汉译名著",
+ "book": "125. [拜占庭] 普洛柯皮乌斯 战争史 ( 全两册 )",
+ "dir": "08_汉译名著/历史地理/125_战争史(全两册)",
+ "texts": [
+  {
+   "id": "01",
+   "title": "战争史 卷一至二 波斯战争（History of the Wars, Books I and II）",
+   "status": "已获取",
+   "file": "text/01_战争史_卷一至二_波斯战争（History_of_the_Wars,_Books_I_and_II）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/16764",
+   "note": "英译，Loeb 本卷 1",
+   "cjk": 0,
+   "words": 92878
+  },
+  {
+   "id": "02",
+   "title": "战争史 卷三至四 汪达尔战争（History of the Wars, Books III and IV）",
+   "status": "已获取",
+   "file": "text/02_战争史_卷三至四_汪达尔战争（History_of_the_Wars,_Books_III_and_IV）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/16765",
+   "note": "英译，Loeb 本卷 2",
+   "cjk": 0,
+   "words": 78832
+  },
+  {
+   "id": "03",
+   "title": "战争史 卷五至六 哥特战争（History of the Wars, Books V and VI）",
+   "status": "已获取",
+   "file": "text/03_战争史_卷五至六_哥特战争（History_of_the_Wars,_Books_V_and_VI）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/20298",
+   "note": "英译，Loeb 本卷 3（卷七至八未见 Gutenberg 本）",
+   "cjk": 0,
+   "words": 73276
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "125. [拜占庭] 普洛柯皮乌斯 战争史 ( 全两册 )",
+  "dir": "08_汉译名著/历史地理/125_战争史(全两册)",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 16764,
+    "fm": {
+     "title": "战争史 卷一至二 波斯战争（History of the Wars, Books I and II）",
+     "author": "[拜占庭] 普洛柯皮乌斯",
+     "edition": "希英对照（H. B. Dewing 译，Loeb），Project Gutenberg #16764",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg 电子本，开放获取；作者 560 年卒，逝世满 70 年（英/欧/日）；译本/版本为 20 世纪 20 年代及以前出版，美国出版满 95 年）",
+     "note": "英译，Loeb 本卷 1"
+    },
+    "note": "英译，Loeb 本卷 1"
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 16765,
+    "fm": {
+     "title": "战争史 卷三至四 汪达尔战争（History of the Wars, Books III and IV）",
+     "author": "[拜占庭] 普洛柯皮乌斯",
+     "edition": "希英对照（H. B. Dewing 译，Loeb），Project Gutenberg #16765",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg 电子本，开放获取；作者 560 年卒，逝世满 70 年（英/欧/日）；译本/版本为 20 世纪 20 年代及以前出版，美国出版满 95 年）",
+     "note": "英译，Loeb 本卷 2"
+    },
+    "note": "英译，Loeb 本卷 2"
+   },
+   {
+    "id": "03",
+    "kind": "gutenberg",
+    "ebook": 20298,
+    "fm": {
+     "title": "战争史 卷五至六 哥特战争（History of the Wars, Books V and VI）",
+     "author": "[拜占庭] 普洛柯皮乌斯",
+     "edition": "希英对照（H. B. Dewing 译，Loeb），Project Gutenberg #20298",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg 电子本，开放获取；作者 560 年卒，逝世满 70 年（英/欧/日）；译本/版本为 20 世纪 20 年代及以前出版，美国出版满 95 年）",
+     "note": "英译，Loeb 本卷 3（卷七至八未见 Gutenberg 本）"
+    },
+    "note": "英译，Loeb 本卷 3（卷七至八未见 Gutenberg 本）"
+   }
+  ]
+ }
+}

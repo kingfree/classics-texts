@@ -1,0 +1,110 @@
+{
+ "stream": "08_汉译名著",
+ "book": "106_神学政治论",
+ "dir": "08_汉译名著/政治法律社会学/106_神学政治论",
+ "texts": [
+  {
+   "id": "01",
+   "title": "斯宾诺莎：神学政治论（Theologico-Political Treatise，英译） · 卷一",
+   "status": "已获取",
+   "file": "text/01_斯宾诺莎：神学政治论（Theologico-Political_Treatise，英译）_·_卷一.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/989",
+   "note": "原文为拉丁文",
+   "cjk": 0,
+   "words": 30252
+  },
+  {
+   "id": "02",
+   "title": "斯宾诺莎：神学政治论（Theologico-Political Treatise，英译） · 卷二",
+   "status": "已获取",
+   "file": "text/02_斯宾诺莎：神学政治论（Theologico-Political_Treatise，英译）_·_卷二.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/990",
+   "note": "原文为拉丁文",
+   "cjk": 0,
+   "words": 31542
+  },
+  {
+   "id": "03",
+   "title": "斯宾诺莎：神学政治论（Theologico-Political Treatise，英译） · 卷三",
+   "status": "已获取",
+   "file": "text/03_斯宾诺莎：神学政治论（Theologico-Political_Treatise，英译）_·_卷三.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/991",
+   "note": "原文为拉丁文",
+   "cjk": 0,
+   "words": 15949
+  },
+  {
+   "id": "04",
+   "title": "斯宾诺莎：神学政治论（Theologico-Political Treatise，英译） · 卷四",
+   "status": "已获取",
+   "file": "text/04_斯宾诺莎：神学政治论（Theologico-Political_Treatise，英译）_·_卷四.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/992",
+   "note": "原文为拉丁文",
+   "cjk": 0,
+   "words": 27431
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "106_神学政治论",
+  "dir": "08_汉译名著/政治法律社会学/106_神学政治论",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 989,
+    "fm": {
+     "title": "斯宾诺莎：神学政治论（Theologico-Political Treatise，英译） · 卷一",
+     "author": "[荷兰] 斯宾诺莎",
+     "edition": "英译 R. H. M. Elwes（Bohn Library）",
+     "source": "Project Gutenberg",
+     "license": "公有领域：作者逝世逾 70 年（英/欧/日），出版满 95 年（美国），逝世逾 50 年（中国口径）；Project Gutenberg 公有领域电子书",
+     "note": "原文为拉丁文"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 990,
+    "fm": {
+     "title": "斯宾诺莎：神学政治论（Theologico-Political Treatise，英译） · 卷二",
+     "author": "[荷兰] 斯宾诺莎",
+     "edition": "英译 R. H. M. Elwes（Bohn Library）",
+     "source": "Project Gutenberg",
+     "license": "公有领域：作者逝世逾 70 年（英/欧/日），出版满 95 年（美国），逝世逾 50 年（中国口径）；Project Gutenberg 公有领域电子书",
+     "note": "原文为拉丁文"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "gutenberg",
+    "ebook": 991,
+    "fm": {
+     "title": "斯宾诺莎：神学政治论（Theologico-Political Treatise，英译） · 卷三",
+     "author": "[荷兰] 斯宾诺莎",
+     "edition": "英译 R. H. M. Elwes（Bohn Library）",
+     "source": "Project Gutenberg",
+     "license": "公有领域：作者逝世逾 70 年（英/欧/日），出版满 95 年（美国），逝世逾 50 年（中国口径）；Project Gutenberg 公有领域电子书",
+     "note": "原文为拉丁文"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "gutenberg",
+    "ebook": 992,
+    "fm": {
+     "title": "斯宾诺莎：神学政治论（Theologico-Political Treatise，英译） · 卷四",
+     "author": "[荷兰] 斯宾诺莎",
+     "edition": "英译 R. H. M. Elwes（Bohn Library）",
+     "source": "Project Gutenberg",
+     "license": "公有领域：作者逝世逾 70 年（英/欧/日），出版满 95 年（美国），逝世逾 50 年（中国口径）；Project Gutenberg 公有领域电子书",
+     "note": "原文为拉丁文"
+    }
+   }
+  ]
+ }
+}

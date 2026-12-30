@@ -1,0 +1,598 @@
+{
+ "stream": "02_印度佛教",
+ "book": "摩诃婆罗多",
+ "dir": "02_印度佛教/摩诃婆罗多",
+ "texts": [
+  {
+   "id": "01",
+   "title": "The Mahabharata of Krishna-Dwaipayana Vyasa, Volume 1（Ganguli 散文英译）",
+   "status": "已获取",
+   "file": "text/01_The_Mahabharata_of_Krishna-Dwaipayana_Vyasa,_Volume_1（Ganguli_散文英译）.md",
+   "source": "Project Gutenberg #15474",
+   "url": "https://www.gutenberg.org/ebooks/15474",
+   "note": "含第 1-3 篇（Adi, Sabha, Vana Parva）",
+   "cjk": 0,
+   "words": 632633
+  },
+  {
+   "id": "02",
+   "title": "The Mahabharata of Krishna-Dwaipayana Vyasa, Volume 2（Ganguli 散文英译）",
+   "status": "已获取",
+   "file": "text/02_The_Mahabharata_of_Krishna-Dwaipayana_Vyasa,_Volume_2（Ganguli_散文英译）.md",
+   "source": "Project Gutenberg #15475",
+   "url": "https://www.gutenberg.org/ebooks/15475",
+   "note": "含第 4-7 篇（Virata, Udyoga, Bhishma, Drona Parva）；Bhishma Parva 内含《薄伽梵歌》",
+   "cjk": 0,
+   "words": 666608
+  },
+  {
+   "id": "03",
+   "title": "The Mahabharata of Krishna-Dwaipayana Vyasa, Volume 3（Ganguli 散文英译）",
+   "status": "已获取",
+   "file": "text/03_The_Mahabharata_of_Krishna-Dwaipayana_Vyasa,_Volume_3（Ganguli_散文英译）.md",
+   "source": "Project Gutenberg #15476",
+   "url": "https://www.gutenberg.org/ebooks/15476",
+   "note": "含第 8-12 篇（Karna, Salya, Sauptika, Stri, Santi Parva）",
+   "cjk": 0,
+   "words": 808396
+  },
+  {
+   "id": "04",
+   "title": "The Mahabharata of Krishna-Dwaipayana Vyasa, Volume 4（Ganguli 散文英译）",
+   "status": "已获取",
+   "file": "text/04_The_Mahabharata_of_Krishna-Dwaipayana_Vyasa,_Volume_4（Ganguli_散文英译）.md",
+   "source": "Project Gutenberg #15477",
+   "url": "https://www.gutenberg.org/ebooks/15477",
+   "note": "含第 13-18 篇（Anusasana, Aswamedha, Asramavasika, Mausala, Mahaprasthanika, Swargarohana Parva）",
+   "cjk": 0,
+   "words": 441810
+  },
+  {
+   "id": "05",
+   "title": "摩诃婆罗多中文全译本（金克木、赵国华、黄宝生等译）",
+   "status": "未下载（现代译本，版权保护）",
+   "file": "",
+   "source": "中国社会科学出版社",
+   "note": "现代中文精校本全译本受版权保护，仅登记",
+   "cjk": 0,
+   "words": 0
+  },
+  {
+   "id": "06",
+   "title": "Mahābhārata 01 · Ādiparvan（摩訶婆羅多·初篇，梵文）",
+   "status": "已获取",
+   "file": "text/06_Mahābhārata_01_·_Ādiparvan（摩訶婆羅多·初篇，梵文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_01_u.htm",
+   "note": "GRETIL 文件：mbh_01_u.htm；含篇・章・頌編號（如 1,001.001）",
+   "cjk": 0,
+   "words": 268808
+  },
+  {
+   "id": "07",
+   "title": "Mahābhārata 02 · Sabhāparvan（摩訶婆羅多·大會篇，梵文）",
+   "status": "已获取",
+   "file": "text/07_Mahābhārata_02_·_Sabhāparvan（摩訶婆羅多·大會篇，梵文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_02_u.htm",
+   "note": "GRETIL 文件：mbh_02_u.htm；含篇・章・頌編號（如 2,001.001）",
+   "cjk": 0,
+   "words": 107995
+  },
+  {
+   "id": "08",
+   "title": "Mahābhārata 03 · Āraṇyakaparvan（摩訶婆羅多·森林篇，梵文）",
+   "status": "已获取",
+   "file": "text/08_Mahābhārata_03_·_Āraṇyakaparvan（摩訶婆羅多·森林篇，梵文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_03_u.htm",
+   "note": "GRETIL 文件：mbh_03_u.htm；含篇・章・頌編號（如 3,001.001）",
+   "cjk": 0,
+   "words": 280242
+  },
+  {
+   "id": "09",
+   "title": "Mahābhārata 04 · Virāṭaparvan（摩訶婆羅多·毗羅吒篇，梵文）",
+   "status": "已获取",
+   "file": "text/09_Mahābhārata_04_·_Virāṭaparvan（摩訶婆羅多·毗羅吒篇，梵文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_04_u.htm",
+   "note": "GRETIL 文件：mbh_04_u.htm；含篇・章・頌編號（如 4,001.001）",
+   "cjk": 0,
+   "words": 102934
+  },
+  {
+   "id": "10",
+   "title": "Mahābhārata 05 · Udyogaparvan（摩訶婆羅多·備戰篇，梵文）",
+   "status": "已获取",
+   "file": "text/10_Mahābhārata_05_·_Udyogaparvan（摩訶婆羅多·備戰篇，梵文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_05_u.htm",
+   "note": "GRETIL 文件：mbh_05_u.htm；含篇・章・頌編號（如 5,001.001）",
+   "cjk": 0,
+   "words": 157772
+  },
+  {
+   "id": "11",
+   "title": "Mahābhārata 06 · Bhīṣmaparvan（摩訶婆羅多·毗濕摩篇，梵文）",
+   "status": "已获取",
+   "file": "text/11_Mahābhārata_06_·_Bhīṣmaparvan（摩訶婆羅多·毗濕摩篇，梵文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_06_u.htm",
+   "note": "GRETIL 文件：mbh_06_u.htm；含篇・章・頌編號（如 6,001.001）",
+   "cjk": 0,
+   "words": 135004
+  },
+  {
+   "id": "12",
+   "title": "Mahābhārata 07 · Droṇaparvan（摩訶婆羅多·德羅納篇，梵文）",
+   "status": "已获取",
+   "file": "text/12_Mahābhārata_07_·_Droṇaparvan（摩訶婆羅多·德羅納篇，梵文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_07_u.htm",
+   "note": "GRETIL 文件：mbh_07_u.htm；含篇・章・頌編號（如 7,001.001）",
+   "cjk": 0,
+   "words": 230427
+  },
+  {
+   "id": "13",
+   "title": "Mahābhārata 08 · Karṇaparvan（摩訶婆羅多·迦爾納篇，梵文）",
+   "status": "已获取",
+   "file": "text/13_Mahābhārata_08_·_Karṇaparvan（摩訶婆羅多·迦爾納篇，梵文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_08_u.htm",
+   "note": "GRETIL 文件：mbh_08_u.htm；含篇・章・頌編號（如 8,001.001）",
+   "cjk": 0,
+   "words": 135335
+  },
+  {
+   "id": "14",
+   "title": "Mahābhārata 09 · Śalyaparvan（摩訶婆羅多·沙利耶篇，梵文）",
+   "status": "已获取",
+   "file": "text/14_Mahābhārata_09_·_Śalyaparvan（摩訶婆羅多·沙利耶篇，梵文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_09_u.htm",
+   "note": "GRETIL 文件：mbh_09_u.htm；含篇・章・頌編號（如 9,001.001）",
+   "cjk": 0,
+   "words": 83492
+  },
+  {
+   "id": "15",
+   "title": "Mahābhārata 10 · Sauptikaparvan（摩訶婆羅多·夜襲篇，梵文）",
+   "status": "已获取",
+   "file": "text/15_Mahābhārata_10_·_Sauptikaparvan（摩訶婆羅多·夜襲篇，梵文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_10_u.htm",
+   "note": "GRETIL 文件：mbh_10_u.htm；含篇・章・頌編號（如 10,001.001）",
+   "cjk": 0,
+   "words": 18756
+  },
+  {
+   "id": "16",
+   "title": "Mahābhārata 11 · Strīparvan（摩訶婆羅多·婦女篇，梵文）",
+   "status": "已获取",
+   "file": "text/16_Mahābhārata_11_·_Strīparvan（摩訶婆羅多·婦女篇，梵文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_11_u.htm",
+   "note": "GRETIL 文件：mbh_11_u.htm；含篇・章・頌編號（如 11,001.001）",
+   "cjk": 0,
+   "words": 18539
+  },
+  {
+   "id": "17",
+   "title": "Mahābhārata 12 · Śāntiparvan（摩訶婆羅多·和平篇，梵文）",
+   "status": "已获取",
+   "file": "text/17_Mahābhārata_12_·_Śāntiparvan（摩訶婆羅多·和平篇，梵文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_12_u.htm",
+   "note": "GRETIL 文件：mbh_12_u.htm；含篇・章・頌編號（如 12,001.001）",
+   "cjk": 0,
+   "words": 357223
+  },
+  {
+   "id": "18",
+   "title": "Mahābhārata 13 · Anuśāsanaparvan（摩訶婆羅多·教誡篇，梵文）",
+   "status": "已获取",
+   "file": "text/18_Mahābhārata_13_·_Anuśāsanaparvan（摩訶婆羅多·教誡篇，梵文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm",
+   "note": "GRETIL 文件：mbh_13_u.htm；含篇・章・頌編號（如 13,001.001）",
+   "cjk": 0,
+   "words": 272897
+  },
+  {
+   "id": "19",
+   "title": "Mahābhārata 14 · Āśvamedhikaparvan（摩訶婆羅多·馬祭篇，梵文）",
+   "status": "已获取",
+   "file": "text/19_Mahābhārata_14_·_Āśvamedhikaparvan（摩訶婆羅多·馬祭篇，梵文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_14_u.htm",
+   "note": "GRETIL 文件：mbh_14_u.htm；含篇・章・頌編號（如 14,001.001）",
+   "cjk": 0,
+   "words": 102827
+  },
+  {
+   "id": "20",
+   "title": "Mahābhārata 15 · Āśramavāsikaparvan（摩訶婆羅多·林居篇，梵文）",
+   "status": "已获取",
+   "file": "text/20_Mahābhārata_15_·_Āśramavāsikaparvan（摩訶婆羅多·林居篇，梵文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_15_u.htm",
+   "note": "GRETIL 文件：mbh_15_u.htm；含篇・章・頌編號（如 15,001.001）",
+   "cjk": 0,
+   "words": 25596
+  },
+  {
+   "id": "21",
+   "title": "Mahābhārata 16 · Mausalaparvan（摩訶婆羅多·杵戰篇，梵文）",
+   "status": "已获取",
+   "file": "text/21_Mahābhārata_16_·_Mausalaparvan（摩訶婆羅多·杵戰篇，梵文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_16_u.htm",
+   "note": "GRETIL 文件：mbh_16_u.htm；含篇・章・頌編號（如 16,001.001）",
+   "cjk": 0,
+   "words": 7569
+  },
+  {
+   "id": "22",
+   "title": "Mahābhārata 17 · Mahāprasthānikaparvan（摩訶婆羅多·遠行篇，梵文）",
+   "status": "已获取",
+   "file": "text/22_Mahābhārata_17_·_Mahāprasthānikaparvan（摩訶婆羅多·遠行篇，梵文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_17_u.htm",
+   "note": "GRETIL 文件：mbh_17_u.htm；含篇・章・頌編號（如 17,001.001）",
+   "cjk": 0,
+   "words": 2979
+  },
+  {
+   "id": "23",
+   "title": "Mahābhārata 18 · Svargārohaṇaparvan（摩訶婆羅多·升天篇，梵文）",
+   "status": "已获取",
+   "file": "text/23_Mahābhārata_18_·_Svargārohaṇaparvan（摩訶婆羅多·升天篇，梵文）.md",
+   "source": "GRETIL",
+   "url": "http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_18_u.htm",
+   "note": "GRETIL 文件：mbh_18_u.htm；含篇・章・頌編號（如 18,001.001）",
+   "cjk": 0,
+   "words": 6959
+  }
+ ],
+ "manifest": {
+  "stream": "02_印度佛教",
+  "book": "摩诃婆罗多",
+  "dir": "02_印度佛教/摩诃婆罗多",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 15474,
+    "fm": {
+     "title": "The Mahabharata of Krishna-Dwaipayana Vyasa, Volume 1（Ganguli 散文英译）",
+     "author": "Kisari Mohan Ganguli 译",
+     "edition": "1883-1896",
+     "source": "Project Gutenberg #15474",
+     "license": "公有领域（Project Gutenberg）",
+     "note": "含第 1-3 篇（Adi, Sabha, Vana Parva）"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 15475,
+    "fm": {
+     "title": "The Mahabharata of Krishna-Dwaipayana Vyasa, Volume 2（Ganguli 散文英译）",
+     "author": "Kisari Mohan Ganguli 译",
+     "edition": "1883-1896",
+     "source": "Project Gutenberg #15475",
+     "license": "公有领域（Project Gutenberg）",
+     "note": "含第 4-7 篇（Virata, Udyoga, Bhishma, Drona Parva）；Bhishma Parva 内含《薄伽梵歌》"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "gutenberg",
+    "ebook": 15476,
+    "fm": {
+     "title": "The Mahabharata of Krishna-Dwaipayana Vyasa, Volume 3（Ganguli 散文英译）",
+     "author": "Kisari Mohan Ganguli 译",
+     "edition": "1883-1896",
+     "source": "Project Gutenberg #15476",
+     "license": "公有领域（Project Gutenberg）",
+     "note": "含第 8-12 篇（Karna, Salya, Sauptika, Stri, Santi Parva）"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "gutenberg",
+    "ebook": 15477,
+    "fm": {
+     "title": "The Mahabharata of Krishna-Dwaipayana Vyasa, Volume 4（Ganguli 散文英译）",
+     "author": "Kisari Mohan Ganguli 译",
+     "edition": "1883-1896",
+     "source": "Project Gutenberg #15477",
+     "license": "公有领域（Project Gutenberg）",
+     "note": "含第 13-18 篇（Anusasana, Aswamedha, Asramavasika, Mausala, Mahaprasthanika, Swargarohana Parva）"
+    }
+   },
+   {
+    "id": "05",
+    "kind": "manual",
+    "status": "未下载（现代译本，版权保护）",
+    "fm": {
+     "title": "摩诃婆罗多中文全译本（金克木、赵国华、黄宝生等译）",
+     "source": "中国社会科学出版社"
+    },
+    "note": "现代中文精校本全译本受版权保护，仅登记"
+   },
+   {
+    "id": "06",
+    "kind": "url",
+    "url": "http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_01_u.htm",
+    "fmt": "html",
+    "name": "gretil_mbh_01",
+    "fm": {
+     "title": "Mahābhārata 01 · Ādiparvan（摩訶婆羅多·初篇，梵文）",
+     "author": "Vyāsa（傳）",
+     "edition": "BORI 精校本（Muneo Tokunaga 錄入、John Smith 等校訂；GRETIL 電子文本，UTF-8）",
+     "source": "GRETIL",
+     "license": "电子文本 © Bhandarkar Oriental Research Institute（BORI, Pune）1999；GRETIL 收录，版权与使用条款同源文件，仅供学术参考，需注明出处",
+     "note": "GRETIL 文件：mbh_01_u.htm；含篇・章・頌編號（如 1,001.001）"
+    }
+   },
+   {
+    "id": "07",
+    "kind": "url",
+    "url": "http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_02_u.htm",
+    "fmt": "html",
+    "name": "gretil_mbh_02",
+    "fm": {
+     "title": "Mahābhārata 02 · Sabhāparvan（摩訶婆羅多·大會篇，梵文）",
+     "author": "Vyāsa（傳）",
+     "edition": "BORI 精校本（Muneo Tokunaga 錄入、John Smith 等校訂；GRETIL 電子文本，UTF-8）",
+     "source": "GRETIL",
+     "license": "电子文本 © Bhandarkar Oriental Research Institute（BORI, Pune）1999；GRETIL 收录，版权与使用条款同源文件，仅供学术参考，需注明出处",
+     "note": "GRETIL 文件：mbh_02_u.htm；含篇・章・頌編號（如 2,001.001）"
+    }
+   },
+   {
+    "id": "08",
+    "kind": "url",
+    "url": "http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_03_u.htm",
+    "fmt": "html",
+    "name": "gretil_mbh_03",
+    "fm": {
+     "title": "Mahābhārata 03 · Āraṇyakaparvan（摩訶婆羅多·森林篇，梵文）",
+     "author": "Vyāsa（傳）",
+     "edition": "BORI 精校本（Muneo Tokunaga 錄入、John Smith 等校訂；GRETIL 電子文本，UTF-8）",
+     "source": "GRETIL",
+     "license": "电子文本 © Bhandarkar Oriental Research Institute（BORI, Pune）1999；GRETIL 收录，版权与使用条款同源文件，仅供学术参考，需注明出处",
+     "note": "GRETIL 文件：mbh_03_u.htm；含篇・章・頌編號（如 3,001.001）"
+    }
+   },
+   {
+    "id": "09",
+    "kind": "url",
+    "url": "http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_04_u.htm",
+    "fmt": "html",
+    "name": "gretil_mbh_04",
+    "fm": {
+     "title": "Mahābhārata 04 · Virāṭaparvan（摩訶婆羅多·毗羅吒篇，梵文）",
+     "author": "Vyāsa（傳）",
+     "edition": "BORI 精校本（Muneo Tokunaga 錄入、John Smith 等校訂；GRETIL 電子文本，UTF-8）",
+     "source": "GRETIL",
+     "license": "电子文本 © Bhandarkar Oriental Research Institute（BORI, Pune）1999；GRETIL 收录，版权与使用条款同源文件，仅供学术参考，需注明出处",
+     "note": "GRETIL 文件：mbh_04_u.htm；含篇・章・頌編號（如 4,001.001）"
+    }
+   },
+   {
+    "id": "10",
+    "kind": "url",
+    "url": "http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_05_u.htm",
+    "fmt": "html",
+    "name": "gretil_mbh_05",
+    "fm": {
+     "title": "Mahābhārata 05 · Udyogaparvan（摩訶婆羅多·備戰篇，梵文）",
+     "author": "Vyāsa（傳）",
+     "edition": "BORI 精校本（Muneo Tokunaga 錄入、John Smith 等校訂；GRETIL 電子文本，UTF-8）",
+     "source": "GRETIL",
+     "license": "电子文本 © Bhandarkar Oriental Research Institute（BORI, Pune）1999；GRETIL 收录，版权与使用条款同源文件，仅供学术参考，需注明出处",
+     "note": "GRETIL 文件：mbh_05_u.htm；含篇・章・頌編號（如 5,001.001）"
+    }
+   },
+   {
+    "id": "11",
+    "kind": "url",
+    "url": "http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_06_u.htm",
+    "fmt": "html",
+    "name": "gretil_mbh_06",
+    "fm": {
+     "title": "Mahābhārata 06 · Bhīṣmaparvan（摩訶婆羅多·毗濕摩篇，梵文）",
+     "author": "Vyāsa（傳）",
+     "edition": "BORI 精校本（Muneo Tokunaga 錄入、John Smith 等校訂；GRETIL 電子文本，UTF-8）",
+     "source": "GRETIL",
+     "license": "电子文本 © Bhandarkar Oriental Research Institute（BORI, Pune）1999；GRETIL 收录，版权与使用条款同源文件，仅供学术参考，需注明出处",
+     "note": "GRETIL 文件：mbh_06_u.htm；含篇・章・頌編號（如 6,001.001）"
+    }
+   },
+   {
+    "id": "12",
+    "kind": "url",
+    "url": "http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_07_u.htm",
+    "fmt": "html",
+    "name": "gretil_mbh_07",
+    "fm": {
+     "title": "Mahābhārata 07 · Droṇaparvan（摩訶婆羅多·德羅納篇，梵文）",
+     "author": "Vyāsa（傳）",
+     "edition": "BORI 精校本（Muneo Tokunaga 錄入、John Smith 等校訂；GRETIL 電子文本，UTF-8）",
+     "source": "GRETIL",
+     "license": "电子文本 © Bhandarkar Oriental Research Institute（BORI, Pune）1999；GRETIL 收录，版权与使用条款同源文件，仅供学术参考，需注明出处",
+     "note": "GRETIL 文件：mbh_07_u.htm；含篇・章・頌編號（如 7,001.001）"
+    }
+   },
+   {
+    "id": "13",
+    "kind": "url",
+    "url": "http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_08_u.htm",
+    "fmt": "html",
+    "name": "gretil_mbh_08",
+    "fm": {
+     "title": "Mahābhārata 08 · Karṇaparvan（摩訶婆羅多·迦爾納篇，梵文）",
+     "author": "Vyāsa（傳）",
+     "edition": "BORI 精校本（Muneo Tokunaga 錄入、John Smith 等校訂；GRETIL 電子文本，UTF-8）",
+     "source": "GRETIL",
+     "license": "电子文本 © Bhandarkar Oriental Research Institute（BORI, Pune）1999；GRETIL 收录，版权与使用条款同源文件，仅供学术参考，需注明出处",
+     "note": "GRETIL 文件：mbh_08_u.htm；含篇・章・頌編號（如 8,001.001）"
+    }
+   },
+   {
+    "id": "14",
+    "kind": "url",
+    "url": "http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_09_u.htm",
+    "fmt": "html",
+    "name": "gretil_mbh_09",
+    "fm": {
+     "title": "Mahābhārata 09 · Śalyaparvan（摩訶婆羅多·沙利耶篇，梵文）",
+     "author": "Vyāsa（傳）",
+     "edition": "BORI 精校本（Muneo Tokunaga 錄入、John Smith 等校訂；GRETIL 電子文本，UTF-8）",
+     "source": "GRETIL",
+     "license": "电子文本 © Bhandarkar Oriental Research Institute（BORI, Pune）1999；GRETIL 收录，版权与使用条款同源文件，仅供学术参考，需注明出处",
+     "note": "GRETIL 文件：mbh_09_u.htm；含篇・章・頌編號（如 9,001.001）"
+    }
+   },
+   {
+    "id": "15",
+    "kind": "url",
+    "url": "http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_10_u.htm",
+    "fmt": "html",
+    "name": "gretil_mbh_10",
+    "fm": {
+     "title": "Mahābhārata 10 · Sauptikaparvan（摩訶婆羅多·夜襲篇，梵文）",
+     "author": "Vyāsa（傳）",
+     "edition": "BORI 精校本（Muneo Tokunaga 錄入、John Smith 等校訂；GRETIL 電子文本，UTF-8）",
+     "source": "GRETIL",
+     "license": "电子文本 © Bhandarkar Oriental Research Institute（BORI, Pune）1999；GRETIL 收录，版权与使用条款同源文件，仅供学术参考，需注明出处",
+     "note": "GRETIL 文件：mbh_10_u.htm；含篇・章・頌編號（如 10,001.001）"
+    }
+   },
+   {
+    "id": "16",
+    "kind": "url",
+    "url": "http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_11_u.htm",
+    "fmt": "html",
+    "name": "gretil_mbh_11",
+    "fm": {
+     "title": "Mahābhārata 11 · Strīparvan（摩訶婆羅多·婦女篇，梵文）",
+     "author": "Vyāsa（傳）",
+     "edition": "BORI 精校本（Muneo Tokunaga 錄入、John Smith 等校訂；GRETIL 電子文本，UTF-8）",
+     "source": "GRETIL",
+     "license": "电子文本 © Bhandarkar Oriental Research Institute（BORI, Pune）1999；GRETIL 收录，版权与使用条款同源文件，仅供学术参考，需注明出处",
+     "note": "GRETIL 文件：mbh_11_u.htm；含篇・章・頌編號（如 11,001.001）"
+    }
+   },
+   {
+    "id": "17",
+    "kind": "url",
+    "url": "http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_12_u.htm",
+    "fmt": "html",
+    "name": "gretil_mbh_12",
+    "fm": {
+     "title": "Mahābhārata 12 · Śāntiparvan（摩訶婆羅多·和平篇，梵文）",
+     "author": "Vyāsa（傳）",
+     "edition": "BORI 精校本（Muneo Tokunaga 錄入、John Smith 等校訂；GRETIL 電子文本，UTF-8）",
+     "source": "GRETIL",
+     "license": "电子文本 © Bhandarkar Oriental Research Institute（BORI, Pune）1999；GRETIL 收录，版权与使用条款同源文件，仅供学术参考，需注明出处",
+     "note": "GRETIL 文件：mbh_12_u.htm；含篇・章・頌編號（如 12,001.001）"
+    }
+   },
+   {
+    "id": "18",
+    "kind": "url",
+    "url": "http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_13_u.htm",
+    "fmt": "html",
+    "name": "gretil_mbh_13",
+    "fm": {
+     "title": "Mahābhārata 13 · Anuśāsanaparvan（摩訶婆羅多·教誡篇，梵文）",
+     "author": "Vyāsa（傳）",
+     "edition": "BORI 精校本（Muneo Tokunaga 錄入、John Smith 等校訂；GRETIL 電子文本，UTF-8）",
+     "source": "GRETIL",
+     "license": "电子文本 © Bhandarkar Oriental Research Institute（BORI, Pune）1999；GRETIL 收录，版权与使用条款同源文件，仅供学术参考，需注明出处",
+     "note": "GRETIL 文件：mbh_13_u.htm；含篇・章・頌編號（如 13,001.001）"
+    }
+   },
+   {
+    "id": "19",
+    "kind": "url",
+    "url": "http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_14_u.htm",
+    "fmt": "html",
+    "name": "gretil_mbh_14",
+    "fm": {
+     "title": "Mahābhārata 14 · Āśvamedhikaparvan（摩訶婆羅多·馬祭篇，梵文）",
+     "author": "Vyāsa（傳）",
+     "edition": "BORI 精校本（Muneo Tokunaga 錄入、John Smith 等校訂；GRETIL 電子文本，UTF-8）",
+     "source": "GRETIL",
+     "license": "电子文本 © Bhandarkar Oriental Research Institute（BORI, Pune）1999；GRETIL 收录，版权与使用条款同源文件，仅供学术参考，需注明出处",
+     "note": "GRETIL 文件：mbh_14_u.htm；含篇・章・頌編號（如 14,001.001）"
+    }
+   },
+   {
+    "id": "20",
+    "kind": "url",
+    "url": "http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_15_u.htm",
+    "fmt": "html",
+    "name": "gretil_mbh_15",
+    "fm": {
+     "title": "Mahābhārata 15 · Āśramavāsikaparvan（摩訶婆羅多·林居篇，梵文）",
+     "author": "Vyāsa（傳）",
+     "edition": "BORI 精校本（Muneo Tokunaga 錄入、John Smith 等校訂；GRETIL 電子文本，UTF-8）",
+     "source": "GRETIL",
+     "license": "电子文本 © Bhandarkar Oriental Research Institute（BORI, Pune）1999；GRETIL 收录，版权与使用条款同源文件，仅供学术参考，需注明出处",
+     "note": "GRETIL 文件：mbh_15_u.htm；含篇・章・頌編號（如 15,001.001）"
+    }
+   },
+   {
+    "id": "21",
+    "kind": "url",
+    "url": "http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_16_u.htm",
+    "fmt": "html",
+    "name": "gretil_mbh_16",
+    "fm": {
+     "title": "Mahābhārata 16 · Mausalaparvan（摩訶婆羅多·杵戰篇，梵文）",
+     "author": "Vyāsa（傳）",
+     "edition": "BORI 精校本（Muneo Tokunaga 錄入、John Smith 等校訂；GRETIL 電子文本，UTF-8）",
+     "source": "GRETIL",
+     "license": "电子文本 © Bhandarkar Oriental Research Institute（BORI, Pune）1999；GRETIL 收录，版权与使用条款同源文件，仅供学术参考，需注明出处",
+     "note": "GRETIL 文件：mbh_16_u.htm；含篇・章・頌編號（如 16,001.001）"
+    }
+   },
+   {
+    "id": "22",
+    "kind": "url",
+    "url": "http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_17_u.htm",
+    "fmt": "html",
+    "name": "gretil_mbh_17",
+    "fm": {
+     "title": "Mahābhārata 17 · Mahāprasthānikaparvan（摩訶婆羅多·遠行篇，梵文）",
+     "author": "Vyāsa（傳）",
+     "edition": "BORI 精校本（Muneo Tokunaga 錄入、John Smith 等校訂；GRETIL 電子文本，UTF-8）",
+     "source": "GRETIL",
+     "license": "电子文本 © Bhandarkar Oriental Research Institute（BORI, Pune）1999；GRETIL 收录，版权与使用条款同源文件，仅供学术参考，需注明出处",
+     "note": "GRETIL 文件：mbh_17_u.htm；含篇・章・頌編號（如 17,001.001）"
+    }
+   },
+   {
+    "id": "23",
+    "kind": "url",
+    "url": "http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_18_u.htm",
+    "fmt": "html",
+    "name": "gretil_mbh_18",
+    "fm": {
+     "title": "Mahābhārata 18 · Svargārohaṇaparvan（摩訶婆羅多·升天篇，梵文）",
+     "author": "Vyāsa（傳）",
+     "edition": "BORI 精校本（Muneo Tokunaga 錄入、John Smith 等校訂；GRETIL 電子文本，UTF-8）",
+     "source": "GRETIL",
+     "license": "电子文本 © Bhandarkar Oriental Research Institute（BORI, Pune）1999；GRETIL 收录，版权与使用条款同源文件，仅供学术参考，需注明出处",
+     "note": "GRETIL 文件：mbh_18_u.htm；含篇・章・頌編號（如 18,001.001）"
+    }
+   }
+  ]
+ }
+}

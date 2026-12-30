@@ -1,0 +1,84 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "96. 法拉第 《蜡烛的故事》《电学实验研究》",
+ "dir": "07_艾德勒书单/096_法拉第_蜡烛的故事·电学实验研究",
+ "texts": [
+  {
+   "id": "01",
+   "title": "法拉第：蜡烛的故事（The Chemical History of a Candle）",
+   "status": "已获取",
+   "file": "text/01_法拉第：蜡烛的故事（The_Chemical_History_of_a_Candle）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/14474",
+   "note": "英文",
+   "cjk": 0,
+   "words": 41703
+  },
+  {
+   "id": "02",
+   "title": "法拉第：电学实验研究 卷一（Experimental Researches in Electricity, Volume 1）",
+   "status": "已获取",
+   "file": "text/02_法拉第：电学实验研究_卷一（Experimental_Researches_in_Electricity,_Volume_1）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/14986",
+   "note": "英文",
+   "cjk": 0,
+   "words": 220445
+  },
+  {
+   "id": "03",
+   "title": "法拉第 《蜡烛的故事》《电学实验研究》（未获取部分）",
+   "status": "未获取（《电学实验研究》仅得卷一，其余各卷 Gutenberg 未检出）",
+   "file": "",
+   "source": "Project Gutenberg",
+   "note": "Gutenberg（Experimental Researches in Electricity volume 2 无结果）",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "96. 法拉第 《蜡烛的故事》《电学实验研究》",
+  "dir": "07_艾德勒书单/096_法拉第_蜡烛的故事·电学实验研究",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 14474,
+    "fm": {
+     "title": "法拉第：蜡烛的故事（The Chemical History of a Candle）",
+     "author": "法拉第",
+     "edition": "Project Gutenberg #14474",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #14474；作者 1867 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 14986,
+    "fm": {
+     "title": "法拉第：电学实验研究 卷一（Experimental Researches in Electricity, Volume 1）",
+     "author": "法拉第",
+     "edition": "Project Gutenberg #14986",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #14986；作者 1867 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "英文"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "manual",
+    "status": "未获取（《电学实验研究》仅得卷一，其余各卷 Gutenberg 未检出）",
+    "fm": {
+     "title": "法拉第 《蜡烛的故事》《电学实验研究》（未获取部分）",
+     "author": "法拉第",
+     "source": "Project Gutenberg",
+     "note": "Gutenberg（Experimental Researches in Electricity volume 2 无结果）"
+    },
+    "note": "Gutenberg（Experimental Researches in Electricity volume 2 无结果）"
+   }
+  ]
+ }
+}

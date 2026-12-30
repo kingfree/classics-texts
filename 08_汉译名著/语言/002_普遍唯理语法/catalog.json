@@ -1,0 +1,41 @@
+{
+ "stream": "08_汉译名著",
+ "book": "2. [法] 安托尼·阿尔诺 普遍唯理语法",
+ "dir": "08_汉译名著/语言/002_普遍唯理语法",
+ "texts": [
+  {
+   "id": "01",
+   "title": "安托尼·阿尔诺、克洛德·朗斯洛：普遍唯理语法（Grammaire générale et raisonnée，法文原文）",
+   "status": "已获取",
+   "file": "text/01_安托尼·阿尔诺、克洛德·朗斯洛：普遍唯理语法（Grammaire_générale_et_raisonnée，法文原文）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/bub_gb_V30_qSuliHYC/bub_gb_V30_qSuliHYC_djvu.txt",
+   "note": "法文原文",
+   "cjk": 0,
+   "words": 102342
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "2. [法] 安托尼·阿尔诺 普遍唯理语法",
+  "dir": "08_汉译名著/语言/002_普遍唯理语法",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "txt",
+    "url": "https://archive.org/download/bub_gb_V30_qSuliHYC/bub_gb_V30_qSuliHYC_djvu.txt",
+    "fmt": "txt",
+    "name": "bub_gb_V30_qSuliHYC",
+    "fm": {
+     "title": "安托尼·阿尔诺、克洛德·朗斯洛：普遍唯理语法（Grammaire générale et raisonnée，法文原文）",
+     "author": "安托尼·阿尔诺、克洛德·朗斯洛",
+     "edition": "1660 年法文初版（archive.org 扫描）",
+     "source": "archive.org",
+     "license": "公有领域（作者 1694/1675 年卒，逝世逾 70 年；1660 年初版，各法域均属公有领域）",
+     "note": "法文原文"
+    },
+    "path": "（本地源件，未随库发布）"
+   }
+  ]
+ }
+}

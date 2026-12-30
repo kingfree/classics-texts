@@ -1,0 +1,6 @@
+﻿id,书目条目,获取状态,文本文件,来源,汉字数,英文词数,备注
+"01","مقدمة ابن خلدون（历史绪论，阿拉伯文）","已获取","text/01_مقدمة_ابن_خلدون（历史绪论，阿拉伯文）.md","阿拉伯文维基文库（ar.wikisource.org）","0","1","由 ar.wikisource.org「مقدمة ابن خلدون」及其子页合并为单一文本；经脚本 增补_印度伊斯兰日本/fetch_ar_ws.mjs 抓取转换"
+"02","Les Prolégomènes d'Ibn Khaldoun, Tome I（De Slane 法译）","已获取","text/02_Les_Prolégomènes_d'Ibn_Khaldoun,_Tome_I（De_Slane_法译）.md","archive.org（University of Toronto 扫描，lesprolgomne01abdauoft）","0","240813","法译第一册；OCR 可读"
+"03","Les Prolégomènes d'Ibn Khaldoun, Tome II（De Slane 法译）","已获取","text/03_Les_Prolégomènes_d'Ibn_Khaldoun,_Tome_II（De_Slane_法译）.md","archive.org（University of Toronto 扫描，lesprolgomne02abdauoft）","0","199172","法译第二册；OCR 可读"
+"04","Les Prolégomènes d'Ibn Khaldoun, Tome III（De Slane 法译）","已获取","text/04_Les_Prolégomènes_d'Ibn_Khaldoun,_Tome_III（De_Slane_法译）.md","archive.org（University of Toronto 扫描，lesprolgomne03abdauoft）","0","239968","法译第三册；OCR 可读"
+"05","The Muqaddimah: An Introduction to History（Franz Rosenthal 英译）","未下载（现代译本，版权保护）","","Princeton University Press / Bollingen Series XLIII（1958）","0","0","Rosenthal 1958 年英译三卷本仍在保护期（美国出版未满 95 年；译者 Rosenthal 卒于 2003 年）；archive.org 条目 muqaddimah0003ibnk 为借阅制，无公开文本层"

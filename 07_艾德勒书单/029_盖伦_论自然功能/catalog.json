@@ -1,0 +1,38 @@
+{
+ "stream": "07_艾德勒书单",
+ "book": "29. 盖伦 《论自然功能》",
+ "dir": "07_艾德勒书单/029_盖伦_论自然功能",
+ "texts": [
+  {
+   "id": "01",
+   "title": "盖伦：论自然功能（Galen: On the Natural Faculties）",
+   "status": "已获取",
+   "file": "text/01_盖伦：论自然功能（Galen__On_the_Natural_Faculties）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/43383",
+   "note": "希英对照本",
+   "cjk": 0,
+   "words": 101374
+  }
+ ],
+ "manifest": {
+  "stream": "07_艾德勒书单",
+  "book": "29. 盖伦 《论自然功能》",
+  "dir": "07_艾德勒书单/029_盖伦_论自然功能",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 43383,
+    "fm": {
+     "title": "盖伦：论自然功能（Galen: On the Natural Faculties）",
+     "author": "盖伦",
+     "edition": "Project Gutenberg #43383",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #43383；作者 216 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+     "note": "希英对照本"
+    }
+   }
+  ]
+ }
+}

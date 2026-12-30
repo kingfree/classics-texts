@@ -1,0 +1,84 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "塔木德",
+ "dir": "03_希腊罗马基督教/塔木德",
+ "texts": [
+  {
+   "id": "01",
+   "title": "巴比伦塔木德（Michael L. Rodkinson 英译，十卷）",
+   "status": "已获取",
+   "file": "text/01_巴比伦塔木德（Michael_L._Rodkinson_英译，十卷）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/babylonian-talmud-rodkinson-1918/15ufdUtIWkNItqbH_eIIl6nj0OCjjrmVK_djvu.txt",
+   "note": "Rodkinson 译本十卷合辑，收主要篇章的节译/意译，非 37 篇全译；OCR 纯文本，约 10 MB",
+   "cjk": 0,
+   "words": 1819030
+  },
+  {
+   "id": "02",
+   "title": "犹太文献选：塔木德、米德拉什与卡巴拉选译",
+   "status": "已获取",
+   "file": "text/02_犹太文献选：塔木德、米德拉什与卡巴拉选译.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/14368",
+   "note": "Gutenberg 选集，非塔木德全本，附米德拉什、卡巴拉选段",
+   "cjk": 0,
+   "words": 145582
+  },
+  {
+   "id": "03",
+   "title": "巴比伦塔木德（Soncino / Koren 完整英译）",
+   "status": "未下载（现代版权译本，版权保护）",
+   "file": "",
+   "source": "Soncino Press / Koren Publishers",
+   "note": "现代版权完整英译本，仅登记未下载；本目录已收 Rodkinson 公有领域旧译十卷",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "塔木德",
+  "dir": "03_希腊罗马基督教/塔木德",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "url",
+    "url": "https://archive.org/download/babylonian-talmud-rodkinson-1918/15ufdUtIWkNItqbH_eIIl6nj0OCjjrmVK_djvu.txt",
+    "fmt": "txt",
+    "name": "rodkinson_talmud_10vols",
+    "fm": {
+     "title": "巴比伦塔木德（Michael L. Rodkinson 英译，十卷）",
+     "author": "巴比伦",
+     "edition": "archive.org 扫描本（Rodkinson 新译本 1896–1903，十卷合辑）",
+     "source": "archive.org",
+     "license": "公有领域（archive.org 扫描本，Michael L. Rodkinson 译，1896–1903）",
+     "note": "Rodkinson 译本十卷合辑，收主要篇章的节译/意译，非 37 篇全译；OCR 纯文本，约 10 MB"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 14368,
+    "fm": {
+     "title": "犹太文献选：塔木德、米德拉什与卡巴拉选译",
+     "author": "佚名编",
+     "edition": "Project Gutenberg #14368",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #14368，Maurice H. Harris 编）",
+     "note": "Gutenberg 选集，非塔木德全本，附米德拉什、卡巴拉选段"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "manual",
+    "status": "未下载（现代版权译本，版权保护）",
+    "fm": {
+     "title": "巴比伦塔木德（Soncino / Koren 完整英译）",
+     "source": "Soncino Press / Koren Publishers"
+    },
+    "note": "现代版权完整英译本，仅登记未下载；本目录已收 Rodkinson 公有领域旧译十卷"
+   }
+  ]
+ }
+}

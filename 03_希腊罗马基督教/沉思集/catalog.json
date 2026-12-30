@@ -1,0 +1,186 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "沉思集",
+ "dir": "03_希腊罗马基督教/沉思集",
+ "texts": [
+  {
+   "id": 70091,
+   "title": "沉思集（Six Metaphysical Meditations，William Molyneux 英译，1680）",
+   "status": "已获取",
+   "file": "text/70091_沉思集（Six_Metaphysical_Meditations，William_Molyneux_英译，1680）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/70091",
+   "note": "六篇沉思全译；附霍布斯诘难与笛卡尔答复",
+   "cjk": 0,
+   "words": 33889
+  },
+  {
+   "id": 23306,
+   "title": "第一哲学沉思集（Meditationes de prima philosophia，拉丁文原文）",
+   "status": "已获取",
+   "file": "text/23306_第一哲学沉思集（Meditationes_de_prima_philosophia，拉丁文原文）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/23306",
+   "note": "拉丁文原文，六篇沉思",
+   "cjk": 0,
+   "words": 20790
+  },
+  {
+   "id": 27532,
+   "title": "沉思集（Betrachtungen über die Grundlagen der Philosophie，德译）",
+   "status": "已获取",
+   "file": "text/27532_沉思集（Betrachtungen_über_die_Grundlagen_der_Philosophie，德译）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/27532",
+   "note": "德文译本",
+   "cjk": 0,
+   "words": 31995
+  },
+  {
+   "id": "04",
+   "title": "沉思集（Method, Meditations and Philosophy of Descartes，John Veitch 英译）",
+   "status": "已获取",
+   "file": "text/04_沉思集（Method,_Meditations_and_Philosophy_of_Descartes，John_Veitch_英译）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/TheMethodMeditationsAndPhilosophyOfDescartes/method_meditations_Descartes_djvu.txt",
+   "note": "含《方法导论》《沉思集》《哲学原理》等；OCR 纯文本",
+   "cjk": 0,
+   "words": 153781
+  },
+  {
+   "id": "05",
+   "title": "沉思集（Méditations métaphysiques，法文译本，附《方法导论》）",
+   "status": "已获取",
+   "file": "text/05_沉思集（Méditations_métaphysiques，法文译本，附《方法导论》）.md",
+   "source": "archive.org",
+   "url": "https://archive.org/download/discoursdel00desc/discoursdel00desc_djvu.txt",
+   "note": "法文译本；OCR 纯文本",
+   "cjk": 0,
+   "words": 225109
+  },
+  {
+   "id": "06",
+   "title": "沉思集（Méditations métaphysiques，法文译本，1647）",
+   "status": "已获取",
+   "file": "text/06_沉思集（Méditations_métaphysiques，法文译本，1647）.md",
+   "source": "法文维基文库",
+   "url": "https://fr.wikisource.org/wiki/M%C3%A9ditations%20m%C3%A9taphysiques",
+   "note": "法文译本：致读者、六篇沉思等",
+   "cjk": 0,
+   "words": 35138
+  },
+  {
+   "id": "07",
+   "title": "沉思集现代译本与中译本（Cottingham 英译、庞景仁中译等）",
+   "status": "未下载（现代版权译本，版权保护）",
+   "file": "",
+   "source": "Cambridge / 商务印书馆等",
+   "note": "现代版权译本，仅登记未下载",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "沉思集",
+  "dir": "03_希腊罗马基督教/沉思集",
+  "texts": [
+   {
+    "id": 70091,
+    "kind": "gutenberg",
+    "ebook": 70091,
+    "fm": {
+     "title": "沉思集（Six Metaphysical Meditations，William Molyneux 英译，1680）",
+     "author": "笛卡尔",
+     "edition": "Project Gutenberg #70091（1680 年初版）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #70091，William Molyneux 译，1680）",
+     "note": "六篇沉思全译；附霍布斯诘难与笛卡尔答复"
+    }
+   },
+   {
+    "id": 23306,
+    "kind": "gutenberg",
+    "ebook": 23306,
+    "fm": {
+     "title": "第一哲学沉思集（Meditationes de prima philosophia，拉丁文原文）",
+     "author": "笛卡尔",
+     "edition": "Project Gutenberg #23306（1641 年拉丁文本）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #23306，拉丁文原本，1641）",
+     "note": "拉丁文原文，六篇沉思"
+    }
+   },
+   {
+    "id": 27532,
+    "kind": "gutenberg",
+    "ebook": 27532,
+    "fm": {
+     "title": "沉思集（Betrachtungen über die Grundlagen der Philosophie，德译）",
+     "author": "笛卡尔",
+     "edition": "Project Gutenberg #27532（Ludwig Fischer 德译）",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #27532，Ludwig Fischer 译）",
+     "note": "德文译本"
+    }
+   },
+   {
+    "id": "04",
+    "kind": "url",
+    "url": "https://archive.org/download/TheMethodMeditationsAndPhilosophyOfDescartes/method_meditations_Descartes_djvu.txt",
+    "fmt": "txt",
+    "name": "descartes_method_meditations_1901",
+    "fm": {
+     "title": "沉思集（Method, Meditations and Philosophy of Descartes，John Veitch 英译）",
+     "author": "笛卡尔",
+     "edition": "1901 年 Tudor 版（John Veitch 译）",
+     "source": "archive.org",
+     "license": "公有领域（archive.org 扫描本，John Veitch 译，1901）",
+     "note": "含《方法导论》《沉思集》《哲学原理》等；OCR 纯文本"
+    }
+   },
+   {
+    "id": "05",
+    "kind": "url",
+    "url": "https://archive.org/download/discoursdel00desc/discoursdel00desc_djvu.txt",
+    "fmt": "txt",
+    "name": "descartes_meditations_fr_1900",
+    "fm": {
+     "title": "沉思集（Méditations métaphysiques，法文译本，附《方法导论》）",
+     "author": "笛卡尔",
+     "edition": "1900 年法文版",
+     "source": "archive.org",
+     "license": "公有领域（archive.org 扫描本，法文译本，1900）",
+     "note": "法文译本；OCR 纯文本"
+    }
+   },
+   {
+    "id": "06",
+    "kind": "wikisource-batch",
+    "site": "fr.wikisource.org",
+    "title": "Méditations métaphysiques",
+    "index": "Méditations métaphysiques",
+    "prefix": "Méditations métaphysiques/",
+    "rateMs": 2000,
+    "fm": {
+     "title": "沉思集（Méditations métaphysiques，法文译本，1647）",
+     "author": "笛卡尔",
+     "edition": "维基文库法文校本（1647 年法文译本系统）",
+     "source": "法文维基文库",
+     "license": "公有领域（维基文库，法文旧译，1647）",
+     "note": "法文译本：致读者、六篇沉思等"
+    }
+   },
+   {
+    "id": "07",
+    "kind": "manual",
+    "status": "未下载（现代版权译本，版权保护）",
+    "fm": {
+     "title": "沉思集现代译本与中译本（Cottingham 英译、庞景仁中译等）",
+     "source": "Cambridge / 商务印书馆等"
+    },
+    "note": "现代版权译本，仅登记未下载"
+   }
+  ]
+ }
+}

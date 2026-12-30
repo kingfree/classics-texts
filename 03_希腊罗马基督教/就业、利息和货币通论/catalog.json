@@ -1,0 +1,60 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "就业、利息和货币通论",
+ "dir": "03_希腊罗马基督教/就业、利息和货币通论",
+ "texts": [
+  {
+   "id": "01",
+   "title": "就业、利息和货币通论（The General Theory of Employment, Interest and Money，英文初版，1936）",
+   "status": "已获取",
+   "file": "text/01_就业、利息和货币通论（The_General_Theory_of_Employment,_Interest_and_Money，英文初版，1936）.md",
+   "source": "archive.org（印度数字图书馆扫描）",
+   "url": "https://archive.org/download/in.ernet.dli.2015.50092/2015.50092.The-General-Theory-Of-Employment-Interest-And-Money_djvu.txt",
+   "note": "1936 年初版 OCR 纯文本",
+   "cjk": 0,
+   "words": 128112
+  },
+  {
+   "id": "02",
+   "title": "就业、利息和货币通论现代中译本（徐毓枬译，商务印书馆；高鸿业译，商务印书馆等）",
+   "status": "未下载（现代中译本，版权保护）",
+   "file": "",
+   "source": "商务印书馆等",
+   "note": "现代版权中译本，仅登记未下载",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "就业、利息和货币通论",
+  "dir": "03_希腊罗马基督教/就业、利息和货币通论",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "url",
+    "url": "https://archive.org/download/in.ernet.dli.2015.50092/2015.50092.The-General-Theory-Of-Employment-Interest-And-Money_djvu.txt",
+    "fmt": "txt",
+    "name": "keynes_general_theory_1936",
+    "fm": {
+     "title": "就业、利息和货币通论（The General Theory of Employment, Interest and Money，英文初版，1936）",
+     "author": "凯恩斯",
+     "edition": "London: Macmillan, 1936 初版",
+     "source": "archive.org（印度数字图书馆扫描）",
+     "license": "公有领域（中国：Keynes 1946 年去世满 50 年，1996 年起；英国/欧盟：满 70 年，2017 年起；美国：1936 年出版，仍受保护至 2031 年底——本地自用仅据英国/中国口径收录）",
+     "note": "1936 年初版 OCR 纯文本"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "manual",
+    "status": "未下载（现代中译本，版权保护）",
+    "fm": {
+     "title": "就业、利息和货币通论现代中译本（徐毓枬译，商务印书馆；高鸿业译，商务印书馆等）",
+     "source": "商务印书馆等"
+    },
+    "note": "现代版权中译本，仅登记未下载"
+   }
+  ]
+ }
+}

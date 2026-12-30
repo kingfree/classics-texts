@@ -1,0 +1,42 @@
+{
+ "stream": "08_汉译名著",
+ "book": "069_罗马盛衰原因论",
+ "dir": "08_汉译名著/政治法律社会学/069_罗马盛衰原因论",
+ "texts": [
+  {
+   "id": "01",
+   "title": "孟德斯鸠：罗马盛衰原因论（Considérations sur les causes de la grandeur des Romains et de leur décadence，法文原文）",
+   "status": "已获取",
+   "file": "text/01_孟德斯鸠：罗马盛衰原因论（Considérations_sur_les_causes_de_la_grandeur_des_Romains_et_de_leur_décadence，法文原文）.md",
+   "source": "维基文库",
+   "url": "https://fr.wikisource.org/wiki/Consid%C3%A9rations%20sur%20les%20causes%20de%20la%20grandeur%20des%20Romains%20et%20de%20leur%20d%C3%A9cadence",
+   "note": "原文语种照录",
+   "cjk": 0,
+   "words": 78955
+  }
+ ],
+ "manifest": {
+  "stream": "08_汉译名著",
+  "book": "069_罗马盛衰原因论",
+  "dir": "08_汉译名著/政治法律社会学/069_罗马盛衰原因论",
+  "texts": [
+   {
+    "kind": "wikisource",
+    "site": "fr.wikisource.org",
+    "title": "Considérations sur les causes de la grandeur des Romains et de leur décadence",
+    "pages": [
+     "Considérations sur les causes de la grandeur des Romains et de leur décadence/Texte entier"
+    ],
+    "fm": {
+     "author": "[法] 孟德斯鸠",
+     "source": "维基文库",
+     "license": "公有领域（作者逝世逾 70 年；维基文库开放校对文本）",
+     "edition": "法文原文，维基文库校本",
+     "note": "原文语种照录",
+     "title": "孟德斯鸠：罗马盛衰原因论（Considérations sur les causes de la grandeur des Romains et de leur décadence，法文原文）"
+    },
+    "id": "01"
+   }
+  ]
+ }
+}

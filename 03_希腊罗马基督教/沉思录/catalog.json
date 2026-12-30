@@ -1,0 +1,82 @@
+{
+ "stream": "03_希腊罗马基督教",
+ "book": "沉思录",
+ "dir": "03_希腊罗马基督教/沉思录",
+ "texts": [
+  {
+   "id": "01",
+   "title": "沉思录（George Long 译本）",
+   "status": "已获取",
+   "file": "text/01_沉思录（George_Long_译本）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/2680",
+   "note": "12 卷全译，附导论、注与索引",
+   "cjk": 0,
+   "words": 71757
+  },
+  {
+   "id": "02",
+   "title": "沉思录（George W. Chrystal 译本，据 1742 Foulis 版）",
+   "status": "已获取",
+   "file": "text/02_沉思录（George_W._Chrystal_译本，据_1742_Foulis_版）.md",
+   "source": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/55317",
+   "note": "12 卷全译",
+   "cjk": 0,
+   "words": 40930
+  },
+  {
+   "id": "03",
+   "title": "沉思录（Loeb Classical Library / Penguin Classics 等现代译本）",
+   "status": "未下载（现代版权译本，版权保护）",
+   "file": "",
+   "source": "Harvard University Press / Penguin",
+   "note": "现代版权译本，仅登记未下载",
+   "cjk": 0,
+   "words": 0
+  }
+ ],
+ "manifest": {
+  "stream": "03_希腊罗马基督教",
+  "book": "沉思录",
+  "dir": "03_希腊罗马基督教/沉思录",
+  "texts": [
+   {
+    "id": "01",
+    "kind": "gutenberg",
+    "ebook": 2680,
+    "fm": {
+     "title": "沉思录（George Long 译本）",
+     "author": "马可·奥勒留",
+     "edition": "Project Gutenberg #2680",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #2680，George Long 译）",
+     "note": "12 卷全译，附导论、注与索引"
+    }
+   },
+   {
+    "id": "02",
+    "kind": "gutenberg",
+    "ebook": 55317,
+    "fm": {
+     "title": "沉思录（George W. Chrystal 译本，据 1742 Foulis 版）",
+     "author": "马可·奥勒留",
+     "edition": "Project Gutenberg #55317",
+     "source": "Project Gutenberg",
+     "license": "公有领域（Project Gutenberg #55317，George W. Chrystal 译（据 1742 Foulis 版））",
+     "note": "12 卷全译"
+    }
+   },
+   {
+    "id": "03",
+    "kind": "manual",
+    "status": "未下载（现代版权译本，版权保护）",
+    "fm": {
+     "title": "沉思录（Loeb Classical Library / Penguin Classics 等现代译本）",
+     "source": "Harvard University Press / Penguin"
+    },
+    "note": "现代版权译本，仅登记未下载"
+   }
+  ]
+ }
+}
